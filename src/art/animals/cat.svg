@@ -1,0 +1,28 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- tail -->
+  <path d="M148 158 Q186 146 180 104 Q176 78 152 82" fill="none" stroke="#F4A63B" stroke-width="16" stroke-linecap="round"/>
+  <!-- body -->
+  <ellipse cx="100" cy="152" rx="48" ry="40" fill="#F4A63B"/>
+  <ellipse cx="100" cy="162" rx="25" ry="19" fill="#FCE3B8"/>
+  <!-- head -->
+  <circle cx="100" cy="82" r="46" fill="#F7B955"/>
+  <!-- ears -->
+  <path d="M64 50 L55 15 L92 42 Z" fill="#F7B955"/>
+  <path d="M136 50 L145 15 L108 42 Z" fill="#F7B955"/>
+  <path d="M68 46 L62 27 L84 42 Z" fill="#E8956B"/>
+  <path d="M132 46 L138 27 L116 42 Z" fill="#E8956B"/>
+  <!-- tabby stripes -->
+  <path d="M58 68 q10 -5 19 -1 M54 88 q12 -4 21 1" stroke="#E8956B" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M142 68 q-10 -5 -19 -1 M146 88 q-12 -4 -21 1" stroke="#E8956B" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- eyes -->
+  <circle cx="82" cy="80" r="7" fill="#3b3b3b"/><circle cx="118" cy="80" r="7" fill="#3b3b3b"/>
+  <circle cx="84.5" cy="77.5" r="2.2" fill="#fff"/><circle cx="120.5" cy="77.5" r="2.2" fill="#fff"/>
+  <!-- nose + mouth -->
+  <ellipse cx="100" cy="90" rx="4.5" ry="3.2" fill="#E8956B"/>
+  <path d="M93 95 q7 6 14 0" stroke="#3b3b3b" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- whiskers -->
+  <line x1="50" y1="86" x2="24" y2="80" stroke="#c98a3f" stroke-width="2.2"/>
+  <line x1="50" y1="94" x2="24" y2="96" stroke="#c98a3f" stroke-width="2.2"/>
+  <line x1="150" y1="86" x2="176" y2="80" stroke="#c98a3f" stroke-width="2.2"/>
+  <line x1="150" y1="94" x2="176" y2="96" stroke="#c98a3f" stroke-width="2.2"/>
+</svg>

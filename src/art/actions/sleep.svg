@@ -1,0 +1,26 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- little bed / cushion shadow -->
+  <ellipse cx="104" cy="168" rx="82" ry="20" fill="#000" opacity="0.06"/>
+  <!-- Zzz -->
+  <text x="150" y="54" font-family="'Trebuchet MS',sans-serif" font-size="26" font-weight="bold" fill="#F4A63B">Z</text>
+  <text x="168" y="38" font-family="'Trebuchet MS',sans-serif" font-size="19" font-weight="bold" fill="#F4A63B" opacity="0.75">z</text>
+  <text x="180" y="26" font-family="'Trebuchet MS',sans-serif" font-size="13" font-weight="bold" fill="#F4A63B" opacity="0.55">z</text>
+  <!-- tail curled over the body -->
+  <path d="M150 150 Q170 138 160 116 Q150 118 148 134 Q142 146 122 150 Z" fill="#F4A63B"/>
+  <!-- curled body, lying down -->
+  <ellipse cx="100" cy="146" rx="66" ry="38" fill="#F4A63B"/>
+  <!-- tucked front paw -->
+  <ellipse cx="66" cy="162" rx="16" ry="10" fill="#E8945F"/>
+  <!-- head, resting, eyes closed -->
+  <g transform="translate(58,120) rotate(-6)">
+    <path d="M-14 -34 L-22 -58 L4 -36 Z" fill="#F7B955"/>
+    <path d="M32 -30 L42 -54 L12 -34 Z" fill="#F7B955"/>
+    <path d="M-11 -37 L-16 -50 L2 -37 Z" fill="#E8956B"/>
+    <path d="M28 -33 L34 -46 L15 -35 Z" fill="#E8956B"/>
+    <circle r="36" fill="#F7B955"/>
+    <path d="M-24 -2 q9 8 18 0" stroke="#3b3b3b" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+    <path d="M6 -2 q9 8 18 0" stroke="#3b3b3b" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+    <ellipse cy="14" rx="4.2" ry="3" fill="#E8956B"/>
+    <path d="M-4 19 q4 4 8 0" stroke="#3b3b3b" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

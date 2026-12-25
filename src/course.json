@@ -1,0 +1,2089 @@
+[
+ {
+  "slug": "greetings",
+  "ico": "👋",
+  "fa": "سلام و آشنایی",
+  "en": "Greetings",
+  "age": "۳ تا ۵ سال",
+  "little": 1,
+  "words": [
+   {
+    "k": "hello",
+    "w": "hello",
+    "fa": "سلام",
+    "en": "You say this when you arrive.",
+    "def": "A greeting you use when you meet someone."
+   },
+   {
+    "k": "goodbye",
+    "w": "goodbye",
+    "fa": "خداحافظ",
+    "en": "You say this when you leave.",
+    "def": "What you say when you go away."
+   },
+   {
+    "k": "please",
+    "w": "please",
+    "fa": "لطفاً"
+   },
+   {
+    "k": "thankyou",
+    "w": "thank you",
+    "fa": "ممنون"
+   },
+   {
+    "k": "yes",
+    "w": "yes",
+    "fa": "بله"
+   },
+   {
+    "k": "no",
+    "w": "no",
+    "fa": "نه"
+   }
+  ],
+  "say": [
+   {
+    "k": "say_name",
+    "en": "What's your name?",
+    "fa": "اسمت چیه؟"
+   },
+   {
+    "k": "say_myname",
+    "en": "My name is Pishi!",
+    "fa": "اسم من پیشی است!"
+   },
+   {
+    "k": "say_how",
+    "en": "How are you?",
+    "fa": "حالت چطوره؟"
+   },
+   {
+    "k": "say_fine",
+    "en": "I'm fine, thank you!",
+    "fa": "خوبم، ممنون!"
+   },
+   {
+    "k": "say_nice",
+    "en": "Nice to meet you!",
+    "fa": "از دیدنت خوشحالم!"
+   }
+  ],
+  "chants": [
+   {
+    "k": "chant",
+    "lines": [
+     [
+      "👋",
+      "Hello! Hello! What's your name?",
+      "دست تکان دادن"
+     ],
+     [
+      "🎲",
+      "Hello! Hello! Let's play a game!",
+      "هر دو دست بالا"
+     ],
+     [
+      "🐱",
+      "My name is Pishi. How are you?",
+      "دست روی سینه، بعد اشاره به دوست"
+     ],
+     [
+      "😊",
+      "I'm fine, thank you! How are you?",
+      "دست روی قلب"
+     ],
+     [
+      "🙏",
+      "Please and thank you — yes and no!",
+      "دو کف دست جلوی سینه؛ سر تکان دادن"
+     ],
+     [
+      "👋",
+      "Wave your hand and say hello!",
+      "دست تکان دادن"
+     ],
+     [
+      "👋",
+      "Goodbye! Goodbye! See you soon!",
+      "دست تکان دادن"
+     ],
+     [
+      "🌙",
+      "Goodbye! Goodbye! Wave to the moon!",
+      "دست تکان دادن رو به آسمان"
+     ]
+    ],
+    "at": [
+     0,
+     3.02,
+     6.22,
+     8.58,
+     11.36,
+     14.48,
+     16.74,
+     19.74
+    ]
+   }
+  ],
+  "guide": {
+   "pit": [
+    [
+     "thank you",
+     "صدای th در فارسی نیست و «تَنک» یا «سَنک» می‌شود. نوک زبان را کمی بین دندان‌ها بگذارید و فوت کنید."
+    ],
+    [
+     "please",
+     "«پِلیز» نشود؛ pl یک ضرب است."
+    ],
+    [
+     "مهم‌ترین قانون این سن",
+     "غلط بچه را تصحیح نکنید؛ فقط شکل درست را خودتان دوباره بگویید."
+    ]
+   ],
+   "game": [
+    "عروسک پیشی",
+    "عروسک صفحهٔ آخر را روی مداد بچسبانید. پیشی از هر بچه می‌پرسد What's your name? و بچه جواب می‌دهد My name is …! پیشی می‌گوید Nice to meet you!"
+   ],
+   "sent": "با عروسک بپرسید How are you? بچه‌ها با هم: I'm fine, thank you!",
+   "home": "هر صبح اولین جملهٔ روز را انگلیسی بگویید: Hello! و صبر کنید بچه جواب بدهد: Hello!",
+   "rows": [
+    [
+     "hello",
+     [
+      "hello",
+      "thankyou",
+      "no"
+     ]
+    ],
+    [
+     "yes",
+     [
+      "please",
+      "yes",
+      "goodbye"
+     ]
+    ],
+    [
+     "thankyou",
+     [
+      "no",
+      "hello",
+      "thankyou"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "colors",
+  "ico": "🎨",
+  "fa": "رنگ‌ها",
+  "en": "Colors",
+  "age": "۵ تا ۹ سال",
+  "little": 0,
+  "words": [
+   {
+    "k": "hello",
+    "w": "hello",
+    "fa": "سلام",
+    "en": "You say this when you arrive.",
+    "def": "A greeting you use when you meet someone."
+   },
+   {
+    "k": "goodbye",
+    "w": "goodbye",
+    "fa": "خداحافظ",
+    "en": "You say this when you leave.",
+    "def": "What you say when you go away."
+   },
+   {
+    "k": "red",
+    "w": "red",
+    "fa": "قرمز",
+    "en": "The color of an apple.",
+    "def": "A warm color, like blood or fire."
+   },
+   {
+    "k": "blue",
+    "w": "blue",
+    "fa": "آبی",
+    "en": "The color of the sky.",
+    "def": "The color of the sea and the sky."
+   },
+   {
+    "k": "green",
+    "w": "green",
+    "fa": "سبز",
+    "en": "The color of grass.",
+    "def": "The color of leaves and grass."
+   },
+   {
+    "k": "yellow",
+    "w": "yellow",
+    "fa": "زرد",
+    "en": "The color of the sun.",
+    "def": "The color of lemons and bananas."
+   },
+   {
+    "k": "orange",
+    "w": "orange",
+    "fa": "نارنجی",
+    "en": "A color — and a fruit!",
+    "def": "Both a color and a round citrus fruit."
+   },
+   {
+    "k": "purple",
+    "w": "purple",
+    "fa": "بنفش",
+    "en": "Mix red and blue to make it.",
+    "def": "A color made from red and blue."
+   }
+  ],
+  "say": [
+   {
+    "k": "say_q",
+    "en": "What color is it?",
+    "fa": "چه رنگی است؟"
+   },
+   {
+    "k": "say_a",
+    "en": "It's red!",
+    "fa": "قرمز است!"
+   }
+  ],
+  "chants": [
+   {
+    "k": "chant",
+    "lines": [
+     [
+      "👋",
+      "Hello, hello, wave with me,",
+      "دست تکان دادن"
+     ],
+     [
+      "👏",
+      "red and yellow — one, two, three!",
+      "سه بار دست زدن"
+     ],
+     [
+      "👉",
+      "green and blue and purple too,",
+      "اشاره به سه چیز رنگی کلاس"
+     ],
+     [
+      "🤝",
+      "hello, hello, hello to you!",
+      "دست دادن با دوست"
+     ],
+     [
+      "👋",
+      "Goodbye, goodbye, wave once more,",
+      "دست تکان دادن"
+     ],
+     [
+      "👏",
+      "orange, purple — clap for four!",
+      "چهار بار دست زدن"
+     ],
+     [
+      "🫶",
+      "See you soon, my friend, it's true —",
+      "دست روی قلب"
+     ],
+     [
+      "👋",
+      "goodbye, goodbye, goodbye to you!",
+      "دست تکان دادن"
+     ]
+    ],
+    "at": [
+     0,
+     2.14,
+     5.04,
+     7.16,
+     9.86,
+     12.88,
+     15.46,
+     17.68
+    ]
+   }
+  ],
+  "guide": {
+   "pit": [
+    [
+     "blue",
+     "«بِلو» نشود؛ bl یک ضرب است. با هر کلمه یک بار دست بزنید."
+    ],
+    [
+     "green",
+     "«گِرین» نشود؛ gr هم یک ضرب است."
+    ]
+   ],
+   "game": [
+    "بدو پیدا کن",
+    "بگویید Touch something red! بچه‌ها باید زود چیزی قرمز در کلاس پیدا کنند و به آن دست بزنند. بعد رنگ بعدی."
+   ],
+   "sent": "یک مداد رنگی بالا بگیرید: What color is it? کلاس با هم: It's red!",
+   "home": "سر سفره یا در خیابان به چیزی اشاره کنید و بپرسید What color is it?",
+   "rows": null
+  }
+ },
+ {
+  "slug": "animals",
+  "ico": "🦁",
+  "fa": "حیوانات",
+  "en": "Animals",
+  "age": "۵ تا ۹ سال",
+  "little": 0,
+  "words": [
+   {
+    "k": "cat",
+    "w": "cat",
+    "fa": "گربه",
+    "en": "It says meow.",
+    "def": "A small furry pet that purrs."
+   },
+   {
+    "k": "dog",
+    "w": "dog",
+    "fa": "سگ",
+    "en": "It says woof.",
+    "def": "A loyal animal that barks."
+   },
+   {
+    "k": "bird",
+    "w": "bird",
+    "fa": "پرنده",
+    "en": "It sings and lives in a nest.",
+    "def": "The name for every animal with feathers."
+   },
+   {
+    "k": "fish",
+    "w": "fish",
+    "fa": "ماهی",
+    "en": "It lives in water and has no legs.",
+    "def": "An animal that lives in water and has fins."
+   },
+   {
+    "k": "cow",
+    "w": "cow",
+    "fa": "گاو",
+    "en": "It gives us milk.",
+    "def": "A large farm animal that gives milk."
+   },
+   {
+    "k": "duck",
+    "w": "duck",
+    "fa": "اردک",
+    "en": "It says quack.",
+    "def": "A water bird with a flat beak."
+   },
+   {
+    "k": "frog",
+    "w": "frog",
+    "fa": "قورباغه",
+    "en": "It is green and it hops.",
+    "def": "A small green animal that jumps and swims."
+   },
+   {
+    "k": "rabbit",
+    "w": "rabbit",
+    "fa": "خرگوش",
+    "en": "It has long ears and hops.",
+    "def": "A small animal with long ears."
+   },
+   {
+    "k": "sheep",
+    "w": "sheep",
+    "fa": "گوسفند",
+    "en": "It is white and woolly.",
+    "def": "A farm animal covered in wool."
+   },
+   {
+    "k": "horse",
+    "w": "horse",
+    "fa": "اسب",
+    "en": "You can ride it.",
+    "def": "A large animal people ride."
+   },
+   {
+    "k": "monkey",
+    "w": "monkey",
+    "fa": "میمون",
+    "en": "It climbs trees.",
+    "def": "A clever animal that climbs and swings."
+   },
+   {
+    "k": "elephant",
+    "w": "elephant",
+    "fa": "فیل",
+    "en": "It is very big and grey.",
+    "def": "The biggest land animal, with a long trunk."
+   },
+   {
+    "k": "lion",
+    "w": "lion",
+    "fa": "شیر",
+    "en": "It is the king of animals.",
+    "def": "A big wild cat with a mane."
+   },
+   {
+    "k": "snake",
+    "w": "snake",
+    "fa": "مار",
+    "en": "It is long and has no legs.",
+    "def": "A long animal with no legs that slides."
+   },
+   {
+    "k": "spider",
+    "w": "spider",
+    "fa": "عنکبوت",
+    "en": "It has eight legs.",
+    "def": "A small animal with eight legs that makes webs."
+   }
+  ],
+  "say": [
+   {
+    "k": "say_q",
+    "en": "What is it?",
+    "fa": "این چیه؟"
+   },
+   {
+    "k": "say_a",
+    "en": "It's a cat!",
+    "fa": "گربه است!"
+   },
+   {
+    "k": "say_an",
+    "en": "It's an elephant!",
+    "fa": "فیل است!"
+   }
+  ],
+  "chants": [
+   {
+    "k": "chant",
+    "lines": [
+     [
+      "🔎",
+      "At the zoo, at the zoo, what will we see?",
+      "دست سایبان چشم؛ نگاه به دوروبر"
+     ],
+     [
+      "🐵🦁🐘",
+      "A monkey, a lion, an elephant — whee!",
+      "ادای میمون، شیر و فیل"
+     ],
+     [
+      "🐍🕷️",
+      "A snake, a spider, up and down,",
+      "دست مثل مار؛ انگشت‌ها مثل پای عنکبوت"
+     ],
+     [
+      "😄",
+      "the funniest animals in the town!",
+      "خنده با دست روی شکم"
+     ],
+     [
+      "🐰🐴",
+      "A rabbit hops, a horse says neigh,",
+      "پرش خرگوش؛ دویدن اسب"
+     ],
+     [
+      "🐑🐶",
+      "the sheep and the dog want to play!",
+      "ادای گوسفند و سگ"
+     ],
+     [
+      "🔄",
+      "Round and round, let's sing again,",
+      "چرخیدن دور خود"
+     ],
+     [
+      "🎉",
+      "at the zoo with all our friends!",
+      "گرفتن دست دوست"
+     ]
+    ],
+    "at": [
+     0,
+     2.96,
+     6.62,
+     9.48,
+     11.74,
+     14.3,
+     16.5,
+     18.8
+    ]
+   },
+   {
+    "k": "chant2",
+    "lines": [
+     [
+      "🔎",
+      "What is it? What is it? Come and see!",
+      "دست سایبان چشم"
+     ],
+     [
+      "🐱🐶🐦",
+      "A cat, a dog, a bird — one, two, three!",
+      "شمردن با انگشت"
+     ],
+     [
+      "🐟🐄🦆",
+      "A fish, a cow, a duck, and a green frog,",
+      "ادای هر حیوان"
+     ],
+     [
+      "🐸",
+      "hopping and swimming — hello, hello!",
+      "پریدن، بعد شنا"
+     ],
+     [
+      "🐦",
+      "The red bird flies up in the sky,",
+      "بال زدن"
+     ],
+     [
+      "🐟",
+      "the blue fish swims — goodbye, goodbye!",
+      "شنا، بعد دست تکان دادن"
+     ],
+     [
+      "👏",
+      "Cat and dog and cow and duck,",
+      "دست زدن با هر حیوان"
+     ],
+     [
+      "🍀",
+      "see you soon — good luck, good luck!",
+      "دست تکان دادن"
+     ]
+    ],
+    "at": [
+     0,
+     2.78,
+     7.44,
+     10.74,
+     14.44,
+     16.58,
+     19.84,
+     22.0
+    ]
+   }
+  ],
+  "guide": {
+   "pit": [
+    [
+     "snake, spider",
+     "«اِسنیک» و «اِسپایدِر» نشود. اول فقط sss بگویید، بعد بقیه را بچسبانید. snake یک ضرب است و spider دو ضرب."
+    ],
+    [
+     "fish / sheep",
+     "i در fish کوتاه است و ee در sheep کشیده. برای sheep دست‌ها را از هم باز کنید."
+    ],
+    [
+     "a cat / an elephant",
+     "توضیح دستوری ندهید؛ فقط an elephant را چند بار بشنوند."
+    ]
+   ],
+   "game": [
+    "این چیه؟",
+    "یک کارت را پشت کاغذ پنهان کنید و کم‌کم بیرون بیاورید. کلاس می‌پرسد What is it? و حدس می‌زند It's a …! در گوشی، دکمهٔ 🙈 همین کار را می‌کند."
+   ],
+   "sent": "هر بچه ادای یک حیوان را درمی‌آورد؛ بقیه می‌گویند It's a …! پانزده حیوان برای یک جلسه زیاد است: در دو جلسه درس بدهید.",
+   "home": "چند عروسک یا عکس حیوان بچینید و نوبتی بپرسید What is it?",
+   "rows": [
+    [
+     "dog",
+     [
+      "cat",
+      "dog",
+      "bird"
+     ]
+    ],
+    [
+     "snake",
+     [
+      "spider",
+      "lion",
+      "snake"
+     ]
+    ],
+    [
+     "sheep",
+     [
+      "sheep",
+      "fish",
+      "cow"
+     ]
+    ],
+    [
+     "elephant",
+     [
+      "monkey",
+      "elephant",
+      "horse"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "numbers",
+  "ico": "🔢",
+  "fa": "عددها",
+  "en": "Numbers",
+  "age": "۵ تا ۹ سال",
+  "little": 0,
+  "words": [
+   {
+    "k": "one",
+    "w": "one",
+    "fa": "یک",
+    "en": "1",
+    "def": "The first number."
+   },
+   {
+    "k": "two",
+    "w": "two",
+    "fa": "دو",
+    "en": "2",
+    "def": "The number after one."
+   },
+   {
+    "k": "three",
+    "w": "three",
+    "fa": "سه",
+    "en": "3",
+    "def": "The number after two."
+   },
+   {
+    "k": "four",
+    "w": "four",
+    "fa": "چهار",
+    "en": "4",
+    "def": "The number after three."
+   },
+   {
+    "k": "five",
+    "w": "five",
+    "fa": "پنج",
+    "en": "5",
+    "def": "How many fingers on one hand."
+   },
+   {
+    "k": "six",
+    "w": "six",
+    "fa": "شش",
+    "en": "6",
+    "def": "The number after five."
+   },
+   {
+    "k": "seven",
+    "w": "seven",
+    "fa": "هفت",
+    "en": "7",
+    "def": "The number of days in a week."
+   },
+   {
+    "k": "eight",
+    "w": "eight",
+    "fa": "هشت",
+    "en": "8",
+    "def": "How many legs a spider has."
+   },
+   {
+    "k": "nine",
+    "w": "nine",
+    "fa": "نه",
+    "en": "9",
+    "def": "The number before ten."
+   },
+   {
+    "k": "ten",
+    "w": "ten",
+    "fa": "ده",
+    "en": "10",
+    "def": "Two hands of fingers."
+   }
+  ],
+  "say": [
+   {
+    "k": "say_q",
+    "en": "How many?",
+    "fa": "چند تا؟"
+   },
+   {
+    "k": "say_a",
+    "en": "Three cats!",
+    "fa": "سه تا گربه!"
+   }
+  ],
+  "chants": [
+   {
+    "k": "chant",
+    "lines": [
+     [
+      "☝️",
+      "One, two, three — count with me!",
+      "یک، دو، سه با انگشت"
+     ],
+     [
+      "🥢",
+      "Four, five, six — pick up sticks!",
+      "ادای برداشتن چوب از زمین"
+     ],
+     [
+      "🙌",
+      "Seven, eight, nine, and ten,",
+      "باز کردن انگشت‌ها تا ده"
+     ],
+     [
+      "👏",
+      "now let's count them all again!",
+      "دست زدن"
+     ]
+    ],
+    "at": [
+     0,
+     2.7,
+     6.2,
+     8.84
+    ]
+   }
+  ],
+  "guide": {
+   "pit": [
+    [
+     "three",
+     "صدای th: نوک زبان کمی بین دندان‌ها؛ «تِری» یا «سِری» نشود."
+    ],
+    [
+     "one",
+     "اول one صدای w است: لب‌ها گرد، مثل فوت‌کردن شمع؛ «وان» با «و»ی فارسی نشود."
+    ]
+   ],
+   "game": [
+    "گروه شوید!",
+    "دست بزنید؛ وقتی ایستادید بگویید Three! بچه‌ها باید زود گروه‌های سه‌نفره شوند و با هم بشمارند."
+   ],
+   "sent": "چند مداد بالا بگیرید: How many? کلاس می‌شمارد و جواب می‌دهد.",
+   "home": "پله‌ها یا قاشق‌ها را با هم انگلیسی بشمارید، بعد بپرسید How many?",
+   "rows": [
+    [
+     "three",
+     [
+      "three",
+      "five",
+      "eight"
+     ]
+    ],
+    [
+     "six",
+     [
+      "nine",
+      "six",
+      "two"
+     ]
+    ],
+    [
+     "ten",
+     [
+      "one",
+      "seven",
+      "ten"
+     ]
+    ],
+    [
+     "four",
+     [
+      "four",
+      "eight",
+      "five"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "family",
+  "ico": "👨‍👩‍👧",
+  "fa": "خانواده",
+  "en": "Family",
+  "age": "۵ تا ۹ سال",
+  "little": 0,
+  "words": [
+   {
+    "k": "mother",
+    "w": "mother",
+    "fa": "مادر",
+    "en": "A woman with children.",
+    "def": "Your female parent."
+   },
+   {
+    "k": "father",
+    "w": "father",
+    "fa": "پدر",
+    "en": "A man with children.",
+    "def": "Your male parent."
+   },
+   {
+    "k": "sister",
+    "w": "sister",
+    "fa": "خواهر",
+    "en": "A girl in your family.",
+    "def": "A girl with the same parents as you."
+   },
+   {
+    "k": "brother",
+    "w": "brother",
+    "fa": "برادر",
+    "en": "A boy in your family.",
+    "def": "A boy with the same parents as you."
+   },
+   {
+    "k": "baby",
+    "w": "baby",
+    "fa": "نوزاد",
+    "en": "A very small child.",
+    "def": "A very young child who cannot walk yet."
+   },
+   {
+    "k": "grandmother",
+    "w": "grandmother",
+    "fa": "مادربزرگ",
+    "en": "Your mother's mother.",
+    "def": "The mother of your mother or father."
+   },
+   {
+    "k": "grandfather",
+    "w": "grandfather",
+    "fa": "پدربزرگ",
+    "en": "Your father's father.",
+    "def": "The father of your mother or father."
+   }
+  ],
+  "say": [
+   {
+    "k": "say_q",
+    "en": "Who is it?",
+    "fa": "این کیه؟"
+   },
+   {
+    "k": "say_a",
+    "en": "It's my mother!",
+    "fa": "مادر من است!"
+   }
+  ],
+  "chants": [
+   {
+    "k": "chant",
+    "lines": [
+     [
+      "👩‍👦",
+      "Mother, father, sister, brother,",
+      "بالا آوردن چهار انگشت، یکی‌یکی"
+     ],
+     [
+      "🫂",
+      "we all love one another!",
+      "بغل کردن خود"
+     ],
+     [
+      "👶",
+      "Baby laughs and grandma sings,",
+      "تاب دادن نوزاد؛ دست جلوی دهان برای آواز"
+     ],
+     [
+      "👏",
+      "grandpa claps — our family sings!",
+      "دست زدن"
+     ]
+    ],
+    "at": [
+     0,
+     2.04,
+     3.62,
+     5.9
+    ]
+   }
+  ],
+  "guide": {
+   "pit": [
+    [
+     "mother, father, brother",
+     "th اینجا با صداست: نوک زبان بین دندان‌ها، گلو بلرزد. «مازِر» یا «مادِر» نشود."
+    ],
+    [
+     "brother",
+     "«بِرادِر» نشود؛ br یک ضرب است."
+    ],
+    [
+     "grandma, grandpa",
+     "در سرود شکل خودمانی grandmother و grandfather آمده است."
+    ]
+   ],
+   "game": [
+    "بازی نقش‌ها",
+    "هفت بچه هرکدام یک کارت می‌گیرند. یک نفر معرفی می‌کند: It's my mother! It's my brother! بعد نقش‌ها عوض می‌شود."
+   ],
+   "sent": "هر بچه خانواده‌اش را نقاشی می‌کند و نشان می‌دهد. بپرسید Who is it? کسی را مجبور نکنید دربارهٔ خانوادهٔ خودش بگوید؛ می‌تواند خانوادهٔ پیشی را بکشد.",
+   "home": "یک عکس خانوادگی نشان دهید و بپرسید Who is it? جالب است: mother و «مادر»، brother و «برادر» از یک ریشه‌اند.",
+   "rows": [
+    [
+     "mother",
+     [
+      "mother",
+      "grandfather",
+      "baby"
+     ]
+    ],
+    [
+     "brother",
+     [
+      "sister",
+      "grandmother",
+      "brother"
+     ]
+    ],
+    [
+     "grandfather",
+     [
+      "father",
+      "grandfather",
+      "baby"
+     ]
+    ],
+    [
+     "sister",
+     [
+      "sister",
+      "father",
+      "grandmother"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "food",
+  "ico": "🍎",
+  "fa": "خوراکی‌ها",
+  "en": "Food",
+  "age": "۵ تا ۹ سال",
+  "little": 0,
+  "words": [
+   {
+    "k": "apple",
+    "w": "apple",
+    "fa": "سیب",
+    "en": "A round red fruit.",
+    "def": "A round fruit, often red or green."
+   },
+   {
+    "k": "bread",
+    "w": "bread",
+    "fa": "نان",
+    "en": "It is made from flour.",
+    "def": "Food made from flour and baked."
+   },
+   {
+    "k": "milk",
+    "w": "milk",
+    "fa": "شیر",
+    "en": "A white drink from a cow.",
+    "def": "A white drink that comes from cows."
+   },
+   {
+    "k": "water",
+    "w": "water",
+    "fa": "آب",
+    "en": "You drink it every day.",
+    "def": "The clear liquid we all need to live."
+   },
+   {
+    "k": "rice",
+    "w": "rice",
+    "fa": "برنج",
+    "en": "Small white grains you cook.",
+    "def": "Small white grains you cook and eat."
+   },
+   {
+    "k": "egg",
+    "w": "egg",
+    "fa": "تخم‌مرغ",
+    "en": "A bird lays it.",
+    "def": "Oval food that comes from a hen."
+   },
+   {
+    "k": "banana",
+    "w": "banana",
+    "fa": "موز",
+    "en": "A long yellow fruit.",
+    "def": "A long yellow fruit you peel."
+   },
+   {
+    "k": "cheese",
+    "w": "cheese",
+    "fa": "پنیر",
+    "en": "It is made from milk.",
+    "def": "A food made from milk."
+   }
+  ],
+  "say": [
+   {
+    "k": "say_q",
+    "en": "Would you like some rice?",
+    "fa": "برنج می‌خواهی؟"
+   },
+   {
+    "k": "say_yn",
+    "en": "Yes, please! / No, thank you!",
+    "fa": "بله لطفاً! / نه ممنون!"
+   },
+   {
+    "k": "say_like",
+    "en": "I like apples!",
+    "fa": "من سیب دوست دارم!"
+   }
+  ],
+  "chants": [
+   {
+    "k": "chant",
+    "lines": [
+     [
+      "✋",
+      "Apple, bread, and rice and egg,",
+      "شمردن خوراکی‌ها با انگشت"
+     ],
+     [
+      "🥛🙏",
+      "milk and water — yes, please!",
+      "ادای نوشیدن؛ دست روی قلب"
+     ],
+     [
+      "🍌😋",
+      "Banana, cheese, I'm hungry now,",
+      "پوست کندن موز؛ دست روی شکم"
+     ],
+     [
+      "🙏😋",
+      "thank you, thank you — yum, yum, yum!",
+      "دست روی قلب؛ مالیدن شکم"
+     ]
+    ],
+    "at": [
+     0,
+     2.9,
+     5.66,
+     8.14
+    ]
+   }
+  ],
+  "guide": {
+   "pit": [
+    [
+     "bread",
+     "«بِرِد» نشود؛ br یک ضرب است."
+    ],
+    [
+     "cheese / milk",
+     "ee در cheese کشیده است و i در milk کوتاه."
+    ],
+    [
+     "جواب درست",
+     "Yes, please جواب تعارف است (Would you like…?). جواب Do you like…? می‌شود Yes, I do."
+    ]
+   ],
+   "game": [
+    "مغازهٔ پیشی",
+    "کارت‌ها را روی میز بچینید. یک بچه فروشنده است: Would you like some rice? مشتری: Yes, please! یا No, thank you! بعد جا عوض می‌کنند."
+   ],
+   "sent": "هر بچه یک خوراکی انتخاب می‌کند و می‌گوید I like …!",
+   "home": "سر سفره تعارف انگلیسی کنید: Would you like some bread? بچه: Yes, please!",
+   "rows": [
+    [
+     "bread",
+     [
+      "apple",
+      "bread",
+      "milk"
+     ]
+    ],
+    [
+     "banana",
+     [
+      "banana",
+      "egg",
+      "rice"
+     ]
+    ],
+    [
+     "cheese",
+     [
+      "water",
+      "apple",
+      "cheese"
+     ]
+    ],
+    [
+     "egg",
+     [
+      "rice",
+      "egg",
+      "banana"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "body",
+  "ico": "🙋",
+  "fa": "بدن من",
+  "en": "My Body",
+  "age": "۵ تا ۹ سال",
+  "little": 0,
+  "words": [
+   {
+    "k": "head",
+    "w": "head",
+    "fa": "سر",
+    "en": "You wear a hat on it.",
+    "def": "The part of your body above your neck."
+   },
+   {
+    "k": "hand",
+    "w": "hand",
+    "fa": "دست",
+    "en": "You write with it.",
+    "def": "The part at the end of your arm."
+   },
+   {
+    "k": "eye",
+    "w": "eye",
+    "fa": "چشم",
+    "en": "You see with it.",
+    "def": "The part you use to see."
+   },
+   {
+    "k": "nose",
+    "w": "nose",
+    "fa": "بینی",
+    "en": "You smell with it.",
+    "def": "The part you use to smell."
+   },
+   {
+    "k": "mouth",
+    "w": "mouth",
+    "fa": "دهان",
+    "en": "You eat with it.",
+    "def": "The part you use to eat and speak."
+   },
+   {
+    "k": "ear",
+    "w": "ear",
+    "fa": "گوش",
+    "en": "You hear with it.",
+    "def": "The part you use to hear."
+   },
+   {
+    "k": "foot",
+    "w": "foot",
+    "fa": "پا",
+    "en": "It has five toes.",
+    "def": "The part at the end of your leg."
+   },
+   {
+    "k": "hair",
+    "w": "hair",
+    "fa": "مو",
+    "en": "It grows on your head.",
+    "def": "It grows on top of your head."
+   }
+  ],
+  "say": [
+   {
+    "k": "say_say",
+    "en": "Touch your nose!",
+    "fa": "به بینی‌ات دست بزن!"
+   },
+   {
+    "k": "say_say2",
+    "en": "Touch your head!",
+    "fa": "به سرت دست بزن!"
+   }
+  ],
+  "chants": [
+   {
+    "k": "chant",
+    "lines": [
+     [
+      "🙋",
+      "Head and hand and eye and ear,",
+      "دست زدن به سر، دست، چشم، گوش"
+     ],
+     [
+      "👃",
+      "touch your nose — it's here, it's here!",
+      "دست زدن به بینی"
+     ],
+     [
+      "👄🦶",
+      "Mouth and foot and hair on top,",
+      "دست زدن به دهان، پا، مو"
+     ],
+     [
+      "🤸",
+      "jump up high and stop, stop, stop!",
+      "پرش بلند؛ بعد مجسمه"
+     ]
+    ],
+    "at": [
+     0,
+     2.24,
+     5.34,
+     7.38
+    ]
+   }
+  ],
+  "guide": {
+   "pit": [
+    [
+     "mouth",
+     "th آخر: زبان بین دندان‌ها؛ «ماوس» یا «ماوت» نشود."
+    ],
+    [
+     "foot",
+     "oo کوتاه است؛ «فوت» را نکشید."
+    ]
+   ],
+   "game": [
+    "پیشی می‌گوید",
+    "فقط وقتی بگویید Pishi says touch your nose! باید انجام دهند. بدون Pishi says هرکس حرکت کرد یک دور دستیار شما می‌شود."
+   ],
+   "sent": "نوبت بچه‌هاست: یکی فرمان می‌دهد Touch your …! و کلاس انجام می‌دهد.",
+   "home": "جلوی آینه بگویید Touch your ear! و جا عوض کنید تا بچه فرمان بدهد.",
+   "rows": [
+    [
+     "hand",
+     [
+      "foot",
+      "hand",
+      "ear"
+     ]
+    ],
+    [
+     "eye",
+     [
+      "eye",
+      "hand",
+      "mouth"
+     ]
+    ],
+    [
+     "foot",
+     [
+      "nose",
+      "hair",
+      "foot"
+     ]
+    ],
+    [
+     "mouth",
+     [
+      "mouth",
+      "hand",
+      "foot"
+     ]
+    ]
+   ],
+   "match": [
+    "nose",
+    "ear",
+    "hair",
+    "eye"
+   ]
+  }
+ },
+ {
+  "slug": "clothes",
+  "ico": "👕",
+  "fa": "لباس‌ها",
+  "en": "Clothes",
+  "age": "۵ تا ۹ سال",
+  "little": 0,
+  "words": [
+   {
+    "k": "shirt",
+    "w": "shirt",
+    "fa": "پیراهن",
+    "en": "It has buttons and two sleeves.",
+    "def": "Clothing for the top of your body."
+   },
+   {
+    "k": "dress",
+    "w": "dress",
+    "fa": "پیراهن بلند",
+    "en": "A girl wears it. It has a skirt.",
+    "def": "A one-piece garment girls wear."
+   },
+   {
+    "k": "shoes",
+    "w": "shoes",
+    "fa": "کفش",
+    "en": "You wear them to walk outside.",
+    "def": "Strong things on your feet for walking outside."
+   },
+   {
+    "k": "hat",
+    "w": "hat",
+    "fa": "کلاه",
+    "en": "You wear it on your head.",
+    "def": "You wear this on your head."
+   },
+   {
+    "k": "coat",
+    "w": "coat",
+    "fa": "پالتو",
+    "en": "You wear it when it is cold.",
+    "def": "Warm clothing for cold weather."
+   },
+   {
+    "k": "socks",
+    "w": "socks",
+    "fa": "جوراب",
+    "en": "They go inside your shoes.",
+    "def": "Soft clothes you wear inside your shoes."
+   },
+   {
+    "k": "scarf",
+    "w": "scarf",
+    "fa": "شال‌گردن",
+    "en": "You wear it around your neck.",
+    "def": "A long warm cloth for your neck."
+   },
+   {
+    "k": "trousers",
+    "w": "trousers",
+    "fa": "شلوار",
+    "en": "You wear them on your legs.",
+    "def": "Clothing for both your legs."
+   }
+  ],
+  "say": [
+   {
+    "k": "say_q",
+    "en": "What are you wearing?",
+    "fa": "چی پوشیدی؟"
+   },
+   {
+    "k": "say_a",
+    "en": "I'm wearing a hat!",
+    "fa": "کلاه پوشیده‌ام!"
+   },
+   {
+    "k": "say_a2",
+    "en": "I'm wearing shoes!",
+    "fa": "کفش پوشیده‌ام!"
+   }
+  ],
+  "chants": [
+   {
+    "k": "chant",
+    "lines": [
+     [
+      "👕",
+      "Shirt and dress and socks and shoes,",
+      "اشاره به لباس‌ها"
+     ],
+     [
+      "🤔",
+      "put them on — which will you choose?",
+      "ادای فکر کردن"
+     ],
+     [
+      "🎩",
+      "Hat on head and coat on top,",
+      "ادای کلاه گذاشتن و پالتو پوشیدن"
+     ],
+     [
+      "🧣",
+      "scarf around — and stop, stop, stop!",
+      "ادای پیچیدن شال‌گردن؛ بعد مجسمه"
+     ],
+     [
+      "🔴🔵",
+      "A red hat and blue shoes too,",
+      "اشاره به چیز قرمز و آبی"
+     ],
+     [
+      "🟢",
+      "green socks — how about you?",
+      "اشاره به چیز سبز؛ بعد به دوست"
+     ],
+     [
+      "😄",
+      "Getting dressed is fun to do,",
+      "ادای لباس پوشیدن"
+     ],
+     [
+      "👋",
+      "shirt and dress and me and you!",
+      "اشاره به خود و دوست"
+     ]
+    ],
+    "at": [
+     0,
+     2.04,
+     4.76,
+     6.6,
+     10.14,
+     12.3,
+     14.9,
+     16.68
+    ]
+   }
+  ],
+  "guide": {
+   "pit": [
+    [
+     "scarf",
+     "«اِسکارف» نشود؛ اول sss، بعد بقیه."
+    ],
+    [
+     "dress, trousers",
+     "«دِرِس» و «تِراوزِرز» نشود؛ dr و tr یک ضرب‌اند."
+    ],
+    [
+     "shoes, socks, trousers",
+     "جمع‌اند و a نمی‌گیرند: I'm wearing shoes."
+    ]
+   ],
+   "game": [
+    "چمدان پیشی",
+    "کارت‌ها را در کیف بگذارید. هر بچه یکی درمی‌آورد، ادای پوشیدنش را درمی‌آورد و می‌گوید I'm wearing …!"
+   ],
+   "sent": "دونفره: What are you wearing? — I'm wearing …! فقط دربارهٔ کارت‌ها؛ لباس بچه‌ها را مقایسه نکنید.",
+   "home": "وقت لباس پوشیدن به یک تکه از لباس بچه اشاره کنید: What are you wearing?",
+   "rows": [
+    [
+     "shirt",
+     [
+      "shirt",
+      "shoes",
+      "hat"
+     ]
+    ],
+    [
+     "dress",
+     [
+      "trousers",
+      "socks",
+      "dress"
+     ]
+    ],
+    [
+     "scarf",
+     [
+      "hat",
+      "scarf",
+      "shoes"
+     ]
+    ],
+    [
+     "socks",
+     [
+      "socks",
+      "shirt",
+      "trousers"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "weather",
+  "ico": "🌈",
+  "fa": "آب‌وهوا",
+  "en": "Weather",
+  "age": "۵ تا ۹ سال",
+  "little": 0,
+  "words": [
+   {
+    "k": "sun",
+    "w": "sun",
+    "fa": "خورشید",
+    "en": "It is hot and bright in the sky.",
+    "def": "The bright star that gives us light."
+   },
+   {
+    "k": "rain",
+    "w": "rain",
+    "fa": "باران",
+    "en": "Water falling from the sky.",
+    "def": "Water that falls from clouds."
+   },
+   {
+    "k": "snow",
+    "w": "snow",
+    "fa": "برف",
+    "en": "White and cold, it falls in winter.",
+    "def": "White frozen water that falls in winter."
+   },
+   {
+    "k": "wind",
+    "w": "wind",
+    "fa": "باد",
+    "en": "You cannot see it, but it moves things.",
+    "def": "Moving air you can feel."
+   },
+   {
+    "k": "cloud",
+    "w": "cloud",
+    "fa": "ابر",
+    "en": "It is white and in the sky.",
+    "def": "White or grey shapes in the sky."
+   },
+   {
+    "k": "hot",
+    "w": "hot",
+    "fa": "گرم",
+    "en": "The opposite of cold.",
+    "def": "Having a high temperature."
+   },
+   {
+    "k": "cold",
+    "w": "cold",
+    "fa": "سرد",
+    "en": "The opposite of hot.",
+    "def": "Having a low temperature."
+   },
+   {
+    "k": "rainbow",
+    "w": "rainbow",
+    "fa": "رنگین‌کمان",
+    "en": "Seven colors in the sky after rain.",
+    "def": "A colored arc in the sky after rain."
+   }
+  ],
+  "say": [
+   {
+    "k": "say_q",
+    "en": "What's the weather like?",
+    "fa": "هوا چطوره؟"
+   },
+   {
+    "k": "say_a",
+    "en": "It's cold!",
+    "fa": "سرد است!"
+   }
+  ],
+  "chants": [
+   {
+    "k": "chant",
+    "lines": [
+     [
+      "☀️❄️",
+      "Sun is hot and snow is cold,",
+      "باد زدن خود با دست؛ بعد لرزیدن"
+     ],
+     [
+      "🌧️",
+      "rain is falling — brave and bold!",
+      "انگشت‌ها مثل باران"
+     ],
+     [
+      "💨☁️",
+      "Wind and cloud up in the sky,",
+      "تاب خوردن مثل باد؛ دست‌ها بالا"
+     ],
+     [
+      "🌈",
+      "rainbow, rainbow — way up high!",
+      "کشیدن کمان با دست"
+     ],
+     [
+      "🔴🟡",
+      "Red and yellow, green and blue,",
+      "اشاره به رنگ‌ها"
+     ],
+     [
+      "👀",
+      "in the rainbow — I see you!",
+      "دست سایبان چشم؛ اشاره به دوست"
+     ],
+     [
+      "🤷",
+      "What's the weather? Look and see —",
+      "بالا انداختن شانه؛ نگاه به پنجره"
+     ],
+     [
+      "☀️🌧️❄️",
+      "sun and rain and snow for me!",
+      "خورشید، باران و برف با دست"
+     ]
+    ],
+    "at": [
+     0,
+     2.18,
+     4.94,
+     6.92,
+     10.12,
+     12.64,
+     15.0,
+     17.86
+    ]
+   }
+  ],
+  "guide": {
+   "pit": [
+    [
+     "snow",
+     "«اِسنو» نشود؛ اول sss بگویید، بعد «نُو» را بچسبانید."
+    ],
+    [
+     "cloud",
+     "«کِلاود» نشود؛ cl یک ضرب است."
+    ],
+    [
+     "wind, weather",
+     "w با لب گرد است، نه «و»ی فارسی."
+    ]
+   ],
+   "game": [
+    "هواشناس کلاس",
+    "یک بچه هواشناس می‌شود و کارتی را پنهانی می‌بیند. با حرکت نشان می‌دهد؛ کلاس حدس می‌زند: It's raining! It's cold!"
+   ],
+   "sent": "کنار پنجره: What's the weather like? جواب واقعی امروز را با هم بگویید. هر روز کلاس را با همین شروع کنید.",
+   "home": "هر صبح از پنجره بیرون را نگاه کنید: What's the weather like?",
+   "rows": [
+    [
+     "sun",
+     [
+      "sun",
+      "rain",
+      "snow"
+     ]
+    ],
+    [
+     "snow",
+     [
+      "hot",
+      "wind",
+      "snow"
+     ]
+    ],
+    [
+     "cloud",
+     [
+      "wind",
+      "cloud",
+      "sun"
+     ]
+    ],
+    [
+     "rain",
+     [
+      "rainbow",
+      "rain",
+      "cold"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "classroom",
+  "ico": "📚",
+  "fa": "کلاس درس",
+  "en": "Classroom",
+  "age": "۵ تا ۹ سال",
+  "little": 0,
+  "words": [
+   {
+    "k": "book",
+    "w": "book",
+    "fa": "کتاب",
+    "en": "You read it.",
+    "def": "Pages with words, joined together."
+   },
+   {
+    "k": "pen",
+    "w": "pen",
+    "fa": "خودکار",
+    "en": "You write with it — it has ink.",
+    "def": "A tool for writing with ink."
+   },
+   {
+    "k": "pencil",
+    "w": "pencil",
+    "fa": "مداد",
+    "en": "You write with it — you can rub it out.",
+    "def": "A writing tool made of wood."
+   },
+   {
+    "k": "desk",
+    "w": "desk",
+    "fa": "میز",
+    "en": "You sit at it and write.",
+    "def": "A table you work at."
+   },
+   {
+    "k": "chair",
+    "w": "chair",
+    "fa": "صندلی",
+    "en": "You sit on it.",
+    "def": "Furniture you sit on."
+   },
+   {
+    "k": "bag",
+    "w": "bag",
+    "fa": "کیف",
+    "en": "You carry your books in it.",
+    "def": "You carry things in it."
+   },
+   {
+    "k": "door",
+    "w": "door",
+    "fa": "در",
+    "en": "You open it to come in.",
+    "def": "You open this to enter a room."
+   },
+   {
+    "k": "window",
+    "w": "window",
+    "fa": "پنجره",
+    "en": "You look out of it.",
+    "def": "Glass in a wall you look through."
+   }
+  ],
+  "say": [
+   {
+    "k": "say_q",
+    "en": "Where is the book?",
+    "fa": "کتاب کجاست؟"
+   },
+   {
+    "k": "say_a",
+    "en": "It's on the desk!",
+    "fa": "روی میز است!"
+   },
+   {
+    "k": "say_open",
+    "en": "Open your book!",
+    "fa": "کتابت را باز کن!"
+   },
+   {
+    "k": "say_close",
+    "en": "Close the door!",
+    "fa": "در را ببند!"
+   }
+  ],
+  "chants": [
+   {
+    "k": "chant",
+    "lines": [
+     [
+      "📖✏️",
+      "Book and pen and pencil too,",
+      "ادای خواندن و نوشتن"
+     ],
+     [
+      "🪑",
+      "desk and chair for me and you!",
+      "دست زدن به میز و صندلی"
+     ],
+     [
+      "🎒🚪",
+      "Bag and door and window wide,",
+      "ادای انداختن کیف؛ باز کردن در"
+     ],
+     [
+      "👋",
+      "come in, come in — step inside!",
+      "دعوت با دست"
+     ],
+     [
+      "📖",
+      "Open your book, one, two, three,",
+      "باز کردن کتاب؛ شمردن"
+     ],
+     [
+      "🚪",
+      "close the door and sit with me!",
+      "بستن در؛ نشستن"
+     ],
+     [
+      "🏫",
+      "In our classroom, me and you,",
+      "اشاره به خود و دوستان"
+     ],
+     [
+      "😊",
+      "learning English — how are you?",
+      "دست روی قلب"
+     ]
+    ],
+    "at": [
+     0,
+     1.94,
+     4.24,
+     6.5,
+     8.94,
+     11.54,
+     13.6,
+     15.72
+    ]
+   }
+  ],
+  "guide": {
+   "pit": [
+    [
+     "pencil",
+     "بخش اول را محکم‌تر بگویید: PEN-cil"
+    ],
+    [
+     "book",
+     "oo کوتاه است؛ «بوک» را نکشید."
+    ],
+    [
+     "window",
+     "w با لب گرد است."
+    ]
+   ],
+   "game": [
+    "کجاست؟",
+    "یک بچه چشم‌هایش را می‌بندد؛ کتاب را روی چیزی بگذارید. بقیه با «گرم» و «سرد» کمک می‌کنند: Hot! Cold! وقتی پیدا شد: It's on the …!"
+   ],
+   "sent": "هر روز همین دو فرمان را به‌جای فارسی بگویید: Open your book! — Close the door! جالب است: door و «در» از یک ریشه‌اند.",
+   "home": "کتابی را روی چیزی بگذارید و بپرسید Where is the book?",
+   "rows": [
+    [
+     "pencil",
+     [
+      "book",
+      "pencil",
+      "bag"
+     ]
+    ],
+    [
+     "desk",
+     [
+      "chair",
+      "door",
+      "desk"
+     ]
+    ],
+    [
+     "window",
+     [
+      "window",
+      "bag",
+      "pen"
+     ]
+    ],
+    [
+     "chair",
+     [
+      "book",
+      "chair",
+      "window"
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "actions",
+  "ico": "🏃",
+  "fa": "کارها و حرکت‌ها",
+  "en": "Actions",
+  "age": "۵ تا ۹ سال",
+  "little": 0,
+  "words": [
+   {
+    "k": "run",
+    "w": "run",
+    "fa": "دویدن",
+    "en": "You do it fast with your feet.",
+    "def": "To move very fast on your feet."
+   },
+   {
+    "k": "jump",
+    "w": "jump",
+    "fa": "پریدن",
+    "en": "You go up in the air.",
+    "def": "To push yourself up into the air."
+   },
+   {
+    "k": "walk",
+    "w": "walk",
+    "fa": "راه رفتن",
+    "en": "You do it slowly with your feet.",
+    "def": "To move on your feet, not fast."
+   },
+   {
+    "k": "sit",
+    "w": "sit",
+    "fa": "نشستن",
+    "en": "You do it on a chair.",
+    "def": "To rest on a chair."
+   },
+   {
+    "k": "stand",
+    "w": "stand",
+    "fa": "ایستادن",
+    "en": "The opposite of sit.",
+    "def": "To be on your feet, not sitting."
+   },
+   {
+    "k": "sleep",
+    "w": "sleep",
+    "fa": "خوابیدن",
+    "en": "You do it at night in bed.",
+    "def": "To rest with your eyes closed at night."
+   },
+   {
+    "k": "eat",
+    "w": "eat",
+    "fa": "خوردن",
+    "en": "You do it with food.",
+    "def": "To put food in your mouth."
+   },
+   {
+    "k": "drink",
+    "w": "drink",
+    "fa": "نوشیدن",
+    "en": "You do it with water.",
+    "def": "To swallow a liquid."
+   }
+  ],
+  "say": [
+   {
+    "k": "say_q",
+    "en": "What can you do?",
+    "fa": "چه کاری بلدی؟"
+   },
+   {
+    "k": "say_a",
+    "en": "I can jump!",
+    "fa": "من می‌توانم بپرم!"
+   }
+  ],
+  "chants": [
+   {
+    "k": "chant",
+    "lines": [
+     [
+      "🏃",
+      "Run, run, run and jump so high,",
+      "دویدن درجا؛ پرش"
+     ],
+     [
+      "👋",
+      "walk and sit and wave goodbye!",
+      "راه رفتن، نشستن، دست تکان دادن"
+     ],
+     [
+      "🧍😴",
+      "Stand up tall and sleep so deep,",
+      "صاف ایستادن؛ ادای خواب"
+     ],
+     [
+      "🍎🥛",
+      "eat and drink — no time to sleep!",
+      "ادای خوردن و نوشیدن"
+     ],
+     [
+      "💪",
+      "I can run and I can jump,",
+      "دویدن و پریدن درجا"
+     ],
+     [
+      "🦶",
+      "I can walk and I can stomp!",
+      "راه رفتن و پا کوبیدن"
+     ],
+     [
+      "⚡🐢",
+      "Do it fast and do it slow,",
+      "تند، بعد خیلی آهسته"
+     ],
+     [
+      "🎉",
+      "one more time and off we go!",
+      "چرخیدن؛ دست زدن"
+     ]
+    ],
+    "at": [
+     0,
+     2.84,
+     5.48,
+     7.84,
+     10.72,
+     12.62,
+     14.72,
+     17.1
+    ]
+   }
+  ],
+  "guide": {
+   "pit": [
+    [
+     "stand, sleep",
+     "«اِستَند» و «اِسلیپ» نشود؛ اول sss، بعد بقیه."
+    ],
+    [
+     "drink",
+     "«دِرینک» نشود؛ dr یک ضرب است."
+    ],
+    [
+     "walk",
+     "l خوانده نمی‌شود."
+    ]
+   ],
+   "game": [
+    "مجسمه",
+    "فرمان بدهید Run! Jump! Walk! بچه‌ها انجام می‌دهند. با Stop! همه مجسمه می‌شوند. جا کم است؟ همه درجا."
+   ],
+   "sent": "هر بچه یک حرکت نشان می‌دهد و می‌گوید I can …! کلاس تکرار می‌کند.",
+   "home": "نوبتی فرمان بدهید: Jump! Sit! Sleep! بچه هم به شما فرمان بدهد.",
+   "rows": [
+    [
+     "jump",
+     [
+      "jump",
+      "sleep",
+      "sit"
+     ]
+    ],
+    [
+     "sleep",
+     [
+      "run",
+      "sleep",
+      "stand"
+     ]
+    ],
+    [
+     "drink",
+     [
+      "walk",
+      "jump",
+      "drink"
+     ]
+    ],
+    [
+     "run",
+     [
+      "run",
+      "sit",
+      "sleep"
+     ]
+    ]
+   ]
+  }
+ }
+]

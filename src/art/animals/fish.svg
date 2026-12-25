@@ -1,0 +1,20 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- bubbles -->
+  <circle cx="22" cy="46" r="4" fill="#BBDEFB"/><circle cx="36" cy="30" r="6" fill="#BBDEFB"/>
+  <!-- tail -->
+  <path d="M48 100 L14 68 L16 132 Z" fill="#1565C0"/>
+  <!-- body -->
+  <ellipse cx="122" cy="102" rx="68" ry="46" fill="#1E88E5"/>
+  <!-- top fin -->
+  <path d="M104 58 q22 -24 42 -4 q-18 15 -42 4 Z" fill="#1565C0"/>
+  <!-- bottom fin -->
+  <path d="M104 146 q22 24 42 4 q-18 -15 -42 -4 Z" fill="#1565C0"/>
+  <!-- belly highlight -->
+  <ellipse cx="128" cy="118" rx="38" ry="16" fill="#90CAF9"/>
+  <!-- scale marks -->
+  <path d="M146 92 q8 8 0 16 M162 90 q8 8 0 16" stroke="#1565C0" stroke-width="3" fill="none"/>
+  <!-- eye -->
+  <circle cx="168" cy="88" r="9" fill="#fff"/><circle cx="170.5" cy="88" r="5" fill="#3b3b3b"/>
+  <!-- mouth -->
+  <path d="M186 100 q8 4 0 8" stroke="#0D47A1" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- legs, left side -->
+  <path d="M68 108 Q38 88 16 70 M68 120 Q34 116 8 112 M68 132 Q34 140 10 152 M68 142 Q40 166 22 186"
+        stroke="#5E35B1" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <!-- legs, right side -->
+  <path d="M132 108 Q162 88 184 70 M132 120 Q166 116 192 112 M132 132 Q166 140 190 152 M132 142 Q160 166 178 186"
+        stroke="#5E35B1" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <!-- abdomen -->
+  <ellipse cx="100" cy="132" rx="42" ry="38" fill="#7E57C2"/>
+  <circle cx="82" cy="122" r="6" fill="#6A3FB5"/><circle cx="118" cy="140" r="7" fill="#6A3FB5"/>
+  <!-- head -->
+  <circle cx="100" cy="82" r="30" fill="#8E6BB3"/>
+  <!-- big friendly eyes -->
+  <circle cx="88" cy="78" r="9" fill="#3b3b3b"/><circle cx="112" cy="78" r="9" fill="#3b3b3b"/>
+  <circle cx="91" cy="75" r="3" fill="#fff"/><circle cx="115" cy="75" r="3" fill="#fff"/>
+  <!-- small extra eyes -->
+  <circle cx="78" cy="92" r="4" fill="#3b3b3b"/><circle cx="122" cy="92" r="4" fill="#3b3b3b"/>
+  <!-- smile -->
+  <path d="M90 96 q10 7 20 0" stroke="#3b3b3b" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

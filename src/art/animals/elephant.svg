@@ -1,0 +1,19 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- ears -->
+  <ellipse cx="44" cy="98" rx="34" ry="40" fill="#90A4AE"/>
+  <ellipse cx="156" cy="98" rx="34" ry="40" fill="#90A4AE"/>
+  <ellipse cx="44" cy="98" rx="19" ry="25" fill="#B0BEC5"/>
+  <ellipse cx="156" cy="98" rx="19" ry="25" fill="#B0BEC5"/>
+  <!-- body -->
+  <ellipse cx="100" cy="152" rx="54" ry="38" fill="#B0BEC5"/>
+  <!-- head -->
+  <circle cx="100" cy="98" r="52" fill="#B0BEC5"/>
+  <!-- trunk, raised (swing gesture) -->
+  <path d="M82 134 q-18 22 -6 46 q12 8 24 -2 q10 -20 -2 -46 Z" fill="#B0BEC5"/>
+  <!-- eyes -->
+  <circle cx="82" cy="90" r="7" fill="#3b3b3b"/><circle cx="118" cy="90" r="7" fill="#3b3b3b"/>
+  <circle cx="84.5" cy="87.5" r="2.2" fill="#fff"/><circle cx="120.5" cy="87.5" r="2.2" fill="#fff"/>
+  <!-- tusks -->
+  <path d="M76 124 q-8 14 0 24" stroke="#FFF8EC" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M124 124 q8 14 0 24" stroke="#FFF8EC" stroke-width="7" fill="none" stroke-linecap="round"/>
+</svg>

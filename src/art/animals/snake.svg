@@ -1,0 +1,17 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- coiled body -->
+  <path d="M38 172 Q16 130 58 118 Q102 106 92 76 Q84 50 112 44 Q140 38 136 68"
+        fill="none" stroke="#8BC34A" stroke-width="30" stroke-linecap="round"/>
+  <!-- diamond belly marks -->
+  <ellipse cx="50" cy="148" rx="9" ry="6" fill="#558B2F" transform="rotate(-40 50 148)"/>
+  <ellipse cx="76" cy="108" rx="9" ry="6" fill="#558B2F" transform="rotate(-15 76 108)"/>
+  <ellipse cx="96" cy="70" rx="9" ry="6" fill="#558B2F" transform="rotate(20 96 70)"/>
+  <!-- head -->
+  <circle cx="136" cy="62" r="28" fill="#9CCC65"/>
+  <!-- eyes -->
+  <circle cx="146" cy="52" r="5.5" fill="#3b3b3b"/><circle cx="148.2" cy="49.8" r="1.8" fill="#fff"/>
+  <!-- forked tongue -->
+  <path d="M162 66 L182 62 M182 62 L177 55 M182 62 L178 70" stroke="#E53935" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <!-- smile -->
+  <path d="M124 74 q10 8 20 2" stroke="#558B2F" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

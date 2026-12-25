@@ -1,0 +1,31 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- ground shadow -->
+  <ellipse cx="102" cy="188" rx="56" ry="7" fill="#000" opacity="0.08"/>
+  <!-- bowl of milk -->
+  <path d="M118 168 Q118 188 152 188 Q186 188 186 168 Z" fill="#90CAF9"/>
+  <ellipse cx="152" cy="168" rx="34" ry="10" fill="#E9F5FF"/>
+  <path d="M130 167 q8 -5 16 0 q8 5 16 0" stroke="#BBDEFB" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- droplet -->
+  <path d="M108 150 Q114 160 108 166 Q102 160 108 150 Z" fill="#90CAF9"/>
+  <!-- tail relaxed -->
+  <path d="M56 152 Q30 156 26 132 Q34 132 40 148 Q46 158 62 160 Z" fill="#F4A63B"/>
+  <!-- haunches, crouched toward the bowl -->
+  <ellipse cx="82" cy="154" rx="48" ry="32" fill="#F4A63B"/>
+  <rect x="60" y="150" width="15" height="26" rx="7.5" fill="#E8945F"/>
+  <rect x="92" y="156" width="15" height="26" rx="7.5" fill="#E8945F"/>
+  <!-- body leaning down to the bowl -->
+  <ellipse cx="100" cy="120" rx="38" ry="38" fill="#F4A63B" transform="rotate(14 100 120)"/>
+  <!-- head, bowed down, tongue lapping -->
+  <g transform="translate(120,140) rotate(18)">
+    <path d="M-28 -30 L-36 -60 L-6 -34 Z" fill="#F7B955"/>
+    <path d="M28 -30 L38 -60 L4 -34 Z" fill="#F7B955"/>
+    <path d="M-24 -34 L-29 -50 L-10 -34 Z" fill="#E8956B"/>
+    <path d="M24 -34 L31 -50 L10 -34 Z" fill="#E8956B"/>
+    <circle r="38" fill="#F7B955"/>
+    <circle cx="-16" cy="-6" r="7" fill="#3b3b3b"/><circle cx="16" cy="-6" r="7" fill="#3b3b3b"/>
+    <circle cx="-13.5" cy="-8.5" r="2.2" fill="#fff"/><circle cx="18.5" cy="-8.5" r="2.2" fill="#fff"/>
+    <ellipse cy="4" rx="4.5" ry="3.2" fill="#E8956B"/>
+    <path d="M-6 9 q6 4 12 0" stroke="#3b3b3b" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path d="M-2 12 Q0 30 4 40 Q10 30 6 14 Z" fill="#F28FA0"/>
+  </g>
+</svg>

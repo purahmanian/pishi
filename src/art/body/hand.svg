@@ -1,0 +1,21 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- motion / wave lines -->
+  <path d="M152 46 q10 -6 8 -16 M162 62 q12 -3 12 -13 M148 30 q6 -8 2 -16" stroke="#c9c9c9" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- sleeve cuff -->
+  <rect x="58" y="148" width="84" height="44" rx="16" fill="#8E6BB3"/>
+  <rect x="58" y="148" width="84" height="10" rx="5" fill="#7856A0"/>
+  <!-- wrist -->
+  <rect x="72" y="128" width="56" height="34" rx="16" fill="#F3C89A"/>
+  <!-- palm -->
+  <ellipse cx="100" cy="106" rx="42" ry="36" fill="#F3C89A"/>
+  <!-- fingers -->
+  <rect x="42" y="58" width="22" height="56" rx="11" transform="rotate(-20 53 86)" fill="#F3C89A"/>
+  <rect x="68" y="36" width="22" height="62" rx="11" transform="rotate(-7 79 67)" fill="#F3C89A"/>
+  <rect x="90" y="28" width="22" height="64" rx="11" fill="#F3C89A"/>
+  <rect x="112" y="36" width="22" height="62" rx="11" transform="rotate(7 123 67)" fill="#F3C89A"/>
+  <!-- thumb -->
+  <rect x="30" y="92" width="20" height="46" rx="10" transform="rotate(-48 40 115)" fill="#F3C89A"/>
+  <!-- creases -->
+  <path d="M56 96 q6 3 12 0 M80 78 q6 3 12 0 M100 70 q6 2 12 0 M120 78 q6 3 12 0" stroke="#E0AD7B" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M78 116 q22 10 44 0" stroke="#E0AD7B" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>

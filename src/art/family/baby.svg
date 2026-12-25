@@ -1,0 +1,22 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- feet -->
+  <ellipse cx="80" cy="196" rx="10" ry="6" fill="#F0C8A0"/><ellipse cx="120" cy="196" rx="10" ry="6" fill="#F0C8A0"/>
+  <!-- body: onesie, sitting -->
+  <ellipse cx="100" cy="176" rx="36" ry="26" fill="#FFCC80"/>
+  <!-- little raised arms -->
+  <ellipse cx="60" cy="158" rx="9" ry="9" fill="#F0C8A0"/><ellipse cx="140" cy="158" rx="9" ry="9" fill="#F0C8A0"/>
+  <!-- bib -->
+  <path d="M84 150 q16 12 32 0 q-2 12 -16 12 q-14 0 -16 -12 Z" fill="#FFF8EC"/>
+  <path d="M100 152 l2.4 4.8 5.2 0.6 -3.8 3.6 0.9 5.2 -4.7 -2.6 -4.7 2.6 0.9 -5.2 -3.8 -3.6 5.2 -0.6 Z" fill="#FDD835"/>
+  <!-- head, big for baby proportions -->
+  <circle cx="100" cy="122" r="34" fill="#F0C8A0"/>
+  <!-- one tiny curl -->
+  <path d="M96 92 q3 -9 10 -6 q3 4 -2 7" stroke="#6D4C41" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- blush -->
+  <ellipse cx="78" cy="130" rx="6" ry="4" fill="#FBC7B9"/><ellipse cx="122" cy="130" rx="6" ry="4" fill="#FBC7B9"/>
+  <!-- big eyes -->
+  <circle cx="86" cy="118" r="7.5" fill="#3b3b3b"/><circle cx="114" cy="118" r="7.5" fill="#3b3b3b"/>
+  <circle cx="88.6" cy="115.2" r="2.3" fill="#fff"/><circle cx="116.6" cy="115.2" r="2.3" fill="#fff"/>
+  <!-- happy open mouth -->
+  <ellipse cx="100" cy="132" rx="7" ry="5" fill="#fff" stroke="#3b3b3b" stroke-width="2"/>
+</svg>

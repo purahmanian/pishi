@@ -2,7 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#F4A63B">
+<link rel="apple-touch-icon" href="../icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
 <title>Color Cup · Pishi</title>
 <style>
   :root { --brand:#F4A63B; --red:#E53935; --blue:#1E88E5; --green:#43A047; --yellow:#FBC02D; --orange:#FB8C00; --purple:#8E24AA; }
@@ -15,7 +19,7 @@
   header .t { font-size:19px; font-weight:bold; }
   header .s { font-size:11px; opacity:.9; margin-inline-start:auto; }
   main { flex:1; overflow-y:auto; padding:16px; max-width:560px; margin:0 auto; width:100%; }
-  .hint { text-align:center; color:#a89a80; font-size:14px; margin-bottom:14px; }
+  .hint { text-align:center; color:#6b5c45; font-size:14px; margin-bottom:14px; }
   .bigbtn { width:100%; background:var(--brand); color:#fff; border:0; border-radius:14px; padding:15px;
     font-size:18px; font-weight:bold; font-family:inherit; box-shadow:0 3px 0 #d78e26; margin-top:10px; }
   .bigbtn:active { transform:translateY(2px); box-shadow:none; }
@@ -36,7 +40,7 @@
     padding:22px; text-align:center; margin-bottom:12px; }
   .word-stage .big { font-size:30px; font-weight:bold; min-height:44px; letter-spacing:.5px; }
   .word-stage .drop { height:90px; display:flex; justify-content:center; align-items:center; }
-  .roundnum { text-align:center; color:#a89a80; font-size:13px; margin-bottom:6px; }
+  .roundnum { text-align:center; color:#6b5c45; font-size:13px; margin-bottom:6px; }
   .award { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; }
   .award button { font-size:30px; padding:14px; border-radius:14px; border:0; background:#fff;
     box-shadow:0 3px 10px rgba(0,0,0,.08); font-family:inherit; }
@@ -52,6 +56,7 @@
 </head>
 <body>
 <header>
+  <a href="../index.html" aria-label="صفحهٔ اصلی" id="homeA" style="display:none;text-decoration:none;font-size:21px;margin-right:8px">🏠</a>
   <svg width="34" height="34" viewBox="0 0 200 200"><circle cx="100" cy="82" r="44" fill="#fff"/><path d="M66 52 L60 22 L88 42 Z" fill="#fff"/><path d="M134 52 L140 22 L112 42 Z" fill="#fff"/><circle cx="84" cy="78" r="7" fill="#F4A63B"/><circle cx="116" cy="78" r="7" fill="#F4A63B"/><path d="M96 92 q4 4 8 0" stroke="#F4A63B" stroke-width="4" fill="none"/></svg>
   <div class="t">Color Cup 🏆</div>
   <div class="s fa">بازی گروهی کلاس · بدون اینترنت</div>
@@ -65,7 +70,9 @@
 <div class="cheer" id="cheer">🎉</div>
 
 <script>
+var AUDIO = {
 /*__AUDIO__*/
+};
 
 const WORDS = [
   {k:'red',c:'var(--red)',hex:'#E53935'},{k:'blue',c:'var(--blue)',hex:'#1E88E5'},
@@ -129,5 +136,19 @@ function nextRound(){ round++; if (round>=ROUNDS){ state='end'; render(); } else
 
 render();
 </script>
+<script>
+  if (navigator.serviceWorker) {
+    try {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('../sw.js', { scope: '../' }).catch((err) => {
+          console.warn('SW registration failed (scope likely rejected without Service-Worker-Allowed header):', err);
+        });
+      });
+    } catch (err) {
+      console.warn('SW registration skipped:', err);
+    }
+  }
+</script>
+<script>if(/^http/.test(location.protocol))document.getElementById("homeA").style.display="block"</script>
 </body>
 </html>

@@ -1,0 +1,22 @@
+<svg width="84" height="84" viewBox="-14 -4 228 208" xmlns="http://www.w3.org/2000/svg">
+  <!-- tail -->
+  <circle cx="158" cy="128" r="15" fill="#F7B955"/>
+  <!-- body -->
+  <ellipse cx="100" cy="158" rx="50" ry="40" fill="#F4A63B"/>
+  <!-- waving arm -->
+  <path d="M146 150 q34 -10 30 -42" stroke="#F4A63B" stroke-width="17" fill="none" stroke-linecap="round"/>
+  <circle cx="178" cy="106" r="12" fill="#F4A63B"/>
+  <!-- motion lines -->
+  <path d="M196 88 q8 -6 6 -14" stroke="#F4A63B" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.55"/>
+  <path d="M192 100 q10 -4 10 -12" stroke="#F4A63B" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.55"/>
+  <!-- head -->
+  <circle cx="100" cy="80" r="50" fill="#F7B955"/>
+  <path d="M60 46 L52 12 L86 34 Z" fill="#F7B955"/>
+  <path d="M140 46 L148 12 L114 34 Z" fill="#F7B955"/>
+  <path d="M64 40 L60 22 L78 34 Z" fill="#E8945F"/>
+  <path d="M136 40 L140 22 L122 34 Z" fill="#E8945F"/>
+  <ellipse cx="66" cy="96" rx="11" ry="7" fill="#F6B6C6"/><ellipse cx="134" cy="96" rx="11" ry="7" fill="#F6B6C6"/>
+  <circle cx="80" cy="76" r="10" fill="#3b3b3b"/><circle cx="120" cy="76" r="10" fill="#3b3b3b"/>
+  <circle cx="83" cy="72.5" r="3" fill="#fff"/><circle cx="123" cy="72.5" r="3" fill="#fff"/>
+  <path d="M84 96 Q100 112 116 96" stroke="#3b3b3b" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+</svg>

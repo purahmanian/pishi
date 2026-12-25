@@ -1,0 +1,30 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- motion lines -->
+  <path d="M8 66 Q28 62 46 66" stroke="#F4A63B" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.4"/>
+  <path d="M4 92 Q26 87 48 92" stroke="#F4A63B" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.4"/>
+  <path d="M10 118 Q30 114 50 118" stroke="#F4A63B" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.4"/>
+  <!-- ground shadow -->
+  <ellipse cx="108" cy="184" rx="58" ry="7" fill="#000" opacity="0.08"/>
+  <!-- tail streaming back -->
+  <path d="M64 120 Q30 100 12 106 Q30 116 48 126 Z" fill="#F4A63B"/>
+  <!-- back legs, stretched -->
+  <path d="M78 148 Q46 156 28 178" stroke="#F4A63B" stroke-width="19" fill="none" stroke-linecap="round"/>
+  <path d="M90 152 Q84 164 72 176" stroke="#E8945F" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <!-- body, leaning into the run -->
+  <ellipse cx="108" cy="138" rx="52" ry="30" fill="#F4A63B" transform="rotate(-10 108 138)"/>
+  <!-- front legs, reaching forward -->
+  <path d="M132 154 Q158 150 176 172" stroke="#F4A63B" stroke-width="19" fill="none" stroke-linecap="round"/>
+  <path d="M120 158 Q126 168 114 178" stroke="#E8945F" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <!-- head, forward and determined -->
+  <g transform="translate(152,96) rotate(-8)">
+    <path d="M-28 -30 L-36 -60 L-6 -34 Z" fill="#F7B955"/>
+    <path d="M26 -34 L34 -62 L4 -38 Z" fill="#F7B955"/>
+    <path d="M-24 -34 L-29 -50 L-10 -34 Z" fill="#E8956B"/>
+    <path d="M22 -37 L28 -51 L8 -38 Z" fill="#E8956B"/>
+    <circle r="38" fill="#F7B955"/>
+    <circle cx="-15" cy="-2" r="7" fill="#3b3b3b"/><circle cx="16" cy="-4" r="7" fill="#3b3b3b"/>
+    <circle cx="-12.5" cy="-4.5" r="2.2" fill="#fff"/><circle cx="18.5" cy="-6.5" r="2.2" fill="#fff"/>
+    <ellipse cx="4" cy="8" rx="4.5" ry="3.2" fill="#E8956B"/>
+    <path d="M-2 13 q6 8 14 2" stroke="#3b3b3b" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

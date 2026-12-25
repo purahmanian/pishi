@@ -1,0 +1,19 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- hands -->
+  <ellipse cx="66" cy="188" rx="8" ry="8" fill="#F0C8A0"/><ellipse cx="134" cy="188" rx="8" ry="8" fill="#F0C8A0"/>
+  <!-- body: child dress -->
+  <ellipse cx="100" cy="172" rx="40" ry="32" fill="#F28FA0"/>
+  <ellipse cx="100" cy="142" rx="14" ry="6" fill="#FFF8EC"/>
+  <!-- pigtails -->
+  <ellipse cx="58" cy="88" rx="13" ry="19" fill="#6D4C41" transform="rotate(-16 58 88)"/>
+  <ellipse cx="142" cy="88" rx="13" ry="19" fill="#6D4C41" transform="rotate(16 142 88)"/>
+  <circle cx="58" cy="76" r="4" fill="#FBC02D"/><circle cx="142" cy="76" r="4" fill="#FBC02D"/>
+  <!-- hair cap -->
+  <path d="M66 78 Q100 60 134 78 Q124 66 100 64 Q76 66 66 78 Z" fill="#6D4C41"/>
+  <!-- face -->
+  <circle cx="100" cy="100" r="36" fill="#F0C8A0"/>
+  <circle cx="86" cy="97" r="6" fill="#3b3b3b"/><circle cx="114" cy="97" r="6" fill="#3b3b3b"/>
+  <circle cx="88" cy="94.8" r="1.8" fill="#fff"/><circle cx="116" cy="94.8" r="1.8" fill="#fff"/>
+  <ellipse cx="100" cy="106" rx="3.2" ry="2.4" fill="#E0AD82"/>
+  <path d="M92 113 q8 6 16 0" stroke="#3b3b3b" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+</svg>

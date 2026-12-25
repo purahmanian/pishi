@@ -1,0 +1,18 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- tail -->
+  <path d="M146 148 q36 8 22 46 q-14 12 -26 -2" stroke="#8D6E63" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <!-- body -->
+  <ellipse cx="100" cy="152" rx="46" ry="38" fill="#8D6E63"/>
+  <ellipse cx="100" cy="163" rx="24" ry="17" fill="#D7B899"/>
+  <!-- ears -->
+  <circle cx="54" cy="72" r="20" fill="#8D6E63"/><circle cx="146" cy="72" r="20" fill="#8D6E63"/>
+  <circle cx="54" cy="72" r="11" fill="#D7B899"/><circle cx="146" cy="72" r="11" fill="#D7B899"/>
+  <!-- head -->
+  <circle cx="100" cy="84" r="42" fill="#8D6E63"/>
+  <!-- face -->
+  <ellipse cx="100" cy="98" rx="30" ry="26" fill="#D7B899"/>
+  <circle cx="86" cy="88" r="7" fill="#3b3b3b"/><circle cx="114" cy="88" r="7" fill="#3b3b3b"/>
+  <circle cx="88.5" cy="85.5" r="2.2" fill="#fff"/><circle cx="116.5" cy="85.5" r="2.2" fill="#fff"/>
+  <ellipse cx="100" cy="104" rx="6" ry="4.5" fill="#6D4C41"/>
+  <path d="M90 110 q10 8 20 0" stroke="#3b3b3b" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

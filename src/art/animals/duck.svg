@@ -1,0 +1,18 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- water ripple -->
+  <path d="M14 178 q20 -8 40 0 q20 8 40 0 q20 -8 40 0 q20 8 40 0" stroke="#B3E5FC" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- tail -->
+  <path d="M152 138 q20 -4 17 -22 q-14 6 -17 22 Z" fill="#FBC02D"/>
+  <!-- body -->
+  <ellipse cx="100" cy="138" rx="54" ry="36" fill="#FDD835"/>
+  <!-- wing -->
+  <path d="M78 118 q30 -6 34 30 q-24 8 -40 -10 Z" fill="#FBC02D"/>
+  <!-- head -->
+  <circle cx="132" cy="84" r="34" fill="#FDD835"/>
+  <!-- beak -->
+  <path d="M162 86 q26 -4 26 8 q0 12 -26 8 Z" fill="#FB8C00"/>
+  <!-- eye -->
+  <circle cx="142" cy="76" r="6" fill="#3b3b3b"/><circle cx="144.2" cy="73.7" r="2" fill="#fff"/>
+  <!-- feet -->
+  <path d="M84 172 l-10 10 M84 172 l4 12 M84 172 l14 8" stroke="#FB8C00" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- back legs -->
+  <ellipse cx="38" cy="152" rx="22" ry="14" fill="#43A047" transform="rotate(-20 38 152)"/>
+  <ellipse cx="162" cy="152" rx="22" ry="14" fill="#43A047" transform="rotate(20 162 152)"/>
+  <!-- body -->
+  <ellipse cx="100" cy="130" rx="60" ry="44" fill="#66BB6A"/>
+  <!-- spots -->
+  <circle cx="68" cy="120" r="8" fill="#388E3C"/><circle cx="132" cy="128" r="10" fill="#388E3C"/>
+  <!-- belly -->
+  <ellipse cx="100" cy="152" rx="34" ry="17" fill="#E8F5E9"/>
+  <!-- eye bumps -->
+  <circle cx="72" cy="84" r="22" fill="#66BB6A"/><circle cx="128" cy="84" r="22" fill="#66BB6A"/>
+  <circle cx="72" cy="80" r="12" fill="#3b3b3b"/><circle cx="128" cy="80" r="12" fill="#3b3b3b"/>
+  <circle cx="75.5" cy="76" r="4" fill="#fff"/><circle cx="131.5" cy="76" r="4" fill="#fff"/>
+  <!-- mouth -->
+  <path d="M64 126 q36 18 72 0" stroke="#2E7D32" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- front feet -->
+  <path d="M54 170 l-8 10 M54 170 l0 12 M54 170 l8 10" stroke="#388E3C" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M146 170 l-8 10 M146 170 l0 12 M146 170 l8 10" stroke="#388E3C" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

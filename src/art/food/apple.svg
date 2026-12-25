@@ -1,0 +1,13 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- leaf -->
+  <path d="M108 46 q26 -14 32 10 q-22 10 -32 -10 Z" fill="#43A047"/>
+  <!-- stem -->
+  <path d="M100 58 q-2 -16 10 -24" stroke="#6D4C2F" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <!-- body -->
+  <path d="M100 64 C62 60 40 96 44 132 C48 168 74 184 100 184 C126 184 152 168 156 132 C160 96 138 60 100 64 Z" fill="#E53935"/>
+  <!-- top / bottom dimples -->
+  <path d="M88 66 q12 -10 24 0" stroke="#C62828" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M92 182 q8 6 16 0" stroke="#C62828" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- highlight -->
+  <ellipse cx="76" cy="112" rx="14" ry="26" fill="#ffffff" opacity="0.3"/>
+</svg>

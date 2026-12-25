@@ -1,0 +1,30 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- ground shadow -->
+  <ellipse cx="100" cy="188" rx="40" ry="6" fill="#000" opacity="0.08"/>
+  <!-- tail, down for balance -->
+  <path d="M132 130 Q152 150 142 178 Q132 178 130 156 Q126 138 118 128 Z" fill="#F4A63B"/>
+  <!-- legs, straight and tall -->
+  <rect x="78" y="146" width="16" height="42" rx="8" fill="#F4A63B"/>
+  <rect x="106" y="146" width="16" height="42" rx="8" fill="#E8945F"/>
+  <ellipse cx="86" cy="188" rx="12" ry="7" fill="#F4A63B"/>
+  <ellipse cx="114" cy="188" rx="12" ry="7" fill="#E8945F"/>
+  <!-- body, tall and upright -->
+  <ellipse cx="100" cy="118" rx="34" ry="42" fill="#F4A63B"/>
+  <!-- arms straight down at sides -->
+  <path d="M68 100 Q60 122 66 144" stroke="#F4A63B" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M132 100 Q140 122 134 144" stroke="#F4A63B" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <!-- head held high -->
+  <g transform="translate(100,54)">
+    <path d="M-28 -30 L-38 -60 L-4 -34 Z" fill="#F7B955"/>
+    <path d="M28 -30 L38 -60 L4 -34 Z" fill="#F7B955"/>
+    <path d="M-24 -34 L-31 -50 L-10 -34 Z" fill="#E8956B"/>
+    <path d="M24 -34 L31 -50 L10 -34 Z" fill="#E8956B"/>
+    <circle r="38" fill="#F7B955"/>
+    <circle cx="-16" cy="-2" r="7" fill="#3b3b3b"/><circle cx="16" cy="-2" r="7" fill="#3b3b3b"/>
+    <circle cx="-13.5" cy="-4.5" r="2.2" fill="#fff"/><circle cx="18.5" cy="-4.5" r="2.2" fill="#fff"/>
+    <ellipse cy="8" rx="4.5" ry="3.2" fill="#E8956B"/>
+    <path d="M-7 13 q7 6 14 0" stroke="#3b3b3b" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- little "tall" arrow -->
+  <path d="M168 60 L168 158 M162 66 L168 60 L174 66 M162 152 L168 158 L174 152" stroke="#F4A63B" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+</svg>

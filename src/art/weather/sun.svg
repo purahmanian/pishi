@@ -1,0 +1,18 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <g fill="#F4A63B">
+    <path d="M100,8 L113,38 L87,38 Z"/>
+    <g transform="rotate(45 100 100)"><path d="M100,8 L113,38 L87,38 Z"/></g>
+    <g transform="rotate(90 100 100)"><path d="M100,8 L113,38 L87,38 Z"/></g>
+    <g transform="rotate(135 100 100)"><path d="M100,8 L113,38 L87,38 Z"/></g>
+    <g transform="rotate(180 100 100)"><path d="M100,8 L113,38 L87,38 Z"/></g>
+    <g transform="rotate(225 100 100)"><path d="M100,8 L113,38 L87,38 Z"/></g>
+    <g transform="rotate(270 100 100)"><path d="M100,8 L113,38 L87,38 Z"/></g>
+    <g transform="rotate(315 100 100)"><path d="M100,8 L113,38 L87,38 Z"/></g>
+  </g>
+  <circle cx="100" cy="100" r="50" fill="#FFC947" stroke="#F4A63B" stroke-width="5"/>
+  <ellipse cx="70" cy="112" rx="8" ry="5" fill="#FB8C00" opacity="0.5"/>
+  <ellipse cx="130" cy="112" rx="8" ry="5" fill="#FB8C00" opacity="0.5"/>
+  <path d="M78 94 q6 -9 12 0" stroke="#B5651D" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  <path d="M110 94 q6 -9 12 0" stroke="#B5651D" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  <path d="M82 118 q18 16 36 0" stroke="#B5651D" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+</svg>
