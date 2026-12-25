@@ -1,4 +1,4 @@
-/* Pishi offline worker, v3.
+/* Pishi offline worker, v4.
  * Rules, each one learnt from a real failure:
  *  1. A saved file is answered from the phone at once. The network is never waited for, because during
  *     throttling it neither answers nor fails.
@@ -22,6 +22,14 @@ self.addEventListener('fetch',function(e){
   if(u.origin!==location.origin||r.url.indexOf(self.registration.scope)!==0)return;
   if(u.searchParams.has('fresh')||/content\.json$/.test(u.pathname))return; // offline.js asking the network on purpose
   var k=key(r.url),page=r.mode==='navigate';
+  if(page&&/index\.html$/.test(k)&&k===new URL('index.html',self.registration.scope).href){
+    // The home page runs the saver. Until offline.js has stored a checked copy, ask the network first (briefly):
+    // otherwise a home page saved by an older version would be served for ever and nothing would ever update.
+    e.respondWith(caches.open(KEEP).then(function(c){return c.match(k)}).then(function(r){
+      return r||net(new Request(k+'?fresh='+Date.now(),{cache:'no-store'}),6000).then(function(n){return n.text().then(function(t){
+        if(!n.ok||t.indexOf('PishiOffline')<0)throw new Error('not the home page');
+        return new Response(t,{headers:{'Content-Type':'text/html; charset=utf-8'}})})})['catch'](function(){
+          return saved(k).then(function(o){return o||new Response(MISSING.replace('HOME',self.registration.scope),{status:503,headers:{'Content-Type':'text/html; charset=utf-8'}})})})}));return}
   e.respondWith(saved(k).then(function(c){return c||net(r,20000)['catch'](function(){
     return page?new Response(MISSING.replace('HOME',self.registration.scope),{status:503,headers:{'Content-Type':'text/html; charset=utf-8'}}):Response.error()})}));
 });
