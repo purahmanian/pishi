@@ -1,43 +1,34 @@
-# Pishi — bite-sized English games for Persian-speaking kids
+# Pishi 🐱
 
-Single-file HTML games with native-speaker audio embedded. Each game is ONE file:
-download once, works offline forever, forwards over Telegram/Bluetooth like a photo.
-Built by the Kargah factory (see the kargah skill) — this repo is the distribution end.
+Free English lessons for young Persian-speaking children, made for teachers. Persian interface, English audio.
+Site: https://purahmanian.github.io/pishi/
 
-## The confirmed stack
-- **One .html file per game.** All audio base64-embedded, all art inline SVG.
-  No network calls, no accounts, no analytics, no student names — ever.
-  Scoreboards use animal avatars, never names (safeguarding rule, non-negotiable).
-- **Budgets:** ≤5 MB per file (audio at 48–64 kbps mono MP3), tap-first UI,
-  works on any Android browser from the last decade, Persian UI for the teacher,
-  English content for the kids.
-- **games/src/** holds templates with a `/*__AUDIO__*/` placeholder;
-  the build step injects base64 audio from the Kargah audio library.
+**The promise: once the page says ✓, the whole course is on the phone and needs no internet.**
 
-## Publishing (GitHub Pages — the host that stays reachable from Iran)
+## What is here
+11 topics (94 words, 32 sentences, 12 chants). Each has picture cards, a full-screen class view, a listening game, sentences, a chant with a truly slow version, and a print pack. Plus mixed review, a team game and two puzzles.
+
+## Change something
+All content is in `src/course.json`; drawings in `src/art`, recordings in `src/audio`. Then:
+
 ```
-gh repo create pishi --public --source . --push
-gh api repos/{owner}/pishi/pages -X POST -f build_type=workflow 2>/dev/null || true
-# or: repo Settings → Pages → Deploy from branch → main → root
+python3 build.py          # pages, games, content.json
+python3 build.py --pdf    # also the print packs (needs playwright + chromium)
+python3 tests/offline.py  # must pass before publishing
+python3 tests/lessons.py
 ```
-Site: https://<you>.github.io/pishi/ — GitHub was on Iran's 2026 allowlist and
-github.io is Fastly-fronted (reported accessible). Do NOT put this behind Cloudflare,
-Vercel or Netlify. Always have a user inside Iran confirm reachability; and remember
-the URL is the doorway, the FILE is the product — every file must survive being
-forwarded with the site gone.
+Never edit `index.html`, `topics/`, `games/` or `print/` by hand: they are generated. Pushing `main` publishes.
 
-## Adding a game
-1. Ask the Kargah skill: "new game: <idea>, week N words" — it authors src HTML
-   on the design system, generates any missing audio (TTS), injects, and updates
-   index.html.
-2. Rules that don't bend: original content only · CC0 · no coursebook brand names ·
-   color never carries meaning alone · every game playable one-handed by a 7-year-old
-   or run by a teacher from her phone.
+## Rules, and why
+| Rule | Why |
+|---|---|
+| A saved file is served from the phone first, never waiting for the network | On a throttled line the old version stayed blank for 45+ seconds |
+| A download replaces a file only if its fingerprint matches `content.json` | A block page once replaced a lesson for good |
+| Old copies go only after every new file has arrived | An update during an outage used to delete 25 of 30 files |
+| "✓ saved" means checked, file by file | It used to say so with 5 files |
+| Every lesson is one self-contained file, and the site can build one file with everything, offline | Files outlive websites |
+| No names, accounts, analytics or outside requests | Children's privacy |
+| Print packs name nobody and need no numbered tracks | They get passed on to people we don't know |
+| Topics are a library, not weeks | The teacher picks the order |
 
-## Games
-| file | what | size |
-|---|---|---|
-| games/pishi-week1.html | Week 1 flashcards + listen-and-tap + chant | 0.9 MB |
-| games/color-cup.html | Team quiz with animal-avatar scoreboard (teacher-run) | 0.4 MB |
-
-License: CC0. Copy, remix, rebrand, no credit needed.
+License: CC0. Font: Vazirmatn (OFL).

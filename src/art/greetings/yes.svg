@@ -1,0 +1,22 @@
+<svg width="104" height="104" viewBox="-14 -4 228 208" xmlns="http://www.w3.org/2000/svg">
+  <ellipse cx="100" cy="160" rx="50" ry="38" fill="#F4A63B"/>
+  <circle cx="158" cy="132" r="14" fill="#F7B955"/>
+  <!-- nod motion arcs -->
+  <path d="M60 32 Q100 12 140 32" stroke="#43A047" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.5"/>
+  <path d="M64 132 Q100 150 136 132" stroke="#43A047" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.35"/>
+  <!-- head, tilted forward mid-nod -->
+  <g transform="rotate(8 100 78)">
+    <circle cx="100" cy="78" r="50" fill="#F7B955"/>
+    <path d="M60 44 L52 10 L86 32 Z" fill="#F7B955"/>
+    <path d="M140 44 L148 10 L114 32 Z" fill="#F7B955"/>
+    <path d="M64 38 L60 20 L78 32 Z" fill="#E8945F"/>
+    <path d="M136 38 L140 20 L122 32 Z" fill="#E8945F"/>
+    <ellipse cx="66" cy="94" rx="11" ry="7" fill="#F6B6C6"/><ellipse cx="134" cy="94" rx="11" ry="7" fill="#F6B6C6"/>
+    <circle cx="80" cy="76" r="10" fill="#3b3b3b"/><circle cx="120" cy="76" r="10" fill="#3b3b3b"/>
+    <circle cx="83" cy="72.5" r="3" fill="#fff"/><circle cx="123" cy="72.5" r="3" fill="#fff"/>
+    <path d="M84 96 Q100 110 116 96" stroke="#3b3b3b" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- green check badge: shape + color, reads in mono too -->
+  <circle cx="166" cy="42" r="24" fill="#43A047" stroke="#fff" stroke-width="4"/>
+  <path d="M154 43 l9 10 l18 -20" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

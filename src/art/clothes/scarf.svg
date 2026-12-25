@@ -1,0 +1,10 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- a knitted neck scarf, looped, two ends hanging -->
+  <path d="M112 84 L152 92 L160 172 L120 172 Z" fill="#7E57C2"/>
+  <path d="M84 84 L122 88 L104 182 L62 176 Z" fill="#8E6BB3"/>
+  <path d="M28 60 Q28 24 100 24 Q172 24 172 60 Q172 100 100 100 Q28 100 28 60 Z" fill="#8E6BB3"/>
+  <ellipse cx="100" cy="50" rx="48" ry="15" fill="#5E3F86"/>
+  <path d="M76 124 L112 130 M71 146 L108 152" stroke="#FFD54F" stroke-width="7" fill="none"/>
+  <path d="M122 130 L156 130 M122 150 L158 150" stroke="#FFD54F" stroke-width="7" fill="none"/>
+  <path d="M66 178 L63 192 M78 180 L75 194 M90 182 L88 195 M101 183 L99 196 M125 174 L125 188 M137 174 L137 188 M149 174 L150 188 M158 174 L160 188" stroke="#5E3F86" stroke-width="4" stroke-linecap="round" fill="none"/>
+</svg>

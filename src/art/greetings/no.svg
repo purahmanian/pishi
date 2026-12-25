@@ -1,0 +1,26 @@
+<svg width="104" height="104" viewBox="-14 -4 228 208" xmlns="http://www.w3.org/2000/svg">
+  <ellipse cx="100" cy="160" rx="50" ry="38" fill="#F4A63B"/>
+  <circle cx="158" cy="132" r="14" fill="#F7B955"/>
+  <!-- raised "stop" paw -->
+  <path d="M50 150 q-20 -6 -22 -30" stroke="#F4A63B" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <ellipse cx="26" cy="112" rx="15" ry="18" fill="#F4A63B"/>
+  <path d="M18 100 v-10 M26 98 v-12 M34 100 v-10" stroke="#F4A63B" stroke-width="5" stroke-linecap="round"/>
+  <!-- shake motion arcs -->
+  <path d="M36 66 q-14 6 -14 20" stroke="#E53935" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.5"/>
+  <path d="M164 66 q14 6 14 20" stroke="#E53935" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.5"/>
+  <!-- head -->
+  <circle cx="100" cy="78" r="50" fill="#F7B955"/>
+  <path d="M60 44 L52 10 L86 32 Z" fill="#F7B955"/>
+  <path d="M140 44 L148 10 L114 32 Z" fill="#F7B955"/>
+  <path d="M64 38 L60 20 L78 32 Z" fill="#E8945F"/>
+  <path d="M136 38 L140 20 L122 32 Z" fill="#E8945F"/>
+  <ellipse cx="66" cy="94" rx="11" ry="7" fill="#F6B6C6"/><ellipse cx="134" cy="94" rx="11" ry="7" fill="#F6B6C6"/>
+  <!-- narrowed eyes -->
+  <path d="M70 76 q10 -6 20 0" stroke="#3b3b3b" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M110 76 q10 -6 20 0" stroke="#3b3b3b" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- flat mouth -->
+  <path d="M86 100 Q100 96 114 100" stroke="#3b3b3b" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  <!-- red X badge: shape + color -->
+  <circle cx="166" cy="42" r="24" fill="#E53935" stroke="#fff" stroke-width="4"/>
+  <path d="M154 30 l24 24 M178 30 l-24 24" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+</svg>

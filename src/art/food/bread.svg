@@ -1,0 +1,15 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- shadow -->
+  <ellipse cx="100" cy="168" rx="66" ry="10" fill="#000000" opacity="0.08"/>
+  <!-- round flatbread base -->
+  <ellipse cx="100" cy="118" rx="80" ry="48" fill="#D9A05C"/>
+  <ellipse cx="100" cy="106" rx="70" ry="40" fill="#E8BC7E"/>
+  <!-- score marks -->
+  <path d="M66 92 q14 22 6 46 M100 86 q8 24 0 50 M134 92 q-14 22 -6 46" stroke="#B5793B" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- sesame seeds -->
+  <ellipse cx="58" cy="112" rx="3.2" ry="2" fill="#FFF3D6" transform="rotate(15 58 112)"/>
+  <ellipse cx="76" cy="132" rx="3.2" ry="2" fill="#FFF3D6" transform="rotate(-10 76 132)"/>
+  <ellipse cx="122" cy="128" rx="3.2" ry="2" fill="#FFF3D6" transform="rotate(20 122 128)"/>
+  <ellipse cx="140" cy="110" rx="3.2" ry="2" fill="#FFF3D6" transform="rotate(-15 140 110)"/>
+  <ellipse cx="100" cy="140" rx="3.2" ry="2" fill="#FFF3D6"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <g id="shoeShape">
+      <!-- side-profile sneaker: heel counter (left) rising into a low tongue, rounded toe (right) -->
+      <path d="M2,54 Q2,30 20,26 L26,26 Q28,14 40,13 Q46,20 46,26 L58,26 Q76,20 86,32 Q92,40 92,52 L92,60 Q92,68 84,68 L10,68 Q0,68 0,60 Z" fill="#C88A4A"/>
+      <!-- sole -->
+      <path d="M0,60 L92,60 L92,68 Q92,72 84,72 L8,72 Q0,72 0,64 Z" fill="#FAFAFA" stroke="#E3DCCE" stroke-width="2"/>
+      <!-- tongue -->
+      <path d="M26,26 Q30,16 40,15 Q44,20 44,26 Z" fill="#E0A868"/>
+      <!-- laces -->
+      <path d="M32,30 L48,26 M34,38 L52,33 M36,46 L54,41" stroke="#6B4423" stroke-width="3.4" stroke-linecap="round"/>
+      <!-- heel/ankle line -->
+      <path d="M6,32 Q4,44 10,58" fill="none" stroke="#8A5A2B" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+    </g>
+  </defs>
+  <ellipse cx="58" cy="176" rx="48" ry="7" fill="#000000" opacity="0.06"/>
+  <ellipse cx="142" cy="176" rx="48" ry="7" fill="#000000" opacity="0.06"/>
+  <use href="#shoeShape" transform="translate(8,104)"/>
+  <use href="#shoeShape" transform="translate(192,104) scale(-1,1)"/>
+</svg>

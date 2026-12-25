@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+{{HEAD}}
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{font-family:Tahoma,'Trebuchet MS',sans-serif;background:#FFF8EC;color:#333;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column}
+button{font-family:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid #1565C0;outline-offset:2px}
+.en{font-family:'Trebuchet MS',Verdana,sans-serif;direction:ltr;unicode-bidi:isolate}
+header{background:#F4A63B;color:#3a2400;padding:8px 10px;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;min-height:54px}
+header h1{font-size:18px;-webkit-flex:1;flex:1;padding:0 8px}
+header button,header a{background:rgba(255,255,255,.55);border:0;border-radius:12px;min-width:44px;height:44px;font-size:21px;text-decoration:none;text-align:center;line-height:44px;display:block}
+#note{display:none;background:#5D4037;color:#fff;font-size:14px;padding:9px 14px;line-height:1.7;text-align:center}
+main{-webkit-flex:1;flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:12px}
+.in{max-width:560px;margin:0 auto}
+nav{display:none;background:#fff;border-top:1px solid #eadfca}
+nav button{-webkit-flex:1;flex:1;padding:8px 2px 10px;border:0;background:none;font-size:13px;color:#7a6a50}
+nav button b{display:block;font-size:22px;font-weight:normal}
+nav button.on{color:#a85a00;font-weight:bold;box-shadow:inset 0 3px 0 #F4A63B}
+.grid{display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;margin:0 -5px}
+.cw{width:50%;padding:5px}
+.little .cw,.two .cw{width:50%}
+.card{width:100%;background:#fff;border:3px solid transparent;border-radius:18px;box-shadow:0 3px 10px rgba(0,0,0,.08);text-align:center;padding:12px 6px 10px;display:block}
+.card svg{width:96px;height:96px;display:block;margin:0 auto;overflow:hidden}
+.card .w{font-size:22px;font-weight:bold;margin-top:6px}
+.card.play{border-color:#F4A63B;background:#FFFDF8}
+.card.yes{border-color:#2E7D32;background:#EAF6EA}
+.card.no{border-color:#C62828;opacity:.45}
+.pick svg{width:100%;height:auto;max-width:150px}
+.pick.n3 .cw{width:33.33%}
+.big{display:block;width:100%;background:#F4A63B;color:#3a2400;border:0;border-radius:14px;padding:14px;font-size:17px;font-weight:bold;margin-top:10px}
+.big.w{background:#fff;border:2px solid #F4A63B;color:#a85a00}
+.row{display:-webkit-flex;display:flex;margin:0 -4px}
+.row .big{margin:10px 4px 0}
+.stars{text-align:center;font-size:22px;min-height:32px;direction:ltr}
+.mid{text-align:center}
+.say{display:block;width:100%;background:#fff;border:3px solid transparent;border-radius:16px;box-shadow:0 3px 10px rgba(0,0,0,.08);padding:15px 14px;margin-bottom:10px;text-align:center}
+.say .en{display:block;font-size:21px;font-weight:bold}
+.say small{display:block;color:#6b5c45;font-size:14px;margin-top:5px}
+.say.play{border-color:#F4A63B}
+.line{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;background:#fff;border-radius:12px;padding:9px 10px;margin-bottom:6px;direction:ltr;border:2px solid transparent}
+.line .e{font-size:22px;width:74px;text-align:center;-webkit-flex:none;flex:none}
+.line .x{-webkit-flex:1;flex:1}
+.line .x b{display:block;font-size:16.5px;line-height:1.4}
+.line .x small{display:block;direction:rtl;text-align:left;color:#6b5c45;font-size:12.5px;margin-top:2px}
+.line.now{border-color:#F4A63B;background:#FFF0D2}
+.home .card{padding:14px 6px}
+.home .card i{font-style:normal;font-size:36px;display:block}
+.home .card .f{font-weight:bold;font-size:16px;margin-top:4px}
+.home .card .w{font-size:13px;font-weight:normal;color:#6b5c45;margin-top:2px}
+.chip{background:#fff;border:2px solid #dccfb6;border-radius:12px;padding:9px 12px;margin:0 0 8px 6px;font-size:15px}
+.chip.on{border-color:#a85a00;background:#FFE9C2;font-weight:bold}
+#show{display:none;position:fixed;top:0;right:0;bottom:0;left:0;background:#fff;z-index:9;text-align:center;-webkit-flex-direction:column;flex-direction:column}
+#show .pic{-webkit-flex:1;flex:1;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;min-height:0;border:0;background:none;width:100%}
+#show .pic svg{width:min(78vw,56vh);height:min(78vw,56vh);overflow:hidden}
+#show .pic .hid{font-size:34vmin}
+#show .w{font-size:13vmin;font-weight:bold;min-height:18vmin;line-height:18vmin}
+#show .bar{display:-webkit-flex;display:flex;padding:8px;direction:ltr}
+#show .bar button{-webkit-flex:1;flex:1;height:58px;font-size:26px;margin:0 4px;border:0;border-radius:14px;background:#FFF0D2}
+#show .bar button.on{background:#F4A63B}
+@media (min-width:700px){.cw{width:33.33%}.pick.n4 .cw{width:25%}}
+@media (prefers-reduced-motion:no-preference){.card:active,.say:active{-webkit-transform:scale(.97);transform:scale(.97)}}
+</style>
+</head>
+<body>
+<header><button id="back" aria-label="برگشت" style="display:none">→</button><a id="site" href="../index.html" aria-label="صفحهٔ اصلی" style="display:none">🏠</a><h1 id="ttl">پیشی 🐱</h1><button id="showbtn" aria-label="نمایش بزرگ برای کلاس" style="display:none">⛶</button></header>
+<div id="note" role="status"></div>
+<main id="main"><div class="in" id="v"><p class="mid" style="padding:30px 10px;line-height:2">اگر این نوشته می‌ماند، فایل در «پیش‌نمایش» باز شده است.<br>آن را با Chrome باز کن.</p></div></main>
+<nav id="nav"><button data-t="cards"><b>🃏</b>کارت‌ها</button><button data-t="game"><b>🎯</b>بازی</button><button data-t="say"><b>💬</b>جمله‌ها</button><button data-t="chant"><b>🎵</b>سرود</button></nav>
+<div id="show" role="dialog" aria-label="نمایش بزرگ"><button class="pic" id="spic" aria-label="پخش صدا"></button><div class="w en" id="sw"></div><div class="bar"><button id="sx" aria-label="بستن">✕</button><button id="sh" aria-label="پنهان کردن تصویر">🙈</button><button id="sp" aria-label="قبلی">◀</button><button id="sn" aria-label="بعدی">▶</button></div></div>
+
+<!--PISHI-DATA-->
+{{DATA}}
+<!--/PISHI-DATA-->
+<script>
+/* Pishi lesson engine. ES5 on purpose: must run in old Android browsers and straight from a forwarded file. */
+(function(){
+var L=window.PISHI||[],only={{ONLY}},T=null,tab='cards',A=new Audio(),stopCb=null,timer=null,noteT=null;
+function $(i){return document.getElementById(i)}
+function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;if(t==='button')e.type='button';return e}
+function note(t){var n=$('note');n.innerHTML=t;n.style.display='block';clearTimeout(noteT);noteT=setTimeout(function(){n.style.display='none'},4500)}
+window.onerror=function(m,s,l){note('خطا — از این پیام عکس بگیر: <span class="en">'+m+' @'+l+'</span>')};
+function topic(s){for(var i=0;i<L.length;i++)if(L[i].slug===s)return L[i];return null}
+/* one player for everything: iPhones only allow sound on an element the finger already started */
+function stop(){clearInterval(timer);var c=stopCb;stopCb=null;try{A.pause()}catch(e){}if(c)c()}
+function play(t,k,end){stop();var b=t.audio&&t.audio[k];if(!b){note('این صدا در این فایل نیست.');if(end)end();return false}
+ var done=false;function fin(){if(done)return;done=true;if(stopCb===fin)stopCb=null;clearInterval(timer);if(end)end()}
+ stopCb=fin;A.onended=fin;A.src='data:audio/mpeg;base64,'+b;var p=A.play();
+ if(p&&p['catch'])p['catch'](function(e){if(e&&e.name==='NotAllowedError')note('برای شنیدن، یک بار دیگر بزن 🔊');if(e&&e.name!=='AbortError')fin()});return true}
+function has(t,k){return !!(t.audio&&t.audio[k])}
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),x=a[i];a[i]=a[j];a[j]=x}return a}
+
+/* ---- screens; the address keeps the place, so the phone's back button works ---- */
+function go(h){if(('#'+h)===location.hash)route();else location.hash=h}
+function route(){stop();closeShow();var p=location.hash.replace('#','').split('/');
+ if(only&&!only.review)p[0]=only.topic;
+ if((only&&only.review)||p[0]==='review'){T=null;return review()}
+ T=topic(p[0]);if(!T)return home();tab=p[1]||'cards';
+ head(T.ico+' '+T.fa,!only);$('nav').style.display='flex';$('showbtn').style.display='block';
+ var b=$('nav').children;for(var i=0;i<b.length;i++)b[i].className=b[i].getAttribute('data-t')===tab?'on':'';
+ var v=$('v');v.innerHTML='';v.className='in'+(T.little?' little':'');({cards:cards,game:gameTab,say:say,chant:chant}[tab]||cards)(v);$('main').scrollTop=0}
+function head(t,back){$('ttl').innerHTML=t;$('back').style.display=back?'block':'none';$('site').style.display=(only&&/^http/.test(location.protocol))?'block':'none'}
+function home(){head('پیشی 🐱 همهٔ درس‌ها',false);$('nav').style.display='none';$('showbtn').style.display='none';var v=$('v');v.innerHTML='';v.className='in home';var g=el('div','grid');
+ function tile(i,f,w,h){var c=el('div','cw'),b=el('button','card','<i>'+i+'</i><div class="f">'+f+'</div><div class="w en">'+w+'</div>');b.onclick=function(){go(h)};c.appendChild(b);g.appendChild(c)}
+ for(var i=0;i<L.length;i++)tile(L[i].ico,L[i].fa,L[i].en,L[i].slug);tile('🔁','مرور چند موضوع','Mixed review','review');v.appendChild(g);$('main').scrollTop=0}
+
+function cards(v){var g=el('div','grid');for(var i=0;i<T.words.length;i++)(function(w){var c=el('div','cw'),b=el('button','card',w.svg+'<div class="w en">'+w.w+'</div>');b.setAttribute('aria-label',w.w);
+ b.onclick=function(){if(play(T,w.k,function(){b.className='card'}))b.className='card play'};c.appendChild(b);g.appendChild(c)})(T.words[i]);v.appendChild(g)}
+
+/* ---- big pictures for the class ---- */
+var si=0,hide=false,keep=false;
+function draw(){var w=T.words[si];$('spic').innerHTML=hide?'<span class="hid">🙈</span>':w.svg;$('sw').textContent=hide?'':w.w;$('sh').className=keep?'on':''}
+function closeShow(){if($('show').style.display==='flex'){$('show').style.display='none';try{if(document.fullscreenElement)document.exitFullscreen()}catch(e){}}}
+$('showbtn').onclick=function(){stop();si=0;hide=keep=false;$('show').style.display='flex';draw();try{var r=$('show').requestFullscreen;if(r){var p=r.call($('show'));if(p&&p['catch'])p['catch'](function(){})}}catch(e){}};
+$('spic').onclick=function(){if(hide){hide=false;draw()}play(T,T.words[si].k)};
+$('sh').onclick=function(){keep=!keep;hide=keep;stop();draw()};
+function step(d){stop();si=(si+d+T.words.length)%T.words.length;hide=keep;draw()}
+$('sn').onclick=function(){step(1)};$('sp').onclick=function(){step(-1)};$('sx').onclick=function(){stop();closeShow()};
+document.onkeydown=function(e){if($('show').style.display!=='flex')return;if(e.keyCode===39)step(1);if(e.keyCode===37)step(-1);if(e.keyCode===27)$('sx').onclick();if(e.keyCode===32){$('spic').onclick();e.preventDefault()}};
+
+/* ---- listen and choose. pool = [[topic,word],...] ---- */
+function gameTab(v){var p=[];for(var i=0;i<T.words.length;i++)p.push([T,T.words[i]]);game(v,p,T.little?2:3)}
+function game(v,pool,n){var stars=0,right=0,last=null,cur=null,lock=false,max=n+1;
+ v.innerHTML='';var st=el('div','stars'),g=el('div','grid pick'),h=el('button','big','🔊 گوش کن');
+ v.appendChild(st);v.appendChild(g);v.appendChild(h);
+ function key(){return has(cur[0],'short_'+cur[1].k)?'short_'+cur[1].k:cur[1].k}
+ function hear(){play(cur[0],key())}
+ function round(){lock=false;do{cur=pool[Math.floor(Math.random()*pool.length)]}while(pool.length>1&&cur===last);last=cur;
+  var o=[cur],rest=shuffle(pool.slice());for(var i=0;i<rest.length&&o.length<n;i++)if(rest[i][1].k!==cur[1].k)o.push(rest[i]);shuffle(o);g.className='grid pick n'+o.length;
+  g.innerHTML='';for(var j=0;j<o.length;j++)(function(x){var c=el('div','cw'),b=el('button','card',x[1].svg);b.setAttribute('aria-label','گزینه');b.setAttribute('data-k',x[1].k);b.onclick=function(){pick(x,b)};c.appendChild(b);g.appendChild(c)})(o[j]);hear()}
+ function pick(x,b){if(lock)return;if(x!==cur){b.className='card no';b.disabled=true;right=0;hear();return}
+  lock=true;b.className='card yes';b.appendChild(el('div','w en',cur[1].w));stars++;right++;st.textContent=new Array(stars+1).join('⭐');
+  if(right===4&&n<max){n++;right=0}
+  play(cur[0],cur[1].k,function(){setTimeout(function(){if(!document.body.contains(b))return;stars>=10?win():round()},350)})}
+ function win(){v.innerHTML='<div class="mid" style="padding-top:24px"><div style="font-size:84px">🏆</div><h2 style="margin:8px 0 6px">آفرین!</h2><div class="stars">⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐</div></div>';var a=el('button','big','یک بار دیگر 🔁');a.onclick=function(){game(v,pool,n)};v.appendChild(a)}
+ h.onclick=function(){if(cur)hear();else{round()}};
+ h.innerHTML='شروع ▶';var once=h.onclick;h.onclick=function(){h.innerHTML='🔊 دوباره بشنو';h.className='big w';h.onclick=function(){if(!lock)hear()};round()};
+ g.innerHTML='<p class="mid" style="width:100%;font-size:70px;padding:16px">👂</p>'}
+
+function say(v){for(var i=0;i<T.say.length;i++)(function(s){var b=el('button','say','<span class="en">'+s.en+'</span><small>'+s.fa+'</small>');b.onclick=function(){if(play(T,s.k,function(){b.className='say'}))b.className='say play'};v.appendChild(b)})(T.say[i])}
+
+function chant(v){for(var c=0;c<T.chants.length;c++)(function(C){
+ var bar=el('div','row'),b1=el('button','big','▶ سرود'),b2=el('button','big w','🐢 آهسته'),box=el('div'),ls=[],on=null;bar.appendChild(b1);bar.appendChild(b2);v.appendChild(bar);box.style.marginTop='12px';
+ for(var i=0;i<C.lines.length;i++){var d=el('div','line','<span class="e">'+C.lines[i][0]+'</span><span class="x"><b class="en">'+C.lines[i][1]+'</b><small>'+C.lines[i][2]+'</small></span>');ls.push(d);box.appendChild(d)}
+ v.appendChild(box);if(c<T.chants.length-1)box.style.marginBottom='26px';
+ function light(k){for(var i=0;i<ls.length;i++)ls[i].className=i===k?'line now':'line'}
+ function run(b,key,rate,label){if(on===b){stop();return}
+  var ok=play(T,key,function(){on=null;b.innerHTML=label;light(-1)});if(!ok)return;on=b;b.innerHTML='⏹ توقف';
+  var prev=-2;timer=setInterval(function(){var t=A.currentTime*rate,k=0;for(var i=0;i<C.at.length;i++)if(t>=C.at[i])k=i;if(k!==prev){prev=k;light(k)}},120)}
+ b1.onclick=function(){run(b1,C.k,1,'▶ سرود')};b2.onclick=function(){run(b2,C.k.replace('chant','chantslow'),{{SLOW}},'🐢 آهسته')};
+ })(T.chants[c])}
+
+/* ---- mixed review: pick what you have taught ---- */
+var chosen={};
+function review(){head('🔁 مرور چند موضوع',!only);$('nav').style.display='none';$('showbtn').style.display='none';var v=$('v');v.className='in';v.innerHTML='<p style="margin:4px 4px 12px;line-height:1.8">موضوع‌هایی را که درس داده‌ای انتخاب کن:</p>';
+ var go1=el('button','big','شروع ▶');
+ for(var i=0;i<L.length;i++)(function(t){var b=el('button','chip'+(chosen[t.slug]?' on':''),t.ico+' '+t.fa);b.setAttribute('aria-pressed',!!chosen[t.slug]);b.onclick=function(){chosen[t.slug]=!chosen[t.slug];b.className='chip'+(chosen[t.slug]?' on':'');b.setAttribute('aria-pressed',!!chosen[t.slug])};v.appendChild(b)})(L[i]);
+ go1.onclick=function(){var p=[],seen={};for(var i=0;i<L.length;i++)if(chosen[L[i].slug])for(var j=0;j<L[i].words.length;j++)if(!seen[L[i].words[j].k]){seen[L[i].words[j].k]=1;p.push([L[i],L[i].words[j]])}
+  if(p.length<4){note('اول دست‌کم یک موضوع را انتخاب کن.');return}game(v,p,3)};v.appendChild(go1)}
+
+$('back').onclick=function(){go('')};
+var nb=$('nav').children;for(var i=0;i<nb.length;i++)nb[i].onclick=function(){go((T?T.slug:'')+'/'+this.getAttribute('data-t'))};
+window.onhashchange=route;route();
+})();
+</script>
+{{FOOT}}
+</body>
+</html>

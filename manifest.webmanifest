@@ -3,7 +3,6 @@
   "short_name": "Pishi",
   "start_url": "./",
   "display": "standalone",
-  "orientation": "portrait",
   "background_color": "#FFF8EC",
   "theme_color": "#F4A63B",
   "lang": "fa",
@@ -21,5 +20,6 @@
       "type": "image/png",
       "purpose": "any"
     }
-  ]
+  ],
+  "id": "./"
 }

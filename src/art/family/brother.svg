@@ -1,0 +1,16 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- hands -->
+  <ellipse cx="68" cy="190" rx="8" ry="8" fill="#F0C8A0"/><ellipse cx="132" cy="190" rx="8" ry="8" fill="#F0C8A0"/>
+  <!-- body: child shirt -->
+  <ellipse cx="100" cy="174" rx="38" ry="30" fill="#66BB6A"/>
+  <path d="M88 146 L100 158 L112 146 L109 143 L100 151 L91 143 Z" fill="#F0C8A0"/>
+  <!-- hair cap with tufts -->
+  <path d="M68 100 Q100 62 132 100 Q120 80 100 78 Q80 80 68 100 Z" fill="#4A3728"/>
+  <path d="M92 68 L96 58 L100 68 M100 66 L104 56 L108 66" stroke="#4A3728" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+  <!-- face -->
+  <circle cx="100" cy="102" r="34" fill="#F0C8A0"/>
+  <circle cx="87" cy="99" r="5.6" fill="#3b3b3b"/><circle cx="113" cy="99" r="5.6" fill="#3b3b3b"/>
+  <circle cx="88.9" cy="96.9" r="1.7" fill="#fff"/><circle cx="114.9" cy="96.9" r="1.7" fill="#fff"/>
+  <ellipse cx="100" cy="108" rx="3" ry="2.2" fill="#D89A6E"/>
+  <path d="M93 114 q7 5 14 0" stroke="#3b3b3b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg>

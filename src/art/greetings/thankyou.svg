@@ -1,0 +1,23 @@
+<svg width="104" height="104" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- tail -->
+  <circle cx="158" cy="130" r="14" fill="#F7B955"/>
+  <!-- body -->
+  <ellipse cx="100" cy="158" rx="50" ry="40" fill="#F4A63B"/>
+  <!-- relaxed arm -->
+  <path d="M52 150 q-14 14 -6 30" stroke="#F4A63B" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <!-- paw resting on heart -->
+  <ellipse cx="108" cy="142" rx="16" ry="19" fill="#F4A63B" transform="rotate(-8 108 142)"/>
+  <ellipse cx="108" cy="146" rx="8" ry="10" fill="#E8945F" transform="rotate(-8 108 146)"/>
+  <path d="M92 132 c-6 -8 -18 -3 -16 6 c1 8 16 16 16 16 c0 0 15 -8 16 -16 c2 -9 -10 -14 -16 -6 Z" fill="#E53935"/>
+  <!-- head -->
+  <circle cx="100" cy="78" r="50" fill="#F7B955"/>
+  <path d="M60 44 L52 10 L86 32 Z" fill="#F7B955"/>
+  <path d="M140 44 L148 10 L114 32 Z" fill="#F7B955"/>
+  <path d="M64 38 L60 20 L78 32 Z" fill="#E8945F"/>
+  <path d="M136 38 L140 20 L122 32 Z" fill="#E8945F"/>
+  <ellipse cx="66" cy="94" rx="11" ry="7" fill="#F6B6C6"/><ellipse cx="134" cy="94" rx="11" ry="7" fill="#F6B6C6"/>
+  <!-- happy closed eyes -->
+  <path d="M70 72 q10 -10 20 0" stroke="#3b3b3b" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  <path d="M110 72 q10 -10 20 0" stroke="#3b3b3b" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  <path d="M82 94 Q100 108 118 94" stroke="#3b3b3b" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+</svg>

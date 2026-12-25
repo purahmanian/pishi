@@ -1,0 +1,19 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- tail feathers -->
+  <path d="M60 128 L26 108 L34 138 L24 150 L64 146 Z" fill="#C62828"/>
+  <!-- body -->
+  <ellipse cx="102" cy="126" rx="52" ry="42" fill="#E53935"/>
+  <!-- wing -->
+  <path d="M92 100 q42 -8 46 42 q-32 8 -50 -12 Z" fill="#C62828"/>
+  <!-- belly -->
+  <ellipse cx="96" cy="152" rx="28" ry="18" fill="#FFCDD2"/>
+  <!-- head -->
+  <circle cx="148" cy="90" r="34" fill="#EF5350"/>
+  <!-- beak -->
+  <path d="M178 88 L200 94 L178 102 Z" fill="#FB8C00"/>
+  <!-- eye -->
+  <circle cx="160" cy="82" r="6" fill="#3b3b3b"/><circle cx="162.2" cy="79.5" r="2" fill="#fff"/>
+  <!-- feet -->
+  <path d="M90 166 l-6 14 M90 166 l6 14" stroke="#FB8C00" stroke-width="4" stroke-linecap="round"/>
+  <path d="M112 166 l-4 14 M112 166 l8 12" stroke="#FB8C00" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <ellipse cx="100" cy="176" rx="76" ry="9" fill="#000000" opacity="0.07"/>
+  <!-- cover peeking behind pages -->
+  <path d="M100 58 C68 47 36 51 24 62 L24 66 C36 55 68 51 100 62 Z" fill="#E53935"/>
+  <path d="M100 58 C132 47 164 51 176 62 L176 66 C164 55 132 51 100 62 Z" fill="#E53935"/>
+  <!-- left page -->
+  <path d="M100 60 C70 50 40 54 28 64 L28 152 C40 142 70 138 100 148 Z" fill="#FFF8E7" stroke="#EADFC0" stroke-width="3"/>
+  <!-- right page -->
+  <path d="M100 60 C130 50 160 54 172 64 L172 152 C160 142 130 138 100 148 Z" fill="#FFFDF7" stroke="#EADFC0" stroke-width="3"/>
+  <!-- spine -->
+  <line x1="100" y1="60" x2="100" y2="148" stroke="#c98a3f" stroke-width="3"/>
+  <!-- text lines -->
+  <path d="M42 84 L86 90 M42 98 L86 104 M42 112 L82 118" stroke="#D8CBA6" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M158 84 L114 90 M158 98 L114 104 M158 112 L118 118" stroke="#D8CBA6" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

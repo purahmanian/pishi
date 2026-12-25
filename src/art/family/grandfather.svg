@@ -1,0 +1,23 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- hands -->
+  <ellipse cx="54" cy="180" rx="9" ry="9" fill="#F0C8A0"/><ellipse cx="146" cy="180" rx="9" ry="9" fill="#F0C8A0"/>
+  <!-- body: cardigan with V-neck -->
+  <ellipse cx="100" cy="164" rx="52" ry="42" fill="#8D6E63"/>
+  <path d="M78 128 L100 160 L122 128 L114 124 L100 148 L86 124 Z" fill="#6D4C41"/>
+  <ellipse cx="100" cy="126" rx="16" ry="7" fill="#F0C8A0"/>
+  <!-- face (bald on top) -->
+  <circle cx="100" cy="88" r="40" fill="#F0C8A0"/>
+  <!-- gray side hair only -->
+  <ellipse cx="58" cy="96" rx="11" ry="18" fill="#CFD8DC" transform="rotate(-12 58 96)"/>
+  <ellipse cx="142" cy="96" rx="11" ry="18" fill="#CFD8DC" transform="rotate(12 142 96)"/>
+  <!-- glasses -->
+  <circle cx="82" cy="88" r="10" fill="none" stroke="#5D4037" stroke-width="2.6"/>
+  <circle cx="118" cy="88" r="10" fill="none" stroke="#5D4037" stroke-width="2.6"/>
+  <path d="M92 88 L108 88" stroke="#5D4037" stroke-width="2.6"/>
+  <circle cx="82" cy="88" r="4.6" fill="#3b3b3b"/><circle cx="118" cy="88" r="4.6" fill="#3b3b3b"/>
+  <path d="M72 74 q10 -5 20 -1 M108 73 q10 -4 20 1" stroke="#B0BEC5" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <ellipse cx="100" cy="98" rx="3.6" ry="2.7" fill="#D89A6E"/>
+  <!-- mustache -->
+  <path d="M84 104 q16 8 32 0" stroke="#CFD8DC" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+  <path d="M92 112 q8 5 16 0" stroke="#3b3b3b" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+</svg>

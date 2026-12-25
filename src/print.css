@@ -1,0 +1,47 @@
+@font-face{font-family:Vazirmatn;src:url(FONT) format('woff2');font-weight:100 900}
+@page{size:A4;margin:0}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-print-color-adjust:exact}
+body{font-family:Vazirmatn,'Noto Color Emoji';color:#222;font-size:14px;line-height:1.75}
+.en{direction:ltr;unicode-bidi:isolate;display:inline-block}
+section{width:210mm;height:296.8mm;padding:11mm;page-break-after:always;position:relative;overflow:hidden}
+section:last-child{page-break-after:auto}
+svg{display:block;overflow:hidden}
+.cards{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;height:100%;gap:0}
+.cards.two{grid-template-rows:1fr;grid-template-columns:1fr 1fr}
+.cards.mini{grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(4,1fr);height:calc(100% - 14mm)}
+.fc{border:1.2px dashed #999;margin:-.6px;display:flex;flex-direction:column;align-items:center;justify-content:center;direction:ltr}
+.fc svg{width:66mm;height:66mm}.fc b{font-size:38px;margin-top:5mm}
+.two .fc svg{width:80mm;height:80mm}
+.mini .fc svg{width:27mm;height:27mm}.mini .fc b{font-size:17px;margin-top:1mm}
+h1{font-size:23px;line-height:1.4}h1 small{font-size:14px;font-weight:400;color:#555;margin-inline-start:8px}
+.hd{display:flex;align-items:center;justify-content:space-between;border-bottom:2.5px solid #F4A63B;padding-bottom:3mm;margin-bottom:5mm}
+h2{font-size:16px;margin:0 0 2.5mm;display:flex;align-items:center;gap:8px}
+h2 .n{background:#222;color:#fff;border-radius:50%;width:25px;height:25px;display:inline-flex;align-items:center;justify-content:center;font-size:14px;flex:none}
+h2 small{font-weight:400;font-size:13px;color:#555}
+.ws{direction:ltr}
+.rowx{display:flex;align-items:center;gap:7mm;margin-bottom:3mm}
+.rowx .l{font-size:20px;font-weight:700;width:10mm;text-align:center}
+.bx{border:1.4px solid #777;border-radius:4mm;width:48mm;height:28mm;display:flex;align-items:center;justify-content:center}
+.bx svg{width:25mm;height:25mm}
+.mt{display:flex;justify-content:space-between;padding:0 22mm;margin-bottom:5mm}
+.mt>div{display:flex;flex-direction:column;justify-content:space-between}
+.mt .p{height:21mm;display:flex;align-items:center;gap:6mm}.mt svg{width:19mm;height:19mm}
+.dot{width:3mm;height:3mm;border-radius:50%;background:#222;display:inline-block}
+.mt b{font-size:21px}
+.col{display:flex;justify-content:space-around}
+.col .c{text-align:center}.col svg{width:44mm;height:44mm;margin:0 auto}
+.bub{border:1.4px solid #777;border-radius:4mm;padding:2mm 4mm;font-size:16px;font-weight:600;margin-top:2mm}
+.ol svg *{stroke:#333!important}
+.lines .li{display:flex;align-items:center;direction:ltr;padding:3.1mm 0;border-bottom:1px solid #ddd;gap:5mm}
+.li .e{font-size:27px;width:26mm;text-align:center;flex:none}.li b{font-size:21px;display:block;line-height:1.4}.li span.fa{direction:rtl;display:block;text-align:left;color:#444;font-size:14px}
+.lines.sm .li{padding:.9mm 0}.lines.sm b{font-size:16.5px}.lines.sm .e{font-size:21px}.lines.sm span.fa{font-size:12.5px}
+.steps{list-style:none}.steps li{display:flex;gap:4mm;margin-bottom:3.6mm}
+.steps .m{flex:none;width:15mm;text-align:center;background:#FFF0D2;border-radius:3mm;font-weight:700;font-size:13px;height:8mm;line-height:8mm}
+.steps b{display:block;font-size:15.5px;line-height:1.5}
+.boxs{border:1.4px solid #bbb;border-radius:4mm;padding:3mm 5mm;margin-bottom:3.5mm}
+.boxs h3{font-size:15px;margin-bottom:1mm}
+.wl{font-size:16px;font-weight:600;line-height:1.9}
+.half{height:132mm;border:1.2px dashed #999;border-radius:4mm;padding:8mm;margin-bottom:8mm}.half:last-child{margin:0}
+.half h1{font-size:19px;margin-bottom:3mm}.half ol{padding-inline-start:6mm}.half li{margin-bottom:2mm}
+.foot{position:absolute;bottom:5mm;left:11mm;right:11mm;font-size:10.5px;color:#777;display:flex;justify-content:space-between}
+.tg{font-size:15.5px}.tg .steps b{font-size:16.5px}.tg .steps li{margin-bottom:3.2mm}.half{font-size:15.5px}

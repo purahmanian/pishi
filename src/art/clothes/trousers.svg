@@ -1,0 +1,13 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <ellipse cx="100" cy="198" rx="66" ry="6" fill="#000000" opacity="0.06"/>
+  <!-- flat-lay trousers: waistband + two legs -->
+  <path d="M60,24 L140,24 L148,54 L52,54 Z" fill="#5C6BAF"/>
+  <path d="M92,54 L100,64 L108,54 Z" fill="#40518C"/>
+  <path d="M52,54 L92,54 L84,190 Q84,196 78,196 L46,196 Q40,196 40,190 Z" fill="#5C6BAF"/>
+  <path d="M148,54 L108,54 L116,190 Q116,196 122,196 L154,196 Q160,196 160,190 Z" fill="#5C6BAF"/>
+  <path d="M58,64 Q66,72 76,68" fill="none" stroke="#40518C" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M142,64 Q134,72 124,68" fill="none" stroke="#40518C" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <rect x="66" y="20" width="8" height="8" rx="2" fill="#40518C"/>
+  <rect x="96" y="20" width="8" height="8" rx="2" fill="#40518C"/>
+  <rect x="126" y="20" width="8" height="8" rx="2" fill="#40518C"/>
+</svg>

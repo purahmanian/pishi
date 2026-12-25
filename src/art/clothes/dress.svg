@@ -1,0 +1,8 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <ellipse cx="100" cy="194" rx="64" ry="7" fill="#000000" opacity="0.06"/>
+  <!-- flat-lay dress: cap sleeves, A-line skirt -->
+  <path d="M88,34 Q100,26 112,34 L120,46 L140,56 L134,74 L120,66 L126,108 Q168,148 156,184 L44,184 Q32,148 74,108 L80,66 L66,74 L60,56 L80,46 Z" fill="#F06292"/>
+  <path d="M76,108 Q100,118 124,108" fill="none" stroke="#D81B60" stroke-width="4" stroke-linecap="round"/>
+  <path d="M88,34 Q100,44 112,34" fill="none" stroke="#D81B60" stroke-width="3" stroke-linecap="round"/>
+  <path d="M92,110 Q84,104 90,98 Q96,102 100,110 Q104,102 110,98 Q116,104 108,110 Z" fill="#D81B60"/>
+</svg>

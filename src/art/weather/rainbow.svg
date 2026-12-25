@@ -1,0 +1,26 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(158,46)">
+    <circle r="20" fill="#FFC947"/>
+    <g stroke="#F4A63B" stroke-width="5" stroke-linecap="round">
+      <line x1="0" y1="-32" x2="0" y2="-24"/>
+      <line x1="28" y1="0" x2="20" y2="0"/>
+      <line x1="20" y1="-20" x2="15" y2="-15"/>
+      <line x1="20" y1="20" x2="15" y2="15"/>
+      <line x1="-20" y1="-20" x2="-15" y2="-15"/>
+    </g>
+  </g>
+  <path d="M10,180 A90,90 0 0 1 190,180" fill="none" stroke="#E53935" stroke-width="18"/>
+  <path d="M28,180 A72,72 0 0 1 172,180" fill="none" stroke="#FBC02D" stroke-width="18"/>
+  <path d="M46,180 A54,54 0 0 1 154,180" fill="none" stroke="#43A047" stroke-width="18"/>
+  <path d="M64,180 A36,36 0 0 1 136,180" fill="none" stroke="#1E88E5" stroke-width="18"/>
+  <text x="100" y="96" text-anchor="middle" font-size="16" font-weight="bold" fill="#fff" font-family="Trebuchet MS,sans-serif">R</text>
+  <text x="100" y="114" text-anchor="middle" font-size="16" font-weight="bold" fill="#3b3b3b" font-family="Trebuchet MS,sans-serif">Y</text>
+  <text x="100" y="132" text-anchor="middle" font-size="16" font-weight="bold" fill="#fff" font-family="Trebuchet MS,sans-serif">G</text>
+  <text x="100" y="150" text-anchor="middle" font-size="16" font-weight="bold" fill="#fff" font-family="Trebuchet MS,sans-serif">B</text>
+  <g fill="#ECEFF1">
+    <ellipse cx="24" cy="184" rx="24" ry="11"/><circle cx="12" cy="175" r="11"/><circle cx="30" cy="170" r="14"/>
+  </g>
+  <g fill="#ECEFF1">
+    <ellipse cx="176" cy="184" rx="24" ry="11"/><circle cx="188" cy="175" r="11"/><circle cx="170" cy="170" r="14"/>
+  </g>
+</svg>

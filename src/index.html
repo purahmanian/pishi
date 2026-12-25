@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="theme-color" content="#F4A63B">
+<link rel="apple-touch-icon" href="./icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>پیشی · انگلیسی برای بچه‌ها</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{font-family:Tahoma,'Trebuchet MS',sans-serif;background:#FFF8EC;color:#333;line-height:1.7}
+.en{font-family:'Trebuchet MS',Verdana,sans-serif;direction:ltr;unicode-bidi:isolate}
+header{background:#F4A63B;color:#3a2400;padding:16px 18px;text-align:center}
+header span{font-size:40px;line-height:1}h1{font-size:22px}
+main{max-width:680px;margin:0 auto;padding:14px}
+h2{font-size:17px;margin:24px 4px 10px}
+button,.b{font-family:inherit;cursor:pointer;border:0;border-radius:12px;min-height:46px;padding:9px 14px;font-size:15px;font-weight:bold;text-decoration:none;text-align:center;display:inline-block;color:#3a2400;background:#F4A63B}
+.b.p,button.p{background:#2E7D32;color:#fff}button.q,.b.q{background:#fff;border:2px solid #dccfb6;color:#5a4a30}
+button:focus-visible,a:focus-visible{outline:3px solid #1565C0;outline-offset:2px}button:disabled{opacity:.55}
+.box{background:#fff;border-radius:16px;box-shadow:0 2px 8px rgba(0,0,0,.06);padding:14px 16px;margin-bottom:12px}
+#off{border-right:6px solid #F4A63B}#off.ok{border-color:#2E7D32}#off.bad{border-color:#C62828}
+#off b{font-size:16.5px;display:block}#off p{font-size:14px;color:#5c5040}
+.barx{height:10px;border-radius:6px;background:#eee2cc;overflow:hidden;margin:9px 0 6px}.barx i{display:block;height:100%;width:0;background:#F4A63B;transition:width .3s}#off.ok .barx{display:none}
+#off button{margin-top:9px}
+.topics{display:grid;grid-template-columns:1fr 1fr;gap:11px}@media(max-width:350px){.topics{grid-template-columns:1fr}}@media(min-width:620px){.topics{grid-template-columns:1fr 1fr 1fr}}
+.t{background:#fff;border-radius:18px;box-shadow:0 3px 10px rgba(0,0,0,.07);padding:12px 11px 11px;display:flex;flex-direction:column;position:relative}
+.t .i{font-size:38px;line-height:1.15}.t h3{font-size:16.5px;line-height:1.5}.t .s{font-size:13px;color:#6b5c45;flex:1;margin-bottom:9px}
+.t .ok{position:absolute;top:10px;left:12px;font-size:13px;color:#2E7D32;font-weight:bold}
+.r{display:flex;gap:5px}.r .b,.r button{flex:1;padding:9px 2px;font-size:14px;white-space:nowrap;line-height:28px}.r button.m{flex:0 0 40px;line-height:1;font-size:19px;line-height:1}
+.more{display:none;margin-top:7px}.more.on{display:block}.more button{display:block;width:100%;margin-top:6px;font-weight:normal;font-size:14px}
+.off .t.miss{opacity:.5}
+.two{display:grid;gap:9px}.two button{width:100%}
+.hint{font-size:14px;color:#5c5040;margin-top:8px}
+#ask{display:none;position:fixed;inset:0;background:rgba(40,25,0,.55);z-index:5;padding:18px;align-items:center;justify-content:center}#ask.on{display:flex}
+#ask div{background:#fff;border-radius:20px;padding:20px;max-width:360px;width:100%;text-align:center}#ask button{width:100%;margin-top:9px}#ask p{font-size:15px}
+footer{text-align:center;color:#7a6a50;font-size:13px;padding:20px 16px 30px}
+</style>
+</head>
+<body>
+<header><span>🐱</span><h1>پیشی — انگلیسی برای بچه‌ها</h1></header>
+<main>
+<div class="box" id="off" role="status" aria-live="polite"><b id="o1">در حال آماده کردن نسخهٔ بدون اینترنت…</b><div class="barx"><i id="bar"></i></div><p id="o2"></p><button id="retry" class="q" style="display:none">دوباره امتحان کن</button></div>
+<div class="box" id="inst" style="display:none"><b>📲 پیشی را روی صفحهٔ گوشی بگذار</b><p class="hint" id="i2">تا مرورگر بعداً آن را پاک نکند.</p><button id="ib" style="margin-top:8px">نصب</button></div>
+
+<h2>درس‌ها</h2>
+<div class="topics">
+{{TOPICS}}
+</div>
+
+<h2>مرور و بازی</h2>
+<div class="topics">
+<div class="t" data-f="games/review.html"><div class="i">🔁</div><h3>مرور چند موضوع</h3><div class="s">از چند موضوعی که درس داده‌ای با هم بپرس</div><div class="r"><a class="b" href="games/review.html">▶ شروع</a></div></div>
+<div class="t" data-f="games/color-cup.html"><div class="i">🏆</div><h3>جام رنگ‌ها</h3><div class="s">مسابقهٔ گروهی برای کلاس</div><div class="r"><a class="b" href="games/color-cup.html">▶ شروع</a></div></div>
+<div class="t" data-f="games/wordsearch.html"><div class="i">🔤</div><h3>جدول کلمات</h3><div class="s">۵ سطح · برای بچه‌هایی که حروف را می‌شناسند</div><div class="r"><a class="b" href="games/wordsearch.html">▶ شروع</a></div></div>
+<div class="t" data-f="games/crossword.html"><div class="i">🧩</div><h3>جدول متقاطع</h3><div class="s">۵ سطح · سرنخ تصویری، فارسی یا انگلیسی</div><div class="r"><a class="b" href="games/crossword.html">▶ شروع</a></div></div>
+</div>
+
+<h2>نسخهٔ پشتیبان و فرستادن برای همکار</h2>
+<div class="box two">
+<button data-do="whole">📱 همهٔ درس‌ها در یک فایل</button>
+<button data-do="pack" class="q">🗜 همه‌چیز: درس، برگهٔ چاپی، صدا، بازی</button>
+<p class="hint">همین حالا یکی را در گوشی نگه دار. فایل حتی اگر سایت بسته شود کار می‌کند و با پیام‌رسان، بلوتوث یا فلش فرستاده می‌شود. روی آیفون، صدای این فایل پخش نمی‌شود؛ آنجا «نصب» بهتر است.</p>
+</div>
+</main>
+<footer>رایگان · کپی و پخش آزاد است<br>هیچ اسمی نمی‌پرسد و هیچ اطلاعاتی جمع نمی‌کند.</footer>
+<div id="ask" role="dialog" aria-modal="true"><div><p id="a1"></p><button id="as" class="p">📤 فرستادن</button><button id="ad">💾 ذخیره در گوشی</button><button id="ax" class="q">بستن</button></div></div>
+<script>
+{{OFFLINE}}
+{{SHARE}}
+(function(){
+var SL={{SLUGS}},P=PishiOffline,Q=PishiShare,$=function(i){return document.getElementById(i)},fa=function(n){return String(n).replace(/\d/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'[d]})};
+var cards=document.querySelectorAll('.t'),last=null;
+var alone=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;
+function all(s){for(var k in s.files)if(s.files[k]==='no')return false;return true}
+function mb(b){return fa(Math.max(1,Math.round(b/1e6)))}
+P.on(function(s){
+ if(!P.can){$('o1').textContent='این مرورگر نسخهٔ بدون اینترنت را نگه نمی‌دارد.';$('o2').textContent='با Chrome باز کن، یا از پایین صفحه «همهٔ درس‌ها در یک فایل» را ذخیره کن.';$('off').className='box bad';$('bar').parentNode.style.display='none';return}
+ if(!s.total)return;var ok=s.have===s.total,line=!s.live;
+ $('bar').style.width=Math.round(100*s.have/s.total)+'%';$('retry').style.display=s.fail?'inline-block':'none';
+ $('off').className='box'+(ok?' ok':s.fail?' bad':'');document.body.className=(s.fail&&line)?'off':'';
+ if(ok){$('o1').textContent=s.fresh?'✓ نسخهٔ تازه آماده است':'✓ همه‌چیز روی گوشی است';$('o2').textContent='هر '+fa(s.total)+' فایل بررسی شد. اینترنت قطع شود هم کار می‌کند.';if(s.fresh){$('retry').textContent='باز کردن نسخهٔ تازه';$('retry').style.display='inline-block';$('retry').onclick=function(){location.reload()}}install()}
+ else if(all(s)){$('off').className='box ok';$('o1').textContent='✓ همهٔ درس‌ها روی گوشی است';$('o2').textContent=s.fail?'بدون اینترنت کار می‌کنند. نسخهٔ تازه‌تر وقتی اینترنت بهتر شد خودش می‌آید.':'نسخهٔ تازه در حال رسیدن است؛ درس‌های فعلی کار می‌کنند.'}
+ else{var pr='ذخیره شد: '+fa(s.have)+' از '+fa(s.total);$('o1').textContent=s.fail?'هنوز کامل نیست — '+pr:pr;$('o2').textContent=s.fail?(line?'الان اینترنت نیست. ':'اینترنت ضعیف است. ')+'درس‌های ✓دار کار می‌کنند. وقتی وصل شد خودش ادامه می‌دهد.':'صفحه را باز نگه دار. حدود '+mb(s.left)+' مگابایت مانده.'}
+ for(var i=0;i<cards.length;i++){var f=cards[i].getAttribute('data-f').split(' '),a=true,any=true;for(var j=0;j<f.length;j++){if(s.files[f[j]]!=='ok')a=false;if(j===0&&s.files[f[j]]==='no')any=false}
+  var m=cards[i].querySelector('.ok');if(!m){m=document.createElement('div');m.className='ok';cards[i].appendChild(m)}m.textContent=a?'✓':'';cards[i].className='t'+(any?'':' miss')}
+});
+$('retry').onclick=function(){P.start()};
+/* install card: only once everything is saved, and only if not installed */
+var ev=null,shown=false;window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();ev=e;if(shown){shown=false;install()}});
+function install(){if(alone||shown)return;shown=true;var ios=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+ if(ios){$('inst').style.display='block';$('ib').style.display='none';$('i2').innerHTML='آیفون سایتی را که مدتی باز نشود پاک می‌کند، پس حتماً این کار را بکن:<br>۱) دکمهٔ اشتراک‌گذاری <span class="en">⬆️</span> ۲) <span class="en">Add to Home Screen</span> ۳) <span class="en">Add</span><br>۴) پیشی را یک بار از همان آیکون باز کن و صبر کن تا ✓ سبز بیاید.'}
+ else if(ev){$('inst').style.display='block';$('ib').onclick=function(){ev.prompt();$('inst').style.display='none'}}}
+/* make a file, then ask what to do with it: phones allow sharing only right after a tap */
+function make(btn,job,name,label){var t=btn.innerHTML;btn.disabled=true;btn.textContent='در حال ساختن…';job.then(function(b){btn.disabled=false;btn.innerHTML=t;last=[b,name];$('a1').innerHTML=label+' آماده است · '+mb(b.size)+' مگابایت';$('ask').className='on';$('as').focus()})['catch'](function(){btn.disabled=false;btn.innerHTML='نشد — اول باید همه‌چیز ذخیره شود';setTimeout(function(){btn.innerHTML=t},3500)})}
+$('as').onclick=function(){Q.send(last[0],last[1]).then(function(){$('ask').className=''})};$('ad').onclick=function(){Q.save(last[0],last[1]);$('ask').className=''};$('ax').onclick=function(){$('ask').className=''};
+document.addEventListener('click',function(e){var b=e.target;while(b&&b.tagName!=='BUTTON')b=b.parentNode;if(!b||!b.getAttribute)return;var d=b.getAttribute('data-do'),s=b.getAttribute('data-s');if(!d)return;
+ if(d==='more'){var m=b.parentNode.nextElementSibling;var on=m.className==='more';m.className='more'+(on?' on':'');b.setAttribute('aria-expanded',on)}
+ if(d==='whole')make(b,Q.whole(SL),'pishi.html','همهٔ درس‌ها');if(d==='pack')make(b,Q.pack(SL),'pishi.zip','بستهٔ کامل');
+ if(d==='page')make(b,Q.page(s),'pishi-'+s+'.html','درس');if(d==='sound')make(b,Q.sound(s),'pishi-'+s+'.mp3','صدا برای خانواده')});
+if(navigator.serviceWorker&&/^http/.test(location.protocol)){navigator.serviceWorker.register('./sw.js')['catch'](function(){});P.keepSafe();P.start()}
+})();
+</script>
+</body>
+</html>

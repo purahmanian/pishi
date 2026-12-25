@@ -1,0 +1,28 @@
+<svg width="104" height="104" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- body -->
+  <ellipse cx="100" cy="168" rx="50" ry="34" fill="#F4A63B"/>
+  <!-- tail curled to front, begging -->
+  <path d="M148 158 q26 6 20 -24 q-4 -14 -18 -8" fill="none" stroke="#F7B955" stroke-width="12" stroke-linecap="round"/>
+  <!-- head -->
+  <circle cx="100" cy="80" r="52" fill="#F7B955"/>
+  <path d="M58 46 L48 10 L84 34 Z" fill="#F7B955"/>
+  <path d="M142 46 L152 10 L116 34 Z" fill="#F7B955"/>
+  <path d="M62 40 L58 20 L78 34 Z" fill="#E8945F"/>
+  <path d="M138 40 L142 20 L122 34 Z" fill="#E8945F"/>
+  <ellipse cx="66" cy="98" rx="10" ry="6" fill="#F6B6C6"/><ellipse cx="134" cy="98" rx="10" ry="6" fill="#F6B6C6"/>
+  <!-- pleading eyebrows -->
+  <path d="M64 58 q10 -8 20 -3" stroke="#8A6642" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M136 58 q-10 -8 -20 -3" stroke="#8A6642" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- big pleading eyes -->
+  <circle cx="78" cy="82" r="15" fill="#3b3b3b"/><circle cx="122" cy="82" r="15" fill="#3b3b3b"/>
+  <circle cx="82.5" cy="77" r="4.6" fill="#fff"/><circle cx="126.5" cy="77" r="4.6" fill="#fff"/>
+  <!-- small hopeful mouth -->
+  <ellipse cx="100" cy="106" rx="6" ry="5" fill="#3b3b3b" opacity="0.85"/>
+  <!-- clasped paws held up front and center, pleading -->
+  <ellipse cx="84" cy="146" rx="20" ry="24" fill="#F4A63B" stroke="#E0873A" stroke-width="2.5" transform="rotate(16 84 146)"/>
+  <ellipse cx="116" cy="146" rx="20" ry="24" fill="#F4A63B" stroke="#E0873A" stroke-width="2.5" transform="rotate(-16 116 146)"/>
+  <ellipse cx="84" cy="154" rx="10" ry="13" fill="#E8945F" transform="rotate(16 84 154)"/>
+  <ellipse cx="116" cy="154" rx="10" ry="13" fill="#E8945F" transform="rotate(-16 116 154)"/>
+  <path d="M76 138 v10 M84 134 v10 M92 138 v10" stroke="#E0873A" stroke-width="2.5" stroke-linecap="round" transform="rotate(16 84 146)"/>
+  <path d="M108 138 v10 M116 134 v10 M124 138 v10" stroke="#E0873A" stroke-width="2.5" stroke-linecap="round" transform="rotate(-16 116 146)"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- tail -->
+  <path d="M150 144 q30 -8 25 -34" stroke="#A5672E" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <!-- body -->
+  <ellipse cx="100" cy="152" rx="48" ry="40" fill="#D9A66A"/>
+  <ellipse cx="100" cy="163" rx="25" ry="18" fill="#F3DDBB"/>
+  <!-- ears (floppy) -->
+  <path d="M62 66 q-24 8 -20 48 q20 6 28 -18 Z" fill="#A5672E"/>
+  <path d="M138 66 q24 8 20 48 q-20 6 -28 -18 Z" fill="#A5672E"/>
+  <!-- head -->
+  <circle cx="100" cy="82" r="44" fill="#D9A66A"/>
+  <!-- eyes -->
+  <circle cx="84" cy="78" r="7" fill="#3b3b3b"/><circle cx="116" cy="78" r="7" fill="#3b3b3b"/>
+  <circle cx="86.5" cy="75.5" r="2.2" fill="#fff"/><circle cx="118.5" cy="75.5" r="2.2" fill="#fff"/>
+  <!-- muzzle -->
+  <ellipse cx="100" cy="98" rx="20" ry="14" fill="#F3DDBB"/>
+  <ellipse cx="100" cy="92" rx="6.5" ry="5" fill="#3b3b3b"/>
+  <path d="M92 104 q8 7 16 0" stroke="#3b3b3b" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- tongue -->
+  <path d="M100 108 q3 12 -3 18 q7 3 10 -3 q2 -7 -7 -15 Z" fill="#F28FA0"/>
+</svg>

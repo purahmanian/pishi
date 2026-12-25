@@ -1,0 +1,32 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- ground shadow, small = high in the air -->
+  <ellipse cx="100" cy="186" rx="32" ry="7" fill="#000" opacity="0.10"/>
+  <!-- little pop lines -->
+  <path d="M46 60 q-10 -8 -4 -18" stroke="#F4A63B" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.5"/>
+  <path d="M154 60 q10 -8 4 -18" stroke="#F4A63B" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.5"/>
+  <!-- tail curled below -->
+  <path d="M120 130 Q140 148 128 162 Q112 156 112 138 Z" fill="#F4A63B"/>
+  <!-- back legs, tucked up -->
+  <path d="M78 124 Q56 138 66 156 Q84 152 86 130 Z" fill="#F4A63B"/>
+  <path d="M118 128 Q132 144 122 160 Q104 154 104 132 Z" fill="#E8945F"/>
+  <!-- body, arched mid-leap -->
+  <ellipse cx="100" cy="108" rx="44" ry="38" fill="#F4A63B"/>
+  <!-- arms flung up in a cheer -->
+  <path d="M68 96 Q46 70 34 46" stroke="#F4A63B" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <path d="M132 96 Q154 70 166 46" stroke="#F4A63B" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <circle cx="34" cy="46" r="10" fill="#F4A63B"/>
+  <circle cx="166" cy="46" r="10" fill="#F4A63B"/>
+  <!-- head, joyful and upright -->
+  <g transform="translate(100,64)">
+    <path d="M-28 -30 L-38 -60 L-4 -34 Z" fill="#F7B955"/>
+    <path d="M28 -30 L38 -60 L4 -34 Z" fill="#F7B955"/>
+    <path d="M-24 -34 L-31 -50 L-10 -34 Z" fill="#E8956B"/>
+    <path d="M24 -34 L31 -50 L10 -34 Z" fill="#E8956B"/>
+    <circle r="38" fill="#F7B955"/>
+    <circle cx="-16" cy="-4" r="7" fill="#3b3b3b"/><circle cx="16" cy="-4" r="7" fill="#3b3b3b"/>
+    <circle cx="-13.5" cy="-6.5" r="2.2" fill="#fff"/><circle cx="18.5" cy="-6.5" r="2.2" fill="#fff"/>
+    <ellipse cy="6" rx="4.5" ry="3.2" fill="#E8956B"/>
+    <path d="M-9 12 Q0 26 9 12 Q0 20 -9 12 Z" fill="#8B4444"/>
+    <path d="M-9 12 Q0 22 9 12" stroke="#5c2b2b" stroke-width="1.6" fill="none"/>
+  </g>
+</svg>

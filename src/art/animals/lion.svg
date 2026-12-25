@@ -1,0 +1,18 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- mane -->
+  <circle cx="100" cy="96" r="62" fill="#FB8C00"/>
+  <!-- body -->
+  <ellipse cx="100" cy="162" rx="42" ry="28" fill="#F7B955"/>
+  <!-- face -->
+  <circle cx="100" cy="96" r="40" fill="#F7B955"/>
+  <ellipse cx="100" cy="110" rx="24" ry="18" fill="#FCE3B8"/>
+  <circle cx="84" cy="90" r="7" fill="#3b3b3b"/><circle cx="116" cy="90" r="7" fill="#3b3b3b"/>
+  <circle cx="86.5" cy="87.5" r="2.2" fill="#fff"/><circle cx="118.5" cy="87.5" r="2.2" fill="#fff"/>
+  <ellipse cx="100" cy="108" rx="6" ry="4.5" fill="#8D6E63"/>
+  <path d="M90 114 q10 8 20 0" stroke="#3b3b3b" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- whiskers -->
+  <line x1="70" y1="106" x2="44" y2="100" stroke="#c98a3f" stroke-width="2.2"/>
+  <line x1="70" y1="114" x2="44" y2="116" stroke="#c98a3f" stroke-width="2.2"/>
+  <line x1="130" y1="106" x2="156" y2="100" stroke="#c98a3f" stroke-width="2.2"/>
+  <line x1="130" y1="114" x2="156" y2="116" stroke="#c98a3f" stroke-width="2.2"/>
+</svg>

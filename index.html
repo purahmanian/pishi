@@ -9,307 +9,172 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>پیشی · انگلیسی برای بچه‌ها</title>
 <style>
-  :root { --brand:#F4A63B; --green:#2E7D32; }
-  * { margin:0; padding:0; box-sizing:border-box; }
-  body { font-family:Tahoma,'Trebuchet MS',sans-serif; background:#FFF8EC; color:#333; }
-  header { background:var(--brand); color:#fff; padding:24px 18px 20px; text-align:center; }
-  header h1 { font-size:25px; }
-  header p { opacity:.92; font-size:13.5px; margin-top:6px; line-height:1.8; }
-  main { max-width:680px; margin:0 auto; padding:16px; }
-
-  #pwabar { max-width:680px; margin:0 auto; padding:0 16px; }
-  .pwacard { background:#fff; border-radius:14px; padding:11px 13px; margin-top:14px;
-    box-shadow:0 2px 8px rgba(0,0,0,.05); font-size:13px; display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
-  .pwacard .ic { font-size:21px; flex:none; }
-  .pwacard .tx { flex:1; min-width:150px; line-height:1.7; color:#666; }
-  .pwacard.ok { background:#F1F8F1; } .pwacard.ok .tx { color:var(--green); font-weight:bold; }
-  .pwacard button { background:var(--brand); color:#fff; border:0; border-radius:10px;
-    padding:8px 14px; font-size:13px; font-weight:bold; font-family:inherit; }
-  .iossteps { background:#FFF8EC; border-radius:10px; padding:10px 12px; font-size:12.5px; line-height:2; color:#666; width:100%; }
-  .iossteps b { color:var(--brand); }
-
-  .note { background:#fff; border-radius:14px; padding:13px 15px; font-size:13px; line-height:1.9;
-    color:#777; margin:14px 0 18px; box-shadow:0 2px 8px rgba(0,0,0,.05); }
-  .note b { color:var(--brand); }
-
-  h2.sec { font-size:15px; color:#b09a76; margin:22px 4px 10px; font-weight:normal; }
-
-  .topics { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
-  @media (max-width:420px){ .topics { grid-template-columns:1fr; } }
-  .topic { background:#fff; border-radius:18px; box-shadow:0 3px 10px rgba(0,0,0,.07);
-    padding:16px 14px 13px; display:flex; flex-direction:column; }
-  .topic .ico { font-size:38px; line-height:1; }
-  .topic h3 { font-size:17px; margin:7px 0 2px; }
-  .topic .en { font-family:'Trebuchet MS'; direction:ltr; color:#c4c4c4; font-size:11.5px; }
-  .topic .meta { font-size:12px; color:#999; line-height:1.75; margin:6px 0 11px; flex:1; }
-  .topic .words { font-family:'Trebuchet MS'; direction:ltr; color:#bbb; font-size:11px;
-    display:block; margin-top:3px; }
-  .row { display:flex; gap:7px; }
-  .row a { flex:1; text-decoration:none; text-align:center; border-radius:10px;
-    padding:9px 6px; font-size:13px; font-weight:bold; }
-  .play { background:var(--brand); color:#fff; }
-  .print { background:var(--green); color:#fff; }
-  .dl { background:#fff; color:#aaa; border:1.5px solid #e4e4e4; flex:0 0 46px; }
-
-  .wide { grid-column:1 / -1; }
-  footer { text-align:center; color:#c9bda9; font-size:12px; padding:22px 16px 28px; line-height:1.9; }
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{font-family:Tahoma,'Trebuchet MS',sans-serif;background:#FFF8EC;color:#333;line-height:1.7}
+.en{font-family:'Trebuchet MS',Verdana,sans-serif;direction:ltr;unicode-bidi:isolate}
+header{background:#F4A63B;color:#3a2400;padding:16px 18px;text-align:center}
+header span{font-size:40px;line-height:1}h1{font-size:22px}
+main{max-width:680px;margin:0 auto;padding:14px}
+h2{font-size:17px;margin:24px 4px 10px}
+button,.b{font-family:inherit;cursor:pointer;border:0;border-radius:12px;min-height:46px;padding:9px 14px;font-size:15px;font-weight:bold;text-decoration:none;text-align:center;display:inline-block;color:#3a2400;background:#F4A63B}
+.b.p,button.p{background:#2E7D32;color:#fff}button.q,.b.q{background:#fff;border:2px solid #dccfb6;color:#5a4a30}
+button:focus-visible,a:focus-visible{outline:3px solid #1565C0;outline-offset:2px}button:disabled{opacity:.55}
+.box{background:#fff;border-radius:16px;box-shadow:0 2px 8px rgba(0,0,0,.06);padding:14px 16px;margin-bottom:12px}
+#off{border-right:6px solid #F4A63B}#off.ok{border-color:#2E7D32}#off.bad{border-color:#C62828}
+#off b{font-size:16.5px;display:block}#off p{font-size:14px;color:#5c5040}
+.barx{height:10px;border-radius:6px;background:#eee2cc;overflow:hidden;margin:9px 0 6px}.barx i{display:block;height:100%;width:0;background:#F4A63B;transition:width .3s}#off.ok .barx{display:none}
+#off button{margin-top:9px}
+.topics{display:grid;grid-template-columns:1fr 1fr;gap:11px}@media(max-width:350px){.topics{grid-template-columns:1fr}}@media(min-width:620px){.topics{grid-template-columns:1fr 1fr 1fr}}
+.t{background:#fff;border-radius:18px;box-shadow:0 3px 10px rgba(0,0,0,.07);padding:12px 11px 11px;display:flex;flex-direction:column;position:relative}
+.t .i{font-size:38px;line-height:1.15}.t h3{font-size:16.5px;line-height:1.5}.t .s{font-size:13px;color:#6b5c45;flex:1;margin-bottom:9px}
+.t .ok{position:absolute;top:10px;left:12px;font-size:13px;color:#2E7D32;font-weight:bold}
+.r{display:flex;gap:5px}.r .b,.r button{flex:1;padding:9px 2px;font-size:14px;white-space:nowrap;line-height:28px}.r button.m{flex:0 0 40px;line-height:1;font-size:19px;line-height:1}
+.more{display:none;margin-top:7px}.more.on{display:block}.more button{display:block;width:100%;margin-top:6px;font-weight:normal;font-size:14px}
+.off .t.miss{opacity:.5}
+.two{display:grid;gap:9px}.two button{width:100%}
+.hint{font-size:14px;color:#5c5040;margin-top:8px}
+#ask{display:none;position:fixed;inset:0;background:rgba(40,25,0,.55);z-index:5;padding:18px;align-items:center;justify-content:center}#ask.on{display:flex}
+#ask div{background:#fff;border-radius:20px;padding:20px;max-width:360px;width:100%;text-align:center}#ask button{width:100%;margin-top:9px}#ask p{font-size:15px}
+footer{text-align:center;color:#7a6a50;font-size:13px;padding:20px 16px 30px}
 </style>
 </head>
 <body>
-<header>
-  <div style="font-size:48px">🐱</div>
-  <h1>پیشی — انگلیسی برای بچه‌ها</h1>
-  <p>موضوع را انتخاب کن · برگهٔ چاپی و بازی برای هر موضوع<br>با صدای گویندهٔ بومی · بدون اینترنت هم کار می‌کند</p>
-</header>
-
-<div id="pwabar"></div>
-
+<header><span>🐱</span><h1>پیشی — انگلیسی برای بچه‌ها</h1></header>
 <main>
+<div class="box" id="off" role="status" aria-live="polite"><b id="o1">در حال آماده کردن نسخهٔ بدون اینترنت…</b><div class="barx"><i id="bar"></i></div><p id="o2"></p><button id="retry" class="q" style="display:none">دوباره امتحان کن</button></div>
+<div class="box" id="inst" style="display:none"><b>📲 پیشی را روی صفحهٔ گوشی بگذار</b><p class="hint" id="i2">تا مرورگر بعداً آن را پاک نکند.</p><button id="ib" style="margin-top:8px">نصب</button></div>
 
-  <div class="note">
-    <b>ترتیب خاصی ندارد.</b> هر موضوعی که این هفته درس می‌دهی را باز کن.
-    دکمهٔ سبز 🖨 فایل چاپیِ کامل آن موضوع است (فلش‌کارت، تمرین، سرود، راهنمای معلم، یادداشت والدین).
-    دکمهٔ نارنجی ▶ نسخهٔ تعاملی با صداست. ⬇ فایل را ذخیره می‌کند تا در تلگرام برای همکارانت بفرستی.
-  </div>
+<h2>درس‌ها</h2>
+<div class="topics">
+<div class="t" data-f="topics/greetings.html print/greetings-print.pdf"><div class="i">👋</div><h3>سلام و آشنایی</h3><div class="s"><span class="en">Greetings</span> · ۳ تا ۵ سال</div><div class="r"><a class="b" href="topics/greetings.html">▶ درس</a><a class="b p" href="print/greetings-print.pdf">🖨 چاپ</a><button class="m q" data-do="more" aria-label="بیشتر" aria-expanded="false">⋯</button></div><div class="more"><button class="q" data-do="page" data-s="greetings">📤 فرستادن این درس</button><button class="q" data-do="sound" data-s="greetings">🎧 صدا برای خانواده</button></div></div>
+<div class="t" data-f="topics/colors.html print/colors-print.pdf"><div class="i">🎨</div><h3>رنگ‌ها</h3><div class="s"><span class="en">Colors</span> · ۵ تا ۹ سال</div><div class="r"><a class="b" href="topics/colors.html">▶ درس</a><a class="b p" href="print/colors-print.pdf">🖨 چاپ</a><button class="m q" data-do="more" aria-label="بیشتر" aria-expanded="false">⋯</button></div><div class="more"><button class="q" data-do="page" data-s="colors">📤 فرستادن این درس</button><button class="q" data-do="sound" data-s="colors">🎧 صدا برای خانواده</button></div></div>
+<div class="t" data-f="topics/animals.html print/animals-print.pdf"><div class="i">🦁</div><h3>حیوانات</h3><div class="s"><span class="en">Animals</span> · ۵ تا ۹ سال</div><div class="r"><a class="b" href="topics/animals.html">▶ درس</a><a class="b p" href="print/animals-print.pdf">🖨 چاپ</a><button class="m q" data-do="more" aria-label="بیشتر" aria-expanded="false">⋯</button></div><div class="more"><button class="q" data-do="page" data-s="animals">📤 فرستادن این درس</button><button class="q" data-do="sound" data-s="animals">🎧 صدا برای خانواده</button></div></div>
+<div class="t" data-f="topics/numbers.html print/numbers-print.pdf"><div class="i">🔢</div><h3>عددها</h3><div class="s"><span class="en">Numbers</span> · ۵ تا ۹ سال</div><div class="r"><a class="b" href="topics/numbers.html">▶ درس</a><a class="b p" href="print/numbers-print.pdf">🖨 چاپ</a><button class="m q" data-do="more" aria-label="بیشتر" aria-expanded="false">⋯</button></div><div class="more"><button class="q" data-do="page" data-s="numbers">📤 فرستادن این درس</button><button class="q" data-do="sound" data-s="numbers">🎧 صدا برای خانواده</button></div></div>
+<div class="t" data-f="topics/family.html print/family-print.pdf"><div class="i">👨‍👩‍👧</div><h3>خانواده</h3><div class="s"><span class="en">Family</span> · ۵ تا ۹ سال</div><div class="r"><a class="b" href="topics/family.html">▶ درس</a><a class="b p" href="print/family-print.pdf">🖨 چاپ</a><button class="m q" data-do="more" aria-label="بیشتر" aria-expanded="false">⋯</button></div><div class="more"><button class="q" data-do="page" data-s="family">📤 فرستادن این درس</button><button class="q" data-do="sound" data-s="family">🎧 صدا برای خانواده</button></div></div>
+<div class="t" data-f="topics/food.html print/food-print.pdf"><div class="i">🍎</div><h3>خوراکی‌ها</h3><div class="s"><span class="en">Food</span> · ۵ تا ۹ سال</div><div class="r"><a class="b" href="topics/food.html">▶ درس</a><a class="b p" href="print/food-print.pdf">🖨 چاپ</a><button class="m q" data-do="more" aria-label="بیشتر" aria-expanded="false">⋯</button></div><div class="more"><button class="q" data-do="page" data-s="food">📤 فرستادن این درس</button><button class="q" data-do="sound" data-s="food">🎧 صدا برای خانواده</button></div></div>
+<div class="t" data-f="topics/body.html print/body-print.pdf"><div class="i">🙋</div><h3>بدن من</h3><div class="s"><span class="en">My Body</span> · ۵ تا ۹ سال</div><div class="r"><a class="b" href="topics/body.html">▶ درس</a><a class="b p" href="print/body-print.pdf">🖨 چاپ</a><button class="m q" data-do="more" aria-label="بیشتر" aria-expanded="false">⋯</button></div><div class="more"><button class="q" data-do="page" data-s="body">📤 فرستادن این درس</button><button class="q" data-do="sound" data-s="body">🎧 صدا برای خانواده</button></div></div>
+<div class="t" data-f="topics/clothes.html print/clothes-print.pdf"><div class="i">👕</div><h3>لباس‌ها</h3><div class="s"><span class="en">Clothes</span> · ۵ تا ۹ سال</div><div class="r"><a class="b" href="topics/clothes.html">▶ درس</a><a class="b p" href="print/clothes-print.pdf">🖨 چاپ</a><button class="m q" data-do="more" aria-label="بیشتر" aria-expanded="false">⋯</button></div><div class="more"><button class="q" data-do="page" data-s="clothes">📤 فرستادن این درس</button><button class="q" data-do="sound" data-s="clothes">🎧 صدا برای خانواده</button></div></div>
+<div class="t" data-f="topics/weather.html print/weather-print.pdf"><div class="i">🌈</div><h3>آب‌وهوا</h3><div class="s"><span class="en">Weather</span> · ۵ تا ۹ سال</div><div class="r"><a class="b" href="topics/weather.html">▶ درس</a><a class="b p" href="print/weather-print.pdf">🖨 چاپ</a><button class="m q" data-do="more" aria-label="بیشتر" aria-expanded="false">⋯</button></div><div class="more"><button class="q" data-do="page" data-s="weather">📤 فرستادن این درس</button><button class="q" data-do="sound" data-s="weather">🎧 صدا برای خانواده</button></div></div>
+<div class="t" data-f="topics/classroom.html print/classroom-print.pdf"><div class="i">📚</div><h3>کلاس درس</h3><div class="s"><span class="en">Classroom</span> · ۵ تا ۹ سال</div><div class="r"><a class="b" href="topics/classroom.html">▶ درس</a><a class="b p" href="print/classroom-print.pdf">🖨 چاپ</a><button class="m q" data-do="more" aria-label="بیشتر" aria-expanded="false">⋯</button></div><div class="more"><button class="q" data-do="page" data-s="classroom">📤 فرستادن این درس</button><button class="q" data-do="sound" data-s="classroom">🎧 صدا برای خانواده</button></div></div>
+<div class="t" data-f="topics/actions.html print/actions-print.pdf"><div class="i">🏃</div><h3>کارها و حرکت‌ها</h3><div class="s"><span class="en">Actions</span> · ۵ تا ۹ سال</div><div class="r"><a class="b" href="topics/actions.html">▶ درس</a><a class="b p" href="print/actions-print.pdf">🖨 چاپ</a><button class="m q" data-do="more" aria-label="بیشتر" aria-expanded="false">⋯</button></div><div class="more"><button class="q" data-do="page" data-s="actions">📤 فرستادن این درس</button><button class="q" data-do="sound" data-s="actions">🎧 صدا برای خانواده</button></div></div>
+</div>
 
-  <h2 class="sec">موضوع‌ها</h2>
-  <div class="topics">
+<h2>مرور و بازی</h2>
+<div class="topics">
+<div class="t" data-f="games/review.html"><div class="i">🔁</div><h3>مرور چند موضوع</h3><div class="s">از چند موضوعی که درس داده‌ای با هم بپرس</div><div class="r"><a class="b" href="games/review.html">▶ شروع</a></div></div>
+<div class="t" data-f="games/color-cup.html"><div class="i">🏆</div><h3>جام رنگ‌ها</h3><div class="s">مسابقهٔ گروهی برای کلاس</div><div class="r"><a class="b" href="games/color-cup.html">▶ شروع</a></div></div>
+<div class="t" data-f="games/wordsearch.html"><div class="i">🔤</div><h3>جدول کلمات</h3><div class="s">۵ سطح · برای بچه‌هایی که حروف را می‌شناسند</div><div class="r"><a class="b" href="games/wordsearch.html">▶ شروع</a></div></div>
+<div class="t" data-f="games/crossword.html"><div class="i">🧩</div><h3>جدول متقاطع</h3><div class="s">۵ سطح · سرنخ تصویری، فارسی یا انگلیسی</div><div class="r"><a class="b" href="games/crossword.html">▶ شروع</a></div></div>
+</div>
 
-    <div class="topic wide" style="border:2px solid #F4A63B">
-      <div class="ico">👋</div>
-      <h3>سلام و آشنایی — پیش‌دبستانی</h3>
-      <div class="en">Greetings &amp; Introductions · ages 3–5</div>
-      <div class="meta"><b>مخصوص بچه‌های ۳ تا ۵ سال</b> — کارت‌های بزرگ‌تر، فقط ۶ کلمه، هیچ خواندن و نوشتنی لازم نیست.
-        بازیِ اصلی: <b>عروسکِ پیشی</b> می‌پرسد «?What's your name» و هر بچه با اسم خودش جواب می‌دهد — اولین گفتگوی انگلیسی‌اش.
-        برگهٔ چاپی شامل الگوی ساخت عروسک است. ✂️
-        <span class="words">hello · goodbye · please · thank you · yes · no<br>What's your name? · My name is ___ · How are you? · I'm fine, thank you!</span></div>
-      <div class="row">
-        <a class="print" href="print/greetings-print.pdf" target="_blank">🖨 چاپ + عروسک</a>
-        <a class="play" href="topics/greetings.html">▶ بازی</a>
-        <a class="dl" href="topics/greetings.html" download>⬇</a>
-      </div>
-    </div>
-
-    <div class="topic">
-      <div class="ico">🎨</div>
-      <h3>رنگ‌ها و سلام</h3>
-      <div class="en">Colors &amp; Greetings</div>
-      <div class="meta">۸ کلمه · جملهٔ ?What color is it
-        <span class="words">hello · goodbye · red · blue · green · yellow · orange · purple</span></div>
-      <div class="row">
-        <a class="print" href="print/colors-print.pdf" target="_blank">🖨 چاپ</a>
-        <a class="play" href="topics/colors.html">▶ بازی</a>
-        <a class="dl" href="topics/colors.html" download>⬇</a>
-      </div>
-    </div>
-
-    <div class="topic">
-      <div class="ico">🦁</div>
-      <h3>حیوانات</h3>
-      <div class="en">Animals</div>
-      <div class="meta">۱۵ حیوان · خانه، مزرعه و باغ‌وحش · جملهٔ ?What is it
-        <span class="words">cat · dog · bird · fish · cow · duck · frog · rabbit · sheep · horse · monkey · elephant · lion · snake · spider</span></div>
-      <div class="row">
-        <a class="print" href="print/animals-print.pdf" target="_blank">🖨 چاپ</a>
-        <a class="play" href="topics/animals.html">▶ بازی</a>
-        <a class="dl" href="topics/animals.html" download>⬇</a>
-      </div>
-    </div>
-
-    <div class="topic">
-      <div class="ico">🔢</div>
-      <h3>عددها</h3>
-      <div class="en">Numbers</div>
-      <div class="meta">۱۰ عدد · شمردن · جملهٔ ?How many
-        <span class="words">one · two · three · four · five · six · seven · eight · nine · ten</span></div>
-      <div class="row">
-        <a class="print" href="print/numbers-print.pdf" target="_blank">🖨 چاپ</a>
-        <a class="play" href="topics/numbers.html">▶ بازی</a>
-        <a class="dl" href="topics/numbers.html" download>⬇</a>
-      </div>
-    </div>
-
-    <div class="topic">
-      <div class="ico">👨‍👩‍👧</div>
-      <h3>خانواده</h3>
-      <div class="en">Family</div>
-      <div class="meta">۷ کلمه · کلمات هم‌ریشه با فارسی! · جملهٔ ?Who is it
-        <span class="words">mother · father · sister · brother · baby · grandmother · grandfather</span></div>
-      <div class="row">
-        <a class="print" href="print/family-print.pdf" target="_blank">🖨 چاپ</a>
-        <a class="play" href="topics/family.html">▶ بازی</a>
-        <a class="dl" href="topics/family.html" download>⬇</a>
-      </div>
-    </div>
-
-    <div class="topic">
-      <div class="ico">🍎</div>
-      <h3>خوراکی‌ها</h3>
-      <div class="en">Food</div>
-      <div class="meta">۸ خوراکی · «لطفاً» و «ممنون» · جملهٔ !I like
-        <span class="words">apple · bread · milk · water · rice · egg · banana · cheese</span></div>
-      <div class="row">
-        <a class="print" href="print/food-print.pdf" target="_blank">🖨 چاپ</a>
-        <a class="play" href="topics/food.html">▶ بازی</a>
-        <a class="dl" href="topics/food.html" download>⬇</a>
-      </div>
-    </div>
-
-    <div class="topic">
-      <div class="ico">🙋</div>
-      <h3>بدن من</h3>
-      <div class="en">My Body</div>
-      <div class="meta">۸ عضو بدن · همه با حرکت · جملهٔ !Touch your nose
-        <span class="words">head · hand · eye · nose · mouth · ear · foot · hair</span></div>
-      <div class="row">
-        <a class="print" href="print/body-print.pdf" target="_blank">🖨 چاپ</a>
-        <a class="play" href="topics/body.html">▶ بازی</a>
-        <a class="dl" href="topics/body.html" download>⬇</a>
-      </div>
-    </div>
-
-    <div class="topic">
-      <div class="ico">👕</div>
-      <h3>لباس‌ها</h3>
-      <div class="en">Clothes</div>
-      <div class="meta">۸ لباس · رنگ‌ها را مرور می‌کند · جملهٔ ?What are you wearing
-        <span class="words">shirt · dress · shoes · hat · coat · socks · scarf · trousers</span></div>
-      <div class="row">
-        <a class="print" href="print/clothes-print.pdf" target="_blank">🖨 چاپ</a>
-        <a class="play" href="topics/clothes.html">▶ بازی</a>
-        <a class="dl" href="topics/clothes.html" download>⬇</a>
-      </div>
-    </div>
-
-    <div class="topic">
-      <div class="ico">🌈</div>
-      <h3>آب‌وهوا</h3>
-      <div class="en">Weather</div>
-      <div class="meta">۸ کلمه · رنگین‌کمان رنگ‌ها را مرور می‌کند · جملهٔ ?What's the weather
-        <span class="words">sun · rain · snow · wind · cloud · hot · cold · rainbow</span></div>
-      <div class="row">
-        <a class="print" href="print/weather-print.pdf" target="_blank">🖨 چاپ</a>
-        <a class="play" href="topics/weather.html">▶ بازی</a>
-        <a class="dl" href="topics/weather.html" download>⬇</a>
-      </div>
-    </div>
-
-    <div class="topic">
-      <div class="ico">📚</div>
-      <h3>کلاس درس</h3>
-      <div class="en">Classroom</div>
-      <div class="meta">۸ وسیله · دستورهایی که تمام سال به کار می‌آیند · door هم‌ریشهٔ «در» است!
-        <span class="words">book · pen · pencil · desk · chair · bag · door · window</span></div>
-      <div class="row">
-        <a class="print" href="print/classroom-print.pdf" target="_blank">🖨 چاپ</a>
-        <a class="play" href="topics/classroom.html">▶ بازی</a>
-        <a class="dl" href="topics/classroom.html" download>⬇</a>
-      </div>
-    </div>
-
-    <div class="topic">
-      <div class="ico">🏃</div>
-      <h3>کارها و حرکت‌ها</h3>
-      <div class="en">Action Verbs</div>
-      <div class="meta">۸ فعل · تمام کلاس با حرکت · بازی «معلم می‌گوید»
-        <span class="words">run · jump · walk · sit · stand · sleep · eat · drink</span></div>
-      <div class="row">
-        <a class="print" href="print/actions-print.pdf" target="_blank">🖨 چاپ</a>
-        <a class="play" href="topics/actions.html">▶ بازی</a>
-        <a class="dl" href="topics/actions.html" download>⬇</a>
-      </div>
-    </div>
-
-  </div>
-
-  <h2 class="sec">بازی‌ها و سرگرمی‌ها</h2>
-  <div class="topics">
-
-    <div class="topic">
-      <div class="ico">🔤</div>
-      <h3>جدول کلمات</h3>
-      <div class="en">Word Search · 5 levels</div>
-      <div class="meta">هر بار جدول تازه می‌سازد — بی‌نهایت بازی. ۵ سطح از آسان (۷×۷، فقط افقی و عمودی) تا سخت (۱۵×۱۵، همهٔ جهت‌ها و کلمات معکوس). هر موضوعی را می‌توانی انتخاب کنی.</div>
-      <div class="row">
-        <a class="play" href="games/wordsearch.html">▶ بازی</a>
-        <a class="dl" href="games/wordsearch.html" download>⬇</a>
-      </div>
-    </div>
-
-    <div class="topic">
-      <div class="ico">🧩</div>
-      <h3>جدول متقاطع</h3>
-      <div class="en">Crossword · 5 levels</div>
-      <div class="meta">۵ سطح: سطح ۱ و ۲ با <b>تصویر</b> — بچه‌های کوچک بدون خواندن هم می‌توانند حل کنند. سطح ۳ سرنخ فارسی، سطح ۴ جملهٔ انگلیسی، سطح ۵ تعریف انگلیسی (برای خودِ معلم!).</div>
-      <div class="row">
-        <a class="play" href="games/crossword.html">▶ بازی</a>
-        <a class="dl" href="games/crossword.html" download>⬇</a>
-      </div>
-    </div>
-
-    <div class="topic wide">
-      <div class="ico">🏆</div>
-      <h3>جام رنگ‌ها — مسابقهٔ گروهی</h3>
-      <div class="en">Color Cup · team game</div>
-      <div class="meta">کلاس را ۲ تا ۴ گروه کن؛ صدا پخش می‌شود، هر گروه زودتر درست بگوید امتیاز می‌گیرد. تابلوی امتیاز با حیوان‌ها — بدون اسم بچه‌ها.</div>
-      <div class="row">
-        <a class="play" href="games/color-cup.html">▶ بازی</a>
-        <a class="dl" href="games/color-cup.html" download>⬇</a>
-      </div>
-    </div>
-  </div>
-
+<h2>نسخهٔ پشتیبان و فرستادن برای همکار</h2>
+<div class="box two">
+<button data-do="whole">📱 همهٔ درس‌ها در یک فایل</button>
+<button data-do="pack" class="q">🗜 همه‌چیز: درس، برگهٔ چاپی، صدا، بازی</button>
+<p class="hint">همین حالا یکی را در گوشی نگه دار. فایل حتی اگر سایت بسته شود کار می‌کند و با پیام‌رسان، بلوتوث یا فلش فرستاده می‌شود. روی آیفون، صدای این فایل پخش نمی‌شود؛ آنجا «نصب» بهتر است.</p>
+</div>
 </main>
-<footer>
-  ساخته‌شده با 🧡 برای معلم‌های زبان · رایگان برای همیشه · کپی و پخشش کاملاً آزاد است<br>
-  اسم بچه‌ها را هیچ‌جا وارد نکنید — بازی‌ها عمداً اسم نمی‌پرسند و هیچ اطلاعاتی ذخیره نمی‌کنند.
-</footer>
-
+<footer>رایگان · کپی و پخش آزاد است<br>هیچ اسمی نمی‌پرسد و هیچ اطلاعاتی جمع نمی‌کند.</footer>
+<div id="ask" role="dialog" aria-modal="true"><div><p id="a1"></p><button id="as" class="p">📤 فرستادن</button><button id="ad">💾 ذخیره در گوشی</button><button id="ax" class="q">بستن</button></div></div>
 <script>
-  if ('serviceWorker' in navigator) {
-    window.addEventListener('load', function () {
-      navigator.serviceWorker.register('./sw.js').catch(function (e) { console.warn('SW:', e); });
-    });
-  }
-  (function () {
-    var bar = document.getElementById('pwabar');
-    function card(cls, ic, html) {
-      bar.innerHTML = '<div class="pwacard ' + cls + '"><span class="ic">' + ic + '</span><span class="tx">' + html + '</span></div>';
-      return bar.firstChild;
-    }
-    var standalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
-    var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
-    if (standalone) { card('ok', '✓', 'نصب شده — بدون اینترنت هم باز می‌شود.'); return; }
-    function state() {
-      return (navigator.serviceWorker && navigator.serviceWorker.controller)
-        ? '✓ روی گوشی ذخیره شد — حالا بدون اینترنت هم باز می‌شود.'
-        : 'در حال ذخیره برای استفادهٔ بدون اینترنت…';
-    }
-    var deferred = null;
-    window.addEventListener('beforeinstallprompt', function (e) {
-      e.preventDefault(); deferred = e;
-      var c = card('', '📲', '<b>نصب مثل یک برنامه</b><br><span class="s">' + state() + '</span>');
-      var b = document.createElement('button'); b.textContent = 'نصب روی گوشی';
-      b.onclick = function () { deferred.prompt(); };
-      c.appendChild(b);
-    });
-    if (isIOS) {
-      var c = card('', '📲', '<b>می‌خواهی مثل یک برنامه روی صفحهٔ اصلی باشد؟</b><br><span class="s">' + state() + '</span>');
-      var b = document.createElement('button'); b.textContent = 'چطور نصب کنم؟';
-      b.onclick = function () {
-        bar.querySelector('.pwacard').insertAdjacentHTML('beforeend',
-          '<div class="iossteps">۱) پایینِ Safari دکمهٔ <b>اشتراک‌گذاری</b> (مربع با فلش رو به بالا) را بزن.<br>۲) کمی پایین بیا و <b>«Add to Home Screen»</b> را بزن.<br>۳) <b>Add</b> را بزن. حالا آیکونِ پیشی روی صفحهٔ اصلی است.</div>');
-        b.style.display = 'none';
-      };
-      c.appendChild(b);
-    } else { card('', '📶', state()); }
-    if (navigator.serviceWorker) {
-      navigator.serviceWorker.ready.then(function () {
-        var s = bar.querySelector('.s');
-        if (s) s.innerHTML = '✓ روی گوشی ذخیره شد — حالا بدون اینترنت هم باز می‌شود.';
-      });
-    }
-  })();
+/* Keeps the whole course on the phone. ES5.
+ * Downloads one file at a time, checks its SHA-256 fingerprint, and only then swaps it in. Stops and resumes freely. */
+(function(){
+var KEEP='pishi-keep',S={total:0,have:0,bytes:0,left:0,files:{},busy:false,fail:false,fresh:false,ready:false},subs=[],running=false,wait=0,tm=null;
+var can=!!(window.caches&&navigator.serviceWorker&&window.crypto&&crypto.subtle&&window.Promise);
+function tell(){for(var i=0;i<subs.length;i++)subs[i](S)}
+function abs(u){return new URL(u,document.baseURI).href}
+function hex(b){var a=new Uint8Array(b),s='';for(var i=0;i<a.length;i++)s+=('0'+a[i].toString(16)).slice(-2);return s}
+/* gives up when nothing has arrived for `quiet` ms, so a slow line is fine but a dead one is not */
+function get(u,quiet){return new Promise(function(ok,no){var x=new XMLHttpRequest(),t;function arm(){clearTimeout(t);t=setTimeout(function(){x.abort();no(new Error('quiet'))},quiet)}
+ x.open('GET',u+'?fresh='+Date.now());x.responseType='arraybuffer';x.onprogress=arm;x.onload=function(){clearTimeout(t);x.status===200?ok(x.response):no(new Error('status '+x.status))};x.onerror=function(){clearTimeout(t);no(new Error('net'))};arm();x.send()})}
+var TYPE={html:'text/html; charset=utf-8',pdf:'application/pdf',js:'text/javascript',svg:'image/svg+xml',png:'image/png',webmanifest:'application/manifest+json',json:'application/json'};
+function put(c,u,buf,h){var x=TYPE[u.split('.').pop()]||'application/octet-stream';return c.put(abs(u),new Response(buf,{headers:{'Content-Type':x,'Content-Length':String(buf.byteLength),'X-Pishi':h}}))}
+function parse(buf){var d=JSON.parse(new TextDecoder().decode(buf));if(!d||!d.files||d.files.length<5)throw new Error('bad list');return d}
+function list(c){return get(abs('content.json'),12000).then(function(b){var d=parse(b);return c.put(abs('content.json'),new Response(b,{headers:{'Content-Type':'application/json'}})).then(function(){S.live=true;return d})})['catch'](function(){
+  S.live=false;return c.match(abs('content.json')).then(function(r){return r?r.arrayBuffer().then(parse):null})})}
+function count(c,L){var p=[];S.files={};S.total=L.length;S.have=0;S.left=0;L.forEach(function(f){p.push(c.match(abs(f.u)).then(function(r){var ok=r&&r.headers.get('X-Pishi')===f.h;S.files[f.u]=r?(ok?'ok':'old'):'no';if(ok)S.have++;else S.left+=f.b}))});return Promise.all(p)}
+function one(c,f){return caches.match(abs(f.u)).then(function(o){return o?o.arrayBuffer():null}).then(function(b){ // an older copy may already be the right one
+   return b?crypto.subtle.digest('SHA-256',b).then(function(d){return hex(d)===f.h?b:null}):null}).then(function(b){
+   return b||get(abs(f.u),30000).then(function(n){return crypto.subtle.digest('SHA-256',n).then(function(d){if(hex(d)!==f.h)throw new Error('not the real file');return n})})}).then(function(b){return put(c,f.u,b,f.h)}).then(function(){if(S.files[f.u]==='old'&&f.u==='index.html')S.fresh=true;S.files[f.u]='ok';S.have++;S.left-=f.b;tell()})}
+function run(){if(!can||running)return;running=true;clearTimeout(tm);S.busy=true;S.fail=false;tell();
+ caches.open(KEEP).then(function(c){return list(c).then(function(d){if(!d)throw new Error('no list');return count(c,d.files).then(function(){S.ready=true;tell();
+   var todo=d.files.filter(function(f){return S.files[f.u]!=='ok'}),bad=0;if(!S.live&&todo.length)throw new Error('offline');
+   return todo.reduce(function(p,f){return p.then(function(){if(bad>1)return;return one(c,f)['catch'](function(e){bad++;S.why=String(e&&e.message)})})},Promise.resolve()).then(function(){if(S.have<S.total)throw new Error('some')})})})})
+ .then(function(){wait=0;S.busy=false;running=false;tell();return caches.keys().then(function(k){return Promise.all(k.map(function(n){return n!==KEEP&&/^pishi-/.test(n)?caches['delete'](n):0}))})})
+ ['catch'](function(){running=false;S.busy=false;S.fail=S.have<S.total;tell();if(S.fail){wait=Math.min(wait?wait*2:15,600);tm=setTimeout(run,wait*1000)}})}
+window.addEventListener('online',function(){wait=0;run()});
+document.addEventListener('visibilitychange',function(){if(!document.hidden&&(S.fail||!S.ready))run()});
+/* read a course file: from the phone if saved, else from the network */
+function file(u){return caches.match(abs(u)).then(function(r){return r?r.arrayBuffer():get(abs(u),30000)})}
+window.PishiOffline={can:can,start:run,on:function(f){subs.push(f);f(S)},file:file,
+ keepSafe:function(){return navigator.storage&&navigator.storage.persist?navigator.storage.persist()['catch'](function(){return false}):Promise.resolve(false)}};
+})();
+
+/* Makes files to forward, from what is already saved on the phone: no internet needed. ES5. */
+(function(){
+var P=window.PishiOffline,dec=new TextDecoder(),enc=new TextEncoder();
+function text(u){return P.file(u).then(function(b){return dec.decode(b)})}
+function cut(s){var a=s.indexOf('<!--PISHI-DATA-->'),b=s.indexOf('<!--/PISHI-DATA-->');return a<0||b<0?null:[s.slice(0,a+17),s.slice(a+17,b),s.slice(b)]}
+/* every lesson page is the same engine plus its own data, so one file = one engine + all the data */
+function whole(slugs){return Promise.all(slugs.map(function(s){return text('topics/'+s+'.html')})).then(function(all){var p=all.map(cut);if(p.some(function(x){return !x}))throw new Error('format');
+ return p[0][0].replace(/<title>[^<]*/,'<title>پیشی · همهٔ درس‌ها').replace(/<link rel="(manifest|apple-touch-icon)"[^>]*>/g,'')+p.map(function(x){return x[1]}).join('\n')+p[0][2].replace(/only=\{[^}]*\}/,'only=null')})}
+function lesson(s){return text('topics/'+s+'.html').then(function(t){var a=t.indexOf('.push(',t.indexOf('<!--PISHI-DATA-->'))+6,b=t.indexOf(');</'+'script>',a);return JSON.parse(t.slice(a,b))})}
+function bytes(b){var s=atob(b),a=new Uint8Array(s.length);for(var i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return a}
+function join(l){var n=0,o=0;l.forEach(function(x){n+=x.length});var r=new Uint8Array(n);l.forEach(function(x){r.set(x,o);o+=x.length});return r}
+/* one MP3 for parents: words, sentences, chant, slow chant */
+function sound(s){return lesson(s).then(function(d){var k=[];d.words.forEach(function(w){k.push(w.k)});d.say.forEach(function(x){k.push(x.k)});d.chants.forEach(function(c){k.push(c.k,c.k.replace('chant','chantslow'))});
+ return join(k.map(function(x){return bytes(d.audio[x])}))})}
+var T=null;function crc(a){if(!T){T=[];for(var n=0;n<256;n++){var c=n;for(var k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;T[n]=c>>>0}}var r=-1;for(var i=0;i<a.length;i++)r=T[(r^a[i])&255]^(r>>>8);return(r^-1)>>>0}
+function zip(files){var out=[],dir=[],at=0;files.forEach(function(f){var n=enc.encode(f[0]),d=f[1],c=crc(d),h=new DataView(new ArrayBuffer(30));
+ h.setUint32(0,0x04034b50,true);h.setUint16(4,20,true);h.setUint16(6,2048,true);h.setUint16(12,33,true);h.setUint32(14,c,true);h.setUint32(18,d.length,true);h.setUint32(22,d.length,true);h.setUint16(26,n.length,true);
+ var g=new DataView(new ArrayBuffer(46));g.setUint32(0,0x02014b50,true);g.setUint16(4,20,true);g.setUint16(6,20,true);g.setUint16(8,2048,true);g.setUint16(14,33,true);g.setUint32(16,c,true);g.setUint32(20,d.length,true);g.setUint32(24,d.length,true);g.setUint16(28,n.length,true);g.setUint32(42,at,true);
+ out.push(new Uint8Array(h.buffer),n,d);dir.push(new Uint8Array(g.buffer),n);at+=30+n.length+d.length});
+ var ds=0;dir.forEach(function(x){ds+=x.length});var e=new DataView(new ArrayBuffer(22));e.setUint32(0,0x06054b50,true);e.setUint16(8,files.length,true);e.setUint16(10,files.length,true);e.setUint32(12,ds,true);e.setUint32(16,at,true);return new Blob(out.concat(dir,[new Uint8Array(e.buffer)]),{type:'application/zip'})}
+function pack(slugs){var F=[];function add(n,p){return function(){return p().then(function(b){F.push([n,b instanceof Uint8Array?b:new Uint8Array(b)])})}}
+ var jobs=[add('pishi.html',function(){return whole(slugs).then(function(s){return enc.encode(s)})})];
+ slugs.forEach(function(s){jobs.push(add('print/'+s+'.pdf',function(){return P.file('print/'+s+'-print.pdf')}));jobs.push(add('audio-home/'+s+'.mp3',function(){return sound(s)}))});
+ ['color-cup','wordsearch','crossword'].forEach(function(g){jobs.push(add('games/'+g+'.html',function(){return P.file('games/'+g+'.html')}))});
+ return jobs.reduce(function(p,j){return p.then(j)},Promise.resolve()).then(function(){return zip(F)})}
+/* save to Downloads: a real file survives even if the browser clears its storage */
+function save(blob,name){var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();document.body.removeChild(a);setTimeout(function(){URL.revokeObjectURL(a.href)},60000)}
+function send(blob,name){var f;try{f=new File([blob],name,{type:blob.type})}catch(e){}
+ if(f&&navigator.canShare&&navigator.canShare({files:[f]}))return navigator.share({files:[f]})['catch'](function(e){if(e&&e.name!=='AbortError')save(blob,name)});save(blob,name);return Promise.resolve()}
+window.PishiShare={whole:function(s){return whole(s).then(function(t){return new Blob([t],{type:'text/html'})})},sound:function(s){return sound(s).then(function(b){return new Blob([b],{type:'audio/mpeg'})})},pack:pack,page:function(s){return P.file('topics/'+s+'.html').then(function(b){return new Blob([b],{type:'text/html'})})},save:save,send:send};
+})();
+
+(function(){
+var SL=["greetings", "colors", "animals", "numbers", "family", "food", "body", "clothes", "weather", "classroom", "actions"],P=PishiOffline,Q=PishiShare,$=function(i){return document.getElementById(i)},fa=function(n){return String(n).replace(/\d/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'[d]})};
+var cards=document.querySelectorAll('.t'),last=null;
+var alone=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;
+function all(s){for(var k in s.files)if(s.files[k]==='no')return false;return true}
+function mb(b){return fa(Math.max(1,Math.round(b/1e6)))}
+P.on(function(s){
+ if(!P.can){$('o1').textContent='این مرورگر نسخهٔ بدون اینترنت را نگه نمی‌دارد.';$('o2').textContent='با Chrome باز کن، یا از پایین صفحه «همهٔ درس‌ها در یک فایل» را ذخیره کن.';$('off').className='box bad';$('bar').parentNode.style.display='none';return}
+ if(!s.total)return;var ok=s.have===s.total,line=!s.live;
+ $('bar').style.width=Math.round(100*s.have/s.total)+'%';$('retry').style.display=s.fail?'inline-block':'none';
+ $('off').className='box'+(ok?' ok':s.fail?' bad':'');document.body.className=(s.fail&&line)?'off':'';
+ if(ok){$('o1').textContent=s.fresh?'✓ نسخهٔ تازه آماده است':'✓ همه‌چیز روی گوشی است';$('o2').textContent='هر '+fa(s.total)+' فایل بررسی شد. اینترنت قطع شود هم کار می‌کند.';if(s.fresh){$('retry').textContent='باز کردن نسخهٔ تازه';$('retry').style.display='inline-block';$('retry').onclick=function(){location.reload()}}install()}
+ else if(all(s)){$('off').className='box ok';$('o1').textContent='✓ همهٔ درس‌ها روی گوشی است';$('o2').textContent=s.fail?'بدون اینترنت کار می‌کنند. نسخهٔ تازه‌تر وقتی اینترنت بهتر شد خودش می‌آید.':'نسخهٔ تازه در حال رسیدن است؛ درس‌های فعلی کار می‌کنند.'}
+ else{var pr='ذخیره شد: '+fa(s.have)+' از '+fa(s.total);$('o1').textContent=s.fail?'هنوز کامل نیست — '+pr:pr;$('o2').textContent=s.fail?(line?'الان اینترنت نیست. ':'اینترنت ضعیف است. ')+'درس‌های ✓دار کار می‌کنند. وقتی وصل شد خودش ادامه می‌دهد.':'صفحه را باز نگه دار. حدود '+mb(s.left)+' مگابایت مانده.'}
+ for(var i=0;i<cards.length;i++){var f=cards[i].getAttribute('data-f').split(' '),a=true,any=true;for(var j=0;j<f.length;j++){if(s.files[f[j]]!=='ok')a=false;if(j===0&&s.files[f[j]]==='no')any=false}
+  var m=cards[i].querySelector('.ok');if(!m){m=document.createElement('div');m.className='ok';cards[i].appendChild(m)}m.textContent=a?'✓':'';cards[i].className='t'+(any?'':' miss')}
+});
+$('retry').onclick=function(){P.start()};
+/* install card: only once everything is saved, and only if not installed */
+var ev=null,shown=false;window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();ev=e;if(shown){shown=false;install()}});
+function install(){if(alone||shown)return;shown=true;var ios=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+ if(ios){$('inst').style.display='block';$('ib').style.display='none';$('i2').innerHTML='آیفون سایتی را که مدتی باز نشود پاک می‌کند، پس حتماً این کار را بکن:<br>۱) دکمهٔ اشتراک‌گذاری <span class="en">⬆️</span> ۲) <span class="en">Add to Home Screen</span> ۳) <span class="en">Add</span><br>۴) پیشی را یک بار از همان آیکون باز کن و صبر کن تا ✓ سبز بیاید.'}
+ else if(ev){$('inst').style.display='block';$('ib').onclick=function(){ev.prompt();$('inst').style.display='none'}}}
+/* make a file, then ask what to do with it: phones allow sharing only right after a tap */
+function make(btn,job,name,label){var t=btn.innerHTML;btn.disabled=true;btn.textContent='در حال ساختن…';job.then(function(b){btn.disabled=false;btn.innerHTML=t;last=[b,name];$('a1').innerHTML=label+' آماده است · '+mb(b.size)+' مگابایت';$('ask').className='on';$('as').focus()})['catch'](function(){btn.disabled=false;btn.innerHTML='نشد — اول باید همه‌چیز ذخیره شود';setTimeout(function(){btn.innerHTML=t},3500)})}
+$('as').onclick=function(){Q.send(last[0],last[1]).then(function(){$('ask').className=''})};$('ad').onclick=function(){Q.save(last[0],last[1]);$('ask').className=''};$('ax').onclick=function(){$('ask').className=''};
+document.addEventListener('click',function(e){var b=e.target;while(b&&b.tagName!=='BUTTON')b=b.parentNode;if(!b||!b.getAttribute)return;var d=b.getAttribute('data-do'),s=b.getAttribute('data-s');if(!d)return;
+ if(d==='more'){var m=b.parentNode.nextElementSibling;var on=m.className==='more';m.className='more'+(on?' on':'');b.setAttribute('aria-expanded',on)}
+ if(d==='whole')make(b,Q.whole(SL),'pishi.html','همهٔ درس‌ها');if(d==='pack')make(b,Q.pack(SL),'pishi.zip','بستهٔ کامل');
+ if(d==='page')make(b,Q.page(s),'pishi-'+s+'.html','درس');if(d==='sound')make(b,Q.sound(s),'pishi-'+s+'.mp3','صدا برای خانواده')});
+if(navigator.serviceWorker&&/^http/.test(location.protocol)){navigator.serviceWorker.register('./sw.js')['catch'](function(){});P.keepSafe();P.start()}
+})();
 </script>
 </body>
 </html>

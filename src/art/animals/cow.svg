@@ -1,0 +1,21 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- ears -->
+  <ellipse cx="52" cy="76" rx="16" ry="10" fill="#F3DDBB" transform="rotate(-25 52 76)"/>
+  <ellipse cx="148" cy="76" rx="16" ry="10" fill="#F3DDBB" transform="rotate(25 148 76)"/>
+  <!-- horns -->
+  <path d="M78 46 q-6 -16 4 -22" stroke="#E0D8C8" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M122 46 q6 -16 -4 -22" stroke="#E0D8C8" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <!-- body -->
+  <ellipse cx="100" cy="152" rx="54" ry="38" fill="#FFFDF7"/>
+  <ellipse cx="68" cy="142" rx="16" ry="20" fill="#3b3b3b"/>
+  <ellipse cx="132" cy="164" rx="20" ry="13" fill="#3b3b3b"/>
+  <!-- head -->
+  <ellipse cx="100" cy="90" rx="46" ry="42" fill="#FFFDF7"/>
+  <ellipse cx="70" cy="76" rx="13" ry="18" fill="#3b3b3b"/>
+  <!-- muzzle -->
+  <ellipse cx="100" cy="114" rx="30" ry="20" fill="#F6B6C6"/>
+  <ellipse cx="90" cy="114" rx="4" ry="6" fill="#C97C93"/><ellipse cx="110" cy="114" rx="4" ry="6" fill="#C97C93"/>
+  <!-- eyes -->
+  <circle cx="80" cy="86" r="7" fill="#3b3b3b"/><circle cx="120" cy="86" r="7" fill="#3b3b3b"/>
+  <circle cx="82.5" cy="83.5" r="2.2" fill="#fff"/><circle cx="122.5" cy="83.5" r="2.2" fill="#fff"/>
+</svg>

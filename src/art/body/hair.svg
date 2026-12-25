@@ -1,0 +1,8 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- hair only, seen from behind, with a brush -->
+  <path d="M84 16 Q30 18 26 84 Q24 140 34 184 Q84 196 134 184 Q144 140 142 84 Q138 18 84 16 Z" fill="#6D4C41"/>
+  <path d="M84 18 Q80 100 82 188 M60 28 Q46 100 56 184 M108 28 Q122 100 112 184" stroke="#4E342E" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <rect x="158" y="30" width="20" height="74" rx="9" fill="#F4A63B"/>
+  <rect x="162" y="96" width="12" height="78" rx="6" fill="#c9711a"/>
+  <path d="M158 40 L146 40 M158 54 L146 54 M158 68 L146 68 M158 82 L146 82 M158 94 L146 94" stroke="#5D4037" stroke-width="4" stroke-linecap="round" fill="none"/>
+</svg>

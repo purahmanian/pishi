@@ -1,0 +1,11 @@
+<svg width="84" height="84" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <ellipse cx="100" cy="176" rx="58" ry="8" fill="#000000" opacity="0.07"/>
+  <!-- bowl -->
+  <path d="M36 128 Q36 178 100 178 Q164 178 164 128 Z" fill="#5DA9D6"/>
+  <path d="M40 128 Q40 168 100 168 Q160 168 160 128 Z" fill="#CDEBFA"/>
+  <ellipse cx="100" cy="128" rx="64" ry="15" fill="#EAF6FF" stroke="#BFE3F2" stroke-width="3"/>
+  <!-- rice mound -->
+  <path d="M58 122 Q64 86 100 84 Q136 86 142 122 Q120 108 100 110 Q80 108 58 122 Z" fill="#FFFDF7" stroke="#EBE2C6" stroke-width="2"/>
+  <!-- steam -->
+  <path d="M80 66 q6 -14 0 -26 M100 62 q6 -14 0 -26 M120 66 q6 -14 0 -26" stroke="#CFE8F5" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>
