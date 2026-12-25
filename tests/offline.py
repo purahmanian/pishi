@@ -51,6 +51,13 @@ try:
     d.value.save_as(T+'/pishi.zip')
     p.click('.t:has(h3:text-is("خوراکی‌ها")) [data-do=more]'); 
     with p.expect_download(timeout=60000) as d: p.click('[data-do=sound][data-s=food]'); p.wait_for_selector('#ask.on'); p.click('#ad')
-    d.value.save_as(T+'/food.mp3'); check('9 files made with no internet',True,[os.path.getsize(T+'/'+x)//1000 for x in('pishi.html','pishi.zip','food.mp3')]); c.close(); b.close()
+    d.value.save_as(T+'/food.mp3'); check('9 files made with no internet',True,[os.path.getsize(T+'/'+x)//1000 for x in('pishi.html','pishi.zip','food.mp3')]); c.close()
+    # the new worker can arrive before the new home page does: then the old home page must not be served for ever
+    c3,p3=fresh(); deploy(OLD); st('mode=ok'); p3.goto(B); time.sleep(6); deploy(R); p3.goto(B+'topics/food.html'); time.sleep(3); p3.goto(B+'topics/food.html'); time.sleep(1); p3.goto(B)
+    try: wait(p3,OK,40000); good=True
+    except Exception: good=False
+    check('7c new worker first, old home page: still moves over',good,'' if good else 'STUCK on the old page'); c3.close()
+    c4,p4=fresh(); deploy(OLD); p4.goto(B); time.sleep(6); deploy(R); p4.goto(B+'topics/food.html'); time.sleep(3); st('mode=hang'); t=time.time(); p4.goto(B); d=time.time()-t; check('7d same, on a dead line: old home page still opens',p4.locator('.topic').count()>5 and d<9,f'{d:.1f}s'); c4.close(); st('mode=ok')
+    b.close()
 finally: proc.kill()
 print(sum(res),'of',len(res)); print(T); sys.exit(0 if all(res) else 1)
